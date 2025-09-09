@@ -1,0 +1,258 @@
+{
+    "active_simulations": {
+        "anJYgbN9eYwxkXDYasCsUYcuza9wQRjia88MKirpump": {},
+        "FWhQxVfj82oYL1qUiA7LnkSuzftPQDhWJCvfAgAWpump": {},
+        "6wbhS9YjK7zqYwBUYtk93CkU3HwNFbaysZCzuo4mpump": {},
+        "7ShkWJYkSwXm96s54wquo8qyd1G57phn9eVkv6LVpump": {},
+        "2BTnqjTLTZpm8JJUkupSXZJsJJ8kTAdVqyKaUg1fpump": {},
+        "7dpryAA3mo98FFwvWsJdGbuJC7wSuT2cDhf595edpump": {},
+        "DGt1CQQ6gaWGRpTEDNmg8GNCV3TemWM4DjDunP66pump": {},
+        "FzCwkFubpxZTkCK5PJAKbPSrWyxtXFkKx58XySNUpump": {},
+        "742fPU9E86vnLpGA9saa1grzZzBgHF5LHi3Kktjfpump": {},
+        "9bkbFAQo1LPZjVXC7oDDkFyf7K7VNpko4uhBvQEepump": {},
+        "7HUV7Za9twx9qE3gzPJdwmmcJKFn2oxnxHVT9zxCpump": {},
+        "13fcrqoiz8G2cW92oGHnxGMnoizHt74GXmxmmZjFpump": {},
+        "Az9cABDQC4BiCCAQcQhmc4fzNR1xxSZyGDxERwtkpump": {},
+        "4qojjWDZS8uSEimYW3qC5QWXw76KQFwn16vd3n47pump": {},
+        "AqaPdu8XAcXekrJuedzLf5GNTEMjCFSY2cn6ZpAPpump": {},
+        "8m5JjLARJSEvxeSPdmGTBXqiyGziXgV9ogmNcHcNpump": {
+            "Fibon_Hold18m_TP95%_SL40%_Rebal_PNL$830": {
+                "buy_price": 1.1957232523532093e-05,
+                "buy_time": "2025-05-14T16:33:15.214782+00:00",
+                "investment_usd": 41.140375374900195,
+                "tp_price": 2.3316603420887583e-05,
+                "sl_price": 7.20184114892338e-06,
+                "trailing_sl_active": true,
+                "trailing_sl_pct": 0.15,
+                "highest_price_since_buy": 1.1957232523532093e-05,
+                "current_trailing_sl_price": 1.016364764500228e-05,
+                "max_hold_time_dt": "2025-05-14T16:51:15.214782+00:00",
+                "strategy_name_ref": "Fibon_Hold18m_TP95%_SL40%_Rebal_PNL$830"
+            }
+        },
+        "98p9VBSRnw47mf726cfaYfYyQ7Bpyzg6E9RPHWJUpump": {},
+        "G6Foj4nBM1XERrGo8Q8sDWWzVz6MK12ugktps8wFpump": {},
+        "5oX46vjt32qAAkzoDmNm4iGzCjheuWUY1gLhk1yepump": {
+            "Fibon_Hold14m_TP100%_SL48%_Rebal_PNL$587": {
+                "buy_price": 2.253395641906208e-05,
+                "buy_time": "2025-05-14T16:36:53.143776+00:00",
+                "investment_usd": 7.542649766543363,
+                "tp_price": 4.506791283812416e-05,
+                "sl_price": 1.1728924316121813e-05,
+                "trailing_sl_active": false,
+                "trailing_sl_pct": null,
+                "highest_price_since_buy": 2.253395641906208e-05,
+                "current_trailing_sl_price": 0,
+                "max_hold_time_dt": "2025-05-14T16:50:53.143776+00:00",
+                "strategy_name_ref": "Fibon_Hold14m_TP100%_SL48%_Rebal_PNL$587"
+            },
+            "Fibon_Hold25m_TP100%_SL46%_Rebal_PNL$504": {
+                "buy_price": 2.253395641906208e-05,
+                "buy_time": "2025-05-14T16:36:53.143776+00:00",
+                "investment_usd": 28.672000000000004,
+                "tp_price": 4.506791283812416e-05,
+                "sl_price": 1.2188617027070679e-05,
+                "trailing_sl_active": false,
+                "trailing_sl_pct": null,
+                "highest_price_since_buy": 2.253395641906208e-05,
+                "current_trailing_sl_price": 0,
+                "max_hold_time_dt": "2025-05-14T17:01:53.143776+00:00",
+                "strategy_name_ref": "Fibon_Hold25m_TP100%_SL46%_Rebal_PNL$504"
+            },
+            "Fibon_Hold8m_TP75%_SL42%_Rebal_PNL$389": {
+                "buy_price": 2.253395641906208e-05,
+                "buy_time": "2025-05-14T16:36:53.143776+00:00",
+                "investment_usd": 35.84,
+                "tp_price": 3.943442373335864e-05,
+                "sl_price": 1.3110255844610319e-05,
+                "trailing_sl_active": false,
+                "trailing_sl_pct": null,
+                "highest_price_since_buy": 2.253395641906208e-05,
+                "current_trailing_sl_price": 0,
+                "max_hold_time_dt": "2025-05-14T16:44:53.143776+00:00",
+                "strategy_name_ref": "Fibon_Hold8m_TP75%_SL42%_Rebal_PNL$389"
+            },
+            "Fibon_Hold19m_TP90%_SL46%_Rebal_PNL$389": {
+                "buy_price": 2.253395641906208e-05,
+                "buy_time": "2025-05-14T16:36:53.143776+00:00",
+                "investment_usd": 9.428312208179205,
+                "tp_price": 4.2814517196217955e-05,
+                "sl_price": 1.2188617027070679e-05,
+                "trailing_sl_active": false,
+                "trailing_sl_pct": null,
+                "highest_price_since_buy": 2.253395641906208e-05,
+                "current_trailing_sl_price": 0,
+                "max_hold_time_dt": "2025-05-14T16:55:53.143776+00:00",
+                "strategy_name_ref": "Fibon_Hold19m_TP90%_SL46%_Rebal_PNL$389"
+            },
+            "Fibon_Hold19m_TP75%_SL48%_Rebal_PNL$367": {
+                "buy_price": 2.4714815374066535e-05,
+                "buy_time": "2025-05-14T16:37:04.168419+00:00",
+                "investment_usd": 11.826874833939991,
+                "tp_price": 4.3250926904616436e-05,
+                "sl_price": 1.2864061402201631e-05,
+                "trailing_sl_active": false,
+                "trailing_sl_pct": null,
+                "highest_price_since_buy": 2.4714815374066535e-05,
+                "current_trailing_sl_price": 0,
+                "max_hold_time_dt": "2025-05-14T16:56:04.168419+00:00",
+                "strategy_name_ref": "Fibon_Hold19m_TP75%_SL48%_Rebal_PNL$367"
+            },
+            "Fibon_Hold4m_TP90%_SL15%_Rebal_PNL$457": {
+                "buy_price": 2.2935568627776026e-05,
+                "buy_time": "2025-05-14T16:37:40.884369+00:00",
+                "investment_usd": 8.418135900160001,
+                "tp_price": 4.357758039277445e-05,
+                "sl_price": 1.9442481525765738e-05,
+                "trailing_sl_active": false,
+                "trailing_sl_pct": null,
+                "highest_price_since_buy": 2.2935568627776026e-05,
+                "current_trailing_sl_price": 0,
+                "max_hold_time_dt": "2025-05-14T16:41:40.884369+00:00",
+                "strategy_name_ref": "Fibon_Hold4m_TP90%_SL15%_Rebal_PNL$457"
+            },
+            "Fibon_Hold18m_TP95%_SL40%_Rebal_PNL$830": {
+                "buy_price": 2.680176894475576e-05,
+                "buy_time": "2025-05-14T16:38:24.627044+00:00",
+                "investment_usd": 64.5081085878435,
+                "tp_price": 5.2263449442273726e-05,
+                "sl_price": 1.6142705435426395e-05,
+                "trailing_sl_active": true,
+                "trailing_sl_pct": 0.15,
+                "highest_price_since_buy": 2.9856937173013655e-05,
+                "current_trailing_sl_price": 2.5378396597061605e-05,
+                "max_hold_time_dt": "2025-05-14T16:56:24.627044+00:00",
+                "strategy_name_ref": "Fibon_Hold18m_TP95%_SL40%_Rebal_PNL$830"
+            },
+            "Fibon_Hold17m_TP100%_SL42%_Rebal_PNL$729": {
+                "buy_price": 2.680176894475576e-05,
+                "buy_time": "2025-05-14T16:38:24.627044+00:00",
+                "investment_usd": 57.74841227509762,
+                "tp_price": 5.360353788951152e-05,
+                "sl_price": 1.55932691720589e-05,
+                "trailing_sl_active": true,
+                "trailing_sl_pct": 0.15,
+                "highest_price_since_buy": 2.9856937173013655e-05,
+                "current_trailing_sl_price": 2.5378396597061605e-05,
+                "max_hold_time_dt": "2025-05-14T16:55:24.627044+00:00",
+                "strategy_name_ref": "Fibon_Hold17m_TP100%_SL42%_Rebal_PNL$729"
+            },
+            "Fibon_Hold22m_TP95%_SL50%_Rebal_PNL$384": {
+                "buy_price": 2.680176894475576e-05,
+                "buy_time": "2025-05-14T16:38:24.627044+00:00",
+                "investment_usd": 15.258586520852683,
+                "tp_price": 5.2263449442273726e-05,
+                "sl_price": 1.340088447237788e-05,
+                "trailing_sl_active": true,
+                "trailing_sl_pct": 0.1,
+                "highest_price_since_buy": 2.9856937173013655e-05,
+                "current_trailing_sl_price": 2.687124345571229e-05,
+                "max_hold_time_dt": "2025-05-14T17:00:24.627044+00:00",
+                "strategy_name_ref": "Fibon_Hold22m_TP95%_SL50%_Rebal_PNL$384"
+            }
+        },
+        "8JijgyJFSXnAnAy8yWxxEBCbBDjdaBnDUtYiTvFSpump": {}
+    },
+    "strategy_pnl_summary": {
+        "Fibon_Hold18m_TP95%_SL40%_Rebal_PNL$830": {
+            "total_pnl": -36.08320083739781,
+            "trades_count": 44,
+            "wins": 18,
+            "current_investment_amount": 64.5081085878435,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        },
+        "Fibon_Hold17m_TP100%_SL42%_Rebal_PNL$729": {
+            "total_pnl": -10.250322041611904,
+            "trades_count": 36,
+            "wins": 15,
+            "current_investment_amount": 57.74841227509762,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        },
+        "Fibon_Hold14m_TP100%_SL48%_Rebal_PNL$587": {
+            "total_pnl": -109.62371218394296,
+            "trades_count": 16,
+            "wins": 3,
+            "current_investment_amount": 7.542649766543363,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        },
+        "Fibon_Hold25m_TP100%_SL46%_Rebal_PNL$504": {
+            "total_pnl": -59.10550327584125,
+            "trades_count": 5,
+            "wins": 1,
+            "current_investment_amount": 28.672000000000004,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        },
+        "Fibon_Hold12m_TP90%_SL28%_Rebal_PNL$500": {
+            "total_pnl": -28.68657878427962,
+            "trades_count": 26,
+            "wins": 12,
+            "current_investment_amount": 80.84777718513665,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        },
+        "Fibon_Hold4m_TP90%_SL15%_Rebal_PNL$457": {
+            "total_pnl": -58.80521384249421,
+            "trades_count": 13,
+            "wins": 2,
+            "current_investment_amount": 8.418135900160001,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        },
+        "Fibon_Hold8m_TP75%_SL42%_Rebal_PNL$389": {
+            "total_pnl": -51.56371098719632,
+            "trades_count": 4,
+            "wins": 1,
+            "current_investment_amount": 35.84,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        },
+        "Fibon_Hold19m_TP90%_SL46%_Rebal_PNL$389": {
+            "total_pnl": -105.98851924660762,
+            "trades_count": 15,
+            "wins": 3,
+            "current_investment_amount": 9.428312208179205,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        },
+        "Fibon_Hold22m_TP95%_SL50%_Rebal_PNL$384": {
+            "total_pnl": -55.260980220699984,
+            "trades_count": 63,
+            "wins": 23,
+            "current_investment_amount": 15.258586520852683,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        },
+        "Fibon_Hold19m_TP75%_SL48%_Rebal_PNL$367": {
+            "total_pnl": -91.7938235127009,
+            "trades_count": 19,
+            "wins": 5,
+            "current_investment_amount": 11.826874833939991,
+            "rebalance_enabled": true,
+            "rebalance_cap_buy_usd": 100.0,
+            "rebalance_win_increase_pct": 0.4,
+            "rebalance_loss_decrease_pct": 0.2
+        }
+    }
+}

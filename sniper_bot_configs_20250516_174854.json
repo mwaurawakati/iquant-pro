@@ -1,0 +1,18 @@
+[
+    {
+        "channel_name": "dexscreener_updates",
+        "strategy_identifier": "TP200_SL50",
+        "parameters": {
+            "take_profit_percent": 200.0,
+            "stop_loss_percent": 50.0
+        },
+        "performance_summary": {
+            "win_rate_percent": 30.43,
+            "number_of_trades": 92,
+            "total_pnl_percent": 6340.36,
+            "average_entry_market_cap": 180039,
+            "max_consecutive_losses": 3
+        },
+        "notes_for_sniper_bot": "Review performance. Average MC is based on backtest data."
+    }
+]

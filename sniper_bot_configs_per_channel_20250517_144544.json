@@ -1,0 +1,77 @@
+[
+    {
+        "channel_name": "ziongems",
+        "strategy_identifier": "TP200_SL50_TSUpAct50_TSUpPct15_TSDwnAct30_TSDwnPct75",
+        "parameters": {
+            "take_profit_percent": 200.0,
+            "stop_loss_percent": 50.0,
+            "ts_up_activation_percent": 50.0,
+            "ts_up_percentage": 15.0,
+            "ts_down_activation_percent": 30.0,
+            "ts_down_percentage": 75.0
+        },
+        "performance_summary_in_channel": {
+            "win_rate_percent": 54.79,
+            "number_of_trades": 146,
+            "total_pnl_percent": 3493.89,
+            "average_pnl_percent": 23.93,
+            "average_entry_market_cap": 199311,
+            "max_consecutive_losses": 4,
+            "score": 3493.89,
+            "entry_price_determination_note": "Entry price for backtesting was either extracted from message MC using Approx Total Supply, or was the Close price of the latest historical candle <= signal time (fallback). Average MC is based on the value derived for each trade.",
+            "approx_total_supply_used": 1000000000
+        },
+        "notes_for_sniper_bot": "Configuration for the best strategy in channel 'ziongems' meeting criteria. Filter: WR >= 35.0%, Max CL <= 5, Trades >= 2. Strategy: TP200_SL50_TSUpAct50_TSUpPct15_TSDwnAct30_TSDwnPct75",
+        "sniper_bot_implementation_note": "Adapt these parameters to your sniper bot's configuration format. Ensure your bot's entry logic (e.g., using message MC, pre-signal price) aligns with how these parameters were backtested."
+    },
+    {
+        "channel_name": "burgertrending",
+        "strategy_identifier": "TP200_SL50_TSUpAct30_TSUpPct15_TSDwnAct50_TSDwnPct30",
+        "parameters": {
+            "take_profit_percent": 200.0,
+            "stop_loss_percent": 50.0,
+            "ts_up_activation_percent": 30.0,
+            "ts_up_percentage": 15.0,
+            "ts_down_activation_percent": 50.0,
+            "ts_down_percentage": 30.0
+        },
+        "performance_summary_in_channel": {
+            "win_rate_percent": 42.86,
+            "number_of_trades": 63,
+            "total_pnl_percent": 0.58,
+            "average_pnl_percent": 0.01,
+            "average_entry_market_cap": 198323,
+            "max_consecutive_losses": 5,
+            "score": 0.58,
+            "entry_price_determination_note": "Entry price for backtesting was either extracted from message MC using Approx Total Supply, or was the Close price of the latest historical candle <= signal time (fallback). Average MC is based on the value derived for each trade.",
+            "approx_total_supply_used": 1000000000
+        },
+        "notes_for_sniper_bot": "Configuration for the best strategy in channel 'burgertrending' meeting criteria. Filter: WR >= 35.0%, Max CL <= 5, Trades >= 2. Strategy: TP200_SL50_TSUpAct30_TSUpPct15_TSDwnAct50_TSDwnPct30",
+        "sniper_bot_implementation_note": "Adapt these parameters to your sniper bot's configuration format. Ensure your bot's entry logic (e.g., using message MC, pre-signal price) aligns with how these parameters were backtested."
+    },
+    {
+        "channel_name": "gem_tools_calls",
+        "strategy_identifier": "TP20_SL50_TSUpAct30_TSUpPct15_TSDwnAct50_TSDwnPct30",
+        "parameters": {
+            "take_profit_percent": 20.0,
+            "stop_loss_percent": 50.0,
+            "ts_up_activation_percent": 30.0,
+            "ts_up_percentage": 15.0,
+            "ts_down_activation_percent": 50.0,
+            "ts_down_percentage": 30.0
+        },
+        "performance_summary_in_channel": {
+            "win_rate_percent": 35.14,
+            "number_of_trades": 37,
+            "total_pnl_percent": -935.73,
+            "average_pnl_percent": -25.29,
+            "average_entry_market_cap": 94836,
+            "max_consecutive_losses": 5,
+            "score": -935.73,
+            "entry_price_determination_note": "Entry price for backtesting was either extracted from message MC using Approx Total Supply, or was the Close price of the latest historical candle <= signal time (fallback). Average MC is based on the value derived for each trade.",
+            "approx_total_supply_used": 1000000000
+        },
+        "notes_for_sniper_bot": "Configuration for the best strategy in channel 'gem_tools_calls' meeting criteria. Filter: WR >= 35.0%, Max CL <= 5, Trades >= 2. Strategy: TP20_SL50_TSUpAct30_TSUpPct15_TSDwnAct50_TSDwnPct30",
+        "sniper_bot_implementation_note": "Adapt these parameters to your sniper bot's configuration format. Ensure your bot's entry logic (e.g., using message MC, pre-signal price) aligns with how these parameters were backtested."
+    }
+]

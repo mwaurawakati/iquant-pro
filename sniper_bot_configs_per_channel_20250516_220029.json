@@ -1,0 +1,24 @@
+[
+    {
+        "channel_name": "ziongems",
+        "strategy_identifier": "BestFiltered_TP200_SL50_TSUpAct50_TSUpPct50_TSDwnAct50_TSDwnPct30",
+        "parameters": {
+            "take_profit_percent": 200.0,
+            "stop_loss_percent": 50.0,
+            "ts_up_activation_percent": 50.0,
+            "ts_up_percentage": 50.0,
+            "ts_down_activation_percent": 50.0,
+            "ts_down_percentage": 30.0
+        },
+        "performance_summary_in_channel": {
+            "win_rate_percent": 66.67,
+            "number_of_trades": 12,
+            "total_pnl_percent": 400.87,
+            "average_pnl_percent": 33.41,
+            "average_entry_market_cap": 204731,
+            "max_consecutive_losses": 2,
+            "score": 400.87
+        },
+        "notes_for_sniper_bot": "Configuration for the best strategy in channel 'ziongems'. Filter: WR >= 35.0%, Max CL <= 3, Trades >= 10. Uses Fixed TP/SL and TS Up and TS Down combined."
+    }
+]

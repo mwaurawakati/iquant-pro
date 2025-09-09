@@ -1,0 +1,1269 @@
+Launching in background...
+Pausing for 30 seconds. Provide input now, or Ctrl+Z to interrupt
+Background process started with PID: 57747
+2025-05-19 21:50:42,650 - INFO - 
+======================================================================
+Pump.fun Graduation Monitor with Safety Checks
+======================================================================
+2025-05-19 21:50:42,650 - INFO - Using Helius for real-time data & Moralis for historical swap analysis.
+2025-05-19 21:50:42,650 - INFO - NOTE: Moralis Swap API data accuracy depends on their indexing coverage (incl. Pump.fun).
+2025-05-19 21:50:42,650 - INFO - The extract_migrated_mint and extract_pool_address_from_parsed_tx functions are CRITICAL and likely need adjustment based on Helius's current parsing of migration transactions.
+2025-05-19 21:50:42,650 - INFO - This script is for informational purposes. NOT FINANCIAL ADVICE. DYOR.
+======================================================================
+
+2025-05-19 21:50:42,651 - INFO - Connecting to WebSocket: wss://mainnet.helius-rpc.com/?api-key=b224eb7d-83ab-443e-af1e-b08e79f12b83
+2025-05-19 21:50:42,820 - INFO - WebSocket connected.
+2025-05-19 21:50:42,896 - INFO - Sub confirmed: ID 85616
+2025-05-19 21:50:42,896 - INFO - ✅ Listening for Pump.fun migrations...
+2025-05-19 21:51:33,220 - INFO - 
+>>> Detected potential Migrate tx: 27WNRotbiQo9ZD3hU8mXVXtHyV9srHpv8qQWovwfCeWkAiepCi8ZAntuDN7VRSAcxJ5kwoDNP7KyWXdpWPZLrDaD <<<
+2025-05-19 21:51:33,903 - INFO - ✅ Tx 27WNRotbiQo9ZD3hU8mXVXtHyV9srHpv8qQWovwfCeWkAiepCi8ZAntuDN7VRSAcxJ5kwoDNP7KyWXdpWPZLrDaD successful. Processing...
+2025-05-19 21:51:33,904 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 6gwGCRG8fEdsQ5xgwkxrMwj6k9gBH8TCd1haYdxzpump for tx 27WNRotbiQ.
+2025-05-19 21:51:33,904 - INFO - [Pool Extract] Extracted pool address: EpqWfgd6Z3tuTWAsdfTtMpGS3PHqT4cneLKgRsFp7Gw3 using fixed index 9 from 'instructions' key for tx 27WNRotbiQ.
+2025-05-19 21:51:33,904 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 6gwGCRG8fEdsQ5xgwkxrMwj6k9gBH8TCd1haYdxzpump | Pool: EpqWfgd6Z3tuTWAsdfTtMpGS3PHqT4cneLKgRsFp7Gw3
+2025-05-19 21:51:33,905 - INFO - 
+--- [Check] Starting safety checks for token: 6gwGCRG8fEdsQ5xgwkxrMwj6k9gBH8TCd1haYdxzpump ---
+2025-05-19 21:51:33,905 - INFO - [Check] LP Address to exclude from concentration: EpqWfgd6Z3tuTWAsdfTtMpGS3PHqT4cneLKgRsFp7Gw3
+2025-05-19 21:51:34,109 - INFO - [Check] Token: USD (6gwGCRG8fEdsQ5xgwkxrMwj6k9gBH8TCd1haYdxzpump), Decimals: 6
+2025-05-19 21:51:34,109 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 21:51:34,109 - INFO - [Check] Fetching top 10 holders for 6gwGCRG8fEdsQ5xgwkxrMwj6k9gBH8TCd1haYdxzpump (Helius)...
+2025-05-19 21:51:37,356 - INFO - [Check] Top Holder Concentration Check for USD (checking top 1 non-LP holder)...
+2025-05-19 21:51:37,356 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 21:51:37,356 - INFO - [Check]   Excluded LP EpqWfg... from concentration analysis.
+2025-05-19 21:51:37,357 - INFO - [Check]   Analyzing top non-LP holder: D1g9rx...
+2025-05-19 21:51:37,357 - WARNING - [Check] !!! Token USD FAILED Top Holder Concentration check !!!
+2025-05-19 21:51:37,357 - WARNING - [Check]   Top non-LP Holder (D1g9rx...) owns 67062499.999999 tokens (UI), which is 134.12% of the 50000000 (UI) reference supply.
+2025-05-19 21:51:37,357 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 21:51:37,358 - INFO - Token ID 6gwGCRG8fEdsQ5xgwkxrMwj6k9gBH8TCd1haYdxzpump FAILED safety checks. Not saving.
+2025-05-19 21:52:54,877 - INFO - 
+>>> Detected potential Migrate tx: 5rFNWXbcDvFa2DpiWoXS2aTKKAJfXAnTVAdDWcW4mP9CDjGGUK3H66BJH8yxWXAF59BYFT1Ar7oRhcngbeK6Ji4Z <<<
+2025-05-19 21:52:55,644 - INFO - ✅ Tx 5rFNWXbcDvFa2DpiWoXS2aTKKAJfXAnTVAdDWcW4mP9CDjGGUK3H66BJH8yxWXAF59BYFT1Ar7oRhcngbeK6Ji4Z successful. Processing...
+2025-05-19 21:52:55,644 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx 5rFNWXbcDv.
+2025-05-19 21:52:55,644 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 21:52:55,644 - INFO - [Pool Extract] Extracted pool address: 4dUFvnR7SAvTK4mmA3EMoxVDPuDPTfoUZiXV8ZNnVVag using fixed index 9 from 'instructions' key for tx 5rFNWXbcDv.
+2025-05-19 21:52:55,644 - WARNING - Extracted Pool 4dUFvnR7SAvTK4mmA3EMoxVDPuDPTfoUZiXV8ZNnVVag for 5rFNWXbcDvFa2DpiWoXS2aTKKAJfXAnTVAdDWcW4mP9CDjGGUK3H66BJH8yxWXAF59BYFT1Ar7oRhcngbeK6Ji4Z, but NO token ID. Cannot save/check.
+2025-05-19 21:56:23,126 - INFO - 
+>>> Detected potential Migrate tx: 5RtkJ1uHn2fDaW3jkqVtgwkeRPDnbyedwprzmE2ERaCt2E2XcLYFWSiRDHprCbRpKgmUkthB9eobntp7jE36b9yL <<<
+2025-05-19 21:56:23,221 - ERROR - Helius API error 429 for 5RtkJ1uHn2fDaW3jkqVtgwkeRPDnbyedwprzmE2ERaCt2E2XcLYFWSiRDHprCbRpKgmUkthB9eobntp7jE36b9yL: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limit exceeded"}}
+2025-05-19 21:56:23,222 - WARNING - Failed to fetch details for 5RtkJ1uHn2fDaW3jkqVtgwkeRPDnbyedwprzmE2ERaCt2E2XcLYFWSiRDHprCbRpKgmUkthB9eobntp7jE36b9yL.
+2025-05-19 21:56:23,222 - INFO - 
+>>> Detected potential Migrate tx: 4aonXyi7x48jc4tS3SHfeSB6paeMfhGw5ZetgxHE2akSyjYyoDuoFjd15EdcncrP2G4wXtCXz73zaWkL7h7xCSW4 <<<
+2025-05-19 21:56:23,248 - ERROR - Helius API error 429 for 4aonXyi7x48jc4tS3SHfeSB6paeMfhGw5ZetgxHE2akSyjYyoDuoFjd15EdcncrP2G4wXtCXz73zaWkL7h7xCSW4: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limit exceeded"}}
+2025-05-19 21:56:23,248 - WARNING - Failed to fetch details for 4aonXyi7x48jc4tS3SHfeSB6paeMfhGw5ZetgxHE2akSyjYyoDuoFjd15EdcncrP2G4wXtCXz73zaWkL7h7xCSW4.
+2025-05-19 21:56:23,817 - INFO - 
+>>> Detected potential Migrate tx: 6M72zTZHdu3H28hurdHiPtx9wnrDut7pbov3hcCpnQrcJ7um4HoaxGhj8xcxK86qYmQGyAa8hJmsZNdnLbTKPTa <<<
+2025-05-19 21:56:23,844 - ERROR - Helius API error 429 for 6M72zTZHdu3H28hurdHiPtx9wnrDut7pbov3hcCpnQrcJ7um4HoaxGhj8xcxK86qYmQGyAa8hJmsZNdnLbTKPTa: {"jsonrpc":"2.0","error":{"code":-32429,"message":"rate limit exceeded"}}
+2025-05-19 21:56:23,844 - WARNING - Failed to fetch details for 6M72zTZHdu3H28hurdHiPtx9wnrDut7pbov3hcCpnQrcJ7um4HoaxGhj8xcxK86qYmQGyAa8hJmsZNdnLbTKPTa.
+2025-05-19 22:14:53,237 - INFO - 
+>>> Detected potential Migrate tx: 5vfpikgoKDNGngz6zWsYfgVD5WZ8bPMvBNwYdwF8FF6wgxGtaCNzvL5gTy8S1bzsx4o6DfaNgGT7vLG7h7pCxbKB <<<
+2025-05-19 22:14:54,077 - INFO - ✅ Tx 5vfpikgoKDNGngz6zWsYfgVD5WZ8bPMvBNwYdwF8FF6wgxGtaCNzvL5gTy8S1bzsx4o6DfaNgGT7vLG7h7pCxbKB successful. Processing...
+2025-05-19 22:14:54,077 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx 5vfpikgoKD.
+2025-05-19 22:14:54,077 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:14:54,077 - WARNING - Could NOT extract Token ID OR Pool from 5vfpikgoKDNGngz6zWsYfgVD5WZ8bPMvBNwYdwF8FF6wgxGtaCNzvL5gTy8S1bzsx4o6DfaNgGT7vLG7h7pCxbKB. Cannot save/check.
+2025-05-19 22:14:58,372 - INFO - 
+>>> Detected potential Migrate tx: 3MP8JNZnDxZPDeYGc71nsndZx1CoPsd5VRfzDr8QkbqRjQXJdesz5ca2kMjpL5wq4WV4JzFPZCsdrBXRn45Tezg1 <<<
+2025-05-19 22:14:58,889 - INFO - ✅ Tx 3MP8JNZnDxZPDeYGc71nsndZx1CoPsd5VRfzDr8QkbqRjQXJdesz5ca2kMjpL5wq4WV4JzFPZCsdrBXRn45Tezg1 successful. Processing...
+2025-05-19 22:14:58,889 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: DV9WmbeRXcYhRmAPupTCMkR3FDE8DyoDLugWgEJypump for tx 3MP8JNZnDx.
+2025-05-19 22:14:58,889 - INFO - [Pool Extract] Extracted pool address: 2m9TZoASU3uHSST9keR8kVvPtBe9p2YvVLrfMvjjAL5C using fixed index 9 from 'instructions' key for tx 3MP8JNZnDx.
+2025-05-19 22:14:58,889 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): DV9WmbeRXcYhRmAPupTCMkR3FDE8DyoDLugWgEJypump | Pool: 2m9TZoASU3uHSST9keR8kVvPtBe9p2YvVLrfMvjjAL5C
+2025-05-19 22:14:58,889 - INFO - 
+--- [Check] Starting safety checks for token: DV9WmbeRXcYhRmAPupTCMkR3FDE8DyoDLugWgEJypump ---
+2025-05-19 22:14:58,889 - INFO - [Check] LP Address to exclude from concentration: 2m9TZoASU3uHSST9keR8kVvPtBe9p2YvVLrfMvjjAL5C
+2025-05-19 22:14:59,083 - INFO - [Check] Token: PEANUT (DV9WmbeRXcYhRmAPupTCMkR3FDE8DyoDLugWgEJypump), Decimals: 6
+2025-05-19 22:14:59,083 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:14:59,083 - INFO - [Check] Fetching top 10 holders for DV9WmbeRXcYhRmAPupTCMkR3FDE8DyoDLugWgEJypump (Helius)...
+2025-05-19 22:15:02,235 - INFO - [Check] Top Holder Concentration Check for PEANUT (checking top 1 non-LP holder)...
+2025-05-19 22:15:02,235 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:15:02,235 - INFO - [Check]   Excluded LP 2m9TZo... from concentration analysis.
+2025-05-19 22:15:02,235 - INFO - [Check]   Analyzing top non-LP holder: HPV7wc...
+2025-05-19 22:15:02,235 - WARNING - [Check] !!! Token PEANUT FAILED Top Holder Concentration check !!!
+2025-05-19 22:15:02,235 - WARNING - [Check]   Top non-LP Holder (HPV7wc...) owns 149746019.36097 tokens (UI), which is 299.49% of the 50000000 (UI) reference supply.
+2025-05-19 22:15:02,235 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:15:02,235 - INFO - Token ID DV9WmbeRXcYhRmAPupTCMkR3FDE8DyoDLugWgEJypump FAILED safety checks. Not saving.
+2025-05-19 22:21:22,988 - INFO - 
+>>> Detected potential Migrate tx: 3QmDfwKvXmBpxtazwh2EVptccEXGxbGYBV8i4QR7AbVxTkhtSDjH81c7gsK6LHogVyDJJHUFoU2m7n4f9Lhova3B <<<
+2025-05-19 22:21:23,571 - INFO - ✅ Tx 3QmDfwKvXmBpxtazwh2EVptccEXGxbGYBV8i4QR7AbVxTkhtSDjH81c7gsK6LHogVyDJJHUFoU2m7n4f9Lhova3B successful. Processing...
+2025-05-19 22:21:23,571 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 8fXjR9pC8e5vnyqjnUyRHXiScgPbAJnDnM9ubRW9pump for tx 3QmDfwKvXm.
+2025-05-19 22:21:23,571 - INFO - [Pool Extract] Extracted pool address: 7PwBjhStcCpcxFhNCi9AfqXUJ1TsCttnZBpxNeGEH8cn using fixed index 9 from 'instructions' key for tx 3QmDfwKvXm.
+2025-05-19 22:21:23,571 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 8fXjR9pC8e5vnyqjnUyRHXiScgPbAJnDnM9ubRW9pump | Pool: 7PwBjhStcCpcxFhNCi9AfqXUJ1TsCttnZBpxNeGEH8cn
+2025-05-19 22:21:23,571 - INFO - 
+--- [Check] Starting safety checks for token: 8fXjR9pC8e5vnyqjnUyRHXiScgPbAJnDnM9ubRW9pump ---
+2025-05-19 22:21:23,571 - INFO - [Check] LP Address to exclude from concentration: 7PwBjhStcCpcxFhNCi9AfqXUJ1TsCttnZBpxNeGEH8cn
+2025-05-19 22:21:23,759 - INFO - [Check] Token: CUBAN (8fXjR9pC8e5vnyqjnUyRHXiScgPbAJnDnM9ubRW9pump), Decimals: 6
+2025-05-19 22:21:23,759 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:21:23,759 - INFO - [Check] Fetching top 10 holders for 8fXjR9pC8e5vnyqjnUyRHXiScgPbAJnDnM9ubRW9pump (Helius)...
+2025-05-19 22:21:26,864 - INFO - [Check] Top Holder Concentration Check for CUBAN (checking top 1 non-LP holder)...
+2025-05-19 22:21:26,864 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:21:26,864 - INFO - [Check]   Analyzing top non-LP holder: HPFskG...
+2025-05-19 22:21:26,864 - WARNING - [Check] !!! Token CUBAN FAILED Top Holder Concentration check !!!
+2025-05-19 22:21:26,864 - WARNING - [Check]   Top non-LP Holder (HPFskG...) owns 194825394 tokens (UI), which is 389.65% of the 50000000 (UI) reference supply.
+2025-05-19 22:21:26,864 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:21:26,864 - INFO - Token ID 8fXjR9pC8e5vnyqjnUyRHXiScgPbAJnDnM9ubRW9pump FAILED safety checks. Not saving.
+2025-05-19 22:21:26,865 - INFO - 
+>>> Detected potential Migrate tx: 2RY647ZNpL1gWYbGu8YJD42AyJnkfzeCyvu3dhWPaBAZo518eNsWPLJr8CBtdL39j8oEmrp799UiGXjVnaR7s9JZ <<<
+2025-05-19 22:21:27,385 - WARNING - ❌ Tx 2RY647ZNpL1gWYbGu8YJD42AyJnkfzeCyvu3dhWPaBAZo518eNsWPLJr8CBtdL39j8oEmrp799UiGXjVnaR7s9JZ (Migrate) FAILED. TxErr: {'InstructionError': [5, {'Custom': 6016}]}, MetaErr: None
+2025-05-19 22:22:03,919 - INFO - 
+>>> Detected potential Migrate tx: 5p7D8ZwfcfEHCesepgTSr7k4RDmPS9cJEE3TFqtCZELuzj1eW5HnEtdAsa7kC6M4qzzitJXb61epwecauNkppAV8 <<<
+2025-05-19 22:22:04,610 - INFO - ✅ Tx 5p7D8ZwfcfEHCesepgTSr7k4RDmPS9cJEE3TFqtCZELuzj1eW5HnEtdAsa7kC6M4qzzitJXb61epwecauNkppAV8 successful. Processing...
+2025-05-19 22:22:04,610 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: eYmaDruaXBNesbomtGXbU6BbWooToF9rJ75Wdqypump for tx 5p7D8Zwfcf.
+2025-05-19 22:22:04,610 - INFO - [Pool Extract] Extracted pool address: 2MhUY8y2qUjSghtRbV9EAXrEuEGWTWBpxqE6b5G3pcpd using fixed index 9 from 'instructions' key for tx 5p7D8Zwfcf.
+2025-05-19 22:22:04,610 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): eYmaDruaXBNesbomtGXbU6BbWooToF9rJ75Wdqypump | Pool: 2MhUY8y2qUjSghtRbV9EAXrEuEGWTWBpxqE6b5G3pcpd
+2025-05-19 22:22:04,610 - INFO - 
+--- [Check] Starting safety checks for token: eYmaDruaXBNesbomtGXbU6BbWooToF9rJ75Wdqypump ---
+2025-05-19 22:22:04,610 - INFO - [Check] LP Address to exclude from concentration: 2MhUY8y2qUjSghtRbV9EAXrEuEGWTWBpxqE6b5G3pcpd
+2025-05-19 22:22:04,826 - INFO - [Check] Token: AILO (eYmaDruaXBNesbomtGXbU6BbWooToF9rJ75Wdqypump), Decimals: 6
+2025-05-19 22:22:04,826 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:22:04,826 - INFO - [Check] Fetching top 10 holders for eYmaDruaXBNesbomtGXbU6BbWooToF9rJ75Wdqypump (Helius)...
+2025-05-19 22:22:07,956 - INFO - [Check] Top Holder Concentration Check for AILO (checking top 1 non-LP holder)...
+2025-05-19 22:22:07,956 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:22:07,956 - INFO - [Check]   Excluded LP 2MhUY8... from concentration analysis.
+2025-05-19 22:22:07,956 - INFO - [Check]   Analyzing top non-LP holder: EWngAo...
+2025-05-19 22:22:07,956 - INFO - [Check] Token AILO PASSED Top Holder Concentration check.
+2025-05-19 22:22:07,956 - INFO - [Check] Fresh Wallet Check for AILO...
+2025-05-19 22:22:14,674 - INFO - [Check] Fresh Wallet: Max wallets with first swap in a 48hr window: 6
+2025-05-19 22:22:14,674 - WARNING - [Check] Token AILO FAILED Fresh Wallet check (6 > 3).
+2025-05-19 22:22:14,674 - INFO - Token ID eYmaDruaXBNesbomtGXbU6BbWooToF9rJ75Wdqypump FAILED safety checks. Not saving.
+2025-05-19 22:25:27,922 - INFO - 
+>>> Detected potential Migrate tx: 2sj5QsdfgrQQWnaMVedKXZgLdF9d4U2MhiGi6xKqirYtATxndu2nWUmgAqQEzVPkcAbRfZMNCAL9yjxsvUoxSpPS <<<
+2025-05-19 22:25:28,906 - WARNING - ❌ Tx 2sj5QsdfgrQQWnaMVedKXZgLdF9d4U2MhiGi6xKqirYtATxndu2nWUmgAqQEzVPkcAbRfZMNCAL9yjxsvUoxSpPS (Migrate) FAILED. TxErr: {'InstructionError': [6, 'MaxInstructionTraceLengthExceeded']}, MetaErr: None
+2025-05-19 22:25:30,041 - INFO - 
+>>> Detected potential Migrate tx: 21vtL25byeTANbPiMfJ7TzsMs7V2jg11Nyzy3e7e6bgfJX2qHR6Z85xKG6J1eSeGoKMoXFKVtpHwekuiey97GzHr <<<
+2025-05-19 22:25:30,616 - INFO - ✅ Tx 21vtL25byeTANbPiMfJ7TzsMs7V2jg11Nyzy3e7e6bgfJX2qHR6Z85xKG6J1eSeGoKMoXFKVtpHwekuiey97GzHr successful. Processing...
+2025-05-19 22:25:30,616 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump for tx 21vtL25bye.
+2025-05-19 22:25:30,616 - INFO - [Pool Extract] Extracted pool address: 2R6NFoNKMAby93pBmTWXKgLaafjBudebGUEMETmVFtFG using fixed index 9 from 'instructions' key for tx 21vtL25bye.
+2025-05-19 22:25:30,616 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump | Pool: 2R6NFoNKMAby93pBmTWXKgLaafjBudebGUEMETmVFtFG
+2025-05-19 22:25:30,616 - INFO - 
+--- [Check] Starting safety checks for token: 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump ---
+2025-05-19 22:25:30,616 - INFO - [Check] LP Address to exclude from concentration: 2R6NFoNKMAby93pBmTWXKgLaafjBudebGUEMETmVFtFG
+2025-05-19 22:25:30,799 - INFO - [Check] Token: SERHOU (8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump), Decimals: 6
+2025-05-19 22:25:30,799 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:25:30,799 - INFO - [Check] Fetching top 10 holders for 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump (Helius)...
+2025-05-19 22:25:33,961 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:25:33,961 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:25:33,961 - INFO - [Check]   Excluded LP 2R6NFo... from concentration analysis.
+2025-05-19 22:25:33,961 - INFO - [Check]   Analyzing top non-LP holder: 8sR1cg...
+2025-05-19 22:25:33,961 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:25:33,961 - WARNING - [Check]   Top non-LP Holder (8sR1cg...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:25:33,961 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:25:33,961 - INFO - Token ID 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump FAILED safety checks. Not saving.
+2025-05-19 22:25:33,962 - INFO - 
+>>> Detected potential Migrate tx: 21vtL25byeTANbPiMfJ7TzsMs7V2jg11Nyzy3e7e6bgfJX2qHR6Z85xKG6J1eSeGoKMoXFKVtpHwekuiey97GzHr <<<
+2025-05-19 22:25:34,505 - INFO - ✅ Tx 21vtL25byeTANbPiMfJ7TzsMs7V2jg11Nyzy3e7e6bgfJX2qHR6Z85xKG6J1eSeGoKMoXFKVtpHwekuiey97GzHr successful. Processing...
+2025-05-19 22:25:34,505 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump for tx 21vtL25bye.
+2025-05-19 22:25:34,505 - INFO - [Pool Extract] Extracted pool address: 2R6NFoNKMAby93pBmTWXKgLaafjBudebGUEMETmVFtFG using fixed index 9 from 'instructions' key for tx 21vtL25bye.
+2025-05-19 22:25:34,505 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump | Pool: 2R6NFoNKMAby93pBmTWXKgLaafjBudebGUEMETmVFtFG
+2025-05-19 22:25:34,505 - INFO - 
+--- [Check] Starting safety checks for token: 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump ---
+2025-05-19 22:25:34,505 - INFO - [Check] LP Address to exclude from concentration: 2R6NFoNKMAby93pBmTWXKgLaafjBudebGUEMETmVFtFG
+2025-05-19 22:25:34,689 - INFO - [Check] Token: SERHOU (8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump), Decimals: 6
+2025-05-19 22:25:34,689 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:25:34,689 - INFO - [Check] Fetching top 10 holders for 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump (Helius)...
+2025-05-19 22:25:37,913 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:25:37,913 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:25:37,913 - INFO - [Check]   Excluded LP 2R6NFo... from concentration analysis.
+2025-05-19 22:25:37,913 - INFO - [Check]   Analyzing top non-LP holder: 8sR1cg...
+2025-05-19 22:25:37,913 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:25:37,913 - WARNING - [Check]   Top non-LP Holder (8sR1cg...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:25:37,913 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:25:37,913 - INFO - Token ID 8rzNukzCpxXnYRDtdLt5oZGvKhoyz75HtMwRdVKkpump FAILED safety checks. Not saving.
+2025-05-19 22:28:30,852 - INFO - 
+>>> Detected potential Migrate tx: 5Xw77yCiP7MBwYngirfSDhfTfGJsgsBoPJnGPKYgregKJw8mreRrwKBXKNEwYu5sZG5ubB1mqgjS8m4aq2YiaUuV <<<
+2025-05-19 22:28:31,520 - WARNING - ❌ Tx 5Xw77yCiP7MBwYngirfSDhfTfGJsgsBoPJnGPKYgregKJw8mreRrwKBXKNEwYu5sZG5ubB1mqgjS8m4aq2YiaUuV (Migrate) FAILED. TxErr: {'InstructionError': [7, 'MaxInstructionTraceLengthExceeded']}, MetaErr: None
+2025-05-19 22:28:31,520 - INFO - 
+>>> Detected potential Migrate tx: 63GhwhuGwEoThMAhrD6GEmgP21jBT6m9ScEwCDHSzQSVPFVHvSQMPgrATFDhcat8MuyDNe2k93tD7oQuisf6wUWh <<<
+2025-05-19 22:28:31,864 - WARNING - ❌ Tx 63GhwhuGwEoThMAhrD6GEmgP21jBT6m9ScEwCDHSzQSVPFVHvSQMPgrATFDhcat8MuyDNe2k93tD7oQuisf6wUWh (Migrate) FAILED. TxErr: {'InstructionError': [8, 'MaxInstructionTraceLengthExceeded']}, MetaErr: None
+2025-05-19 22:28:32,375 - INFO - 
+>>> Detected potential Migrate tx: 3CdetjZJESmkw6nnvoS3vwZ7PfrZvfG9rwbEhJeH7z295eHeBQH4c875Ykw6f3LBBLN88cTvkWrg32NH4eayUGXD <<<
+2025-05-19 22:28:32,956 - WARNING - ❌ Tx 3CdetjZJESmkw6nnvoS3vwZ7PfrZvfG9rwbEhJeH7z295eHeBQH4c875Ykw6f3LBBLN88cTvkWrg32NH4eayUGXD (Migrate) FAILED. TxErr: {'InstructionError': [8, 'MaxInstructionTraceLengthExceeded']}, MetaErr: None
+2025-05-19 22:28:32,956 - INFO - 
+>>> Detected potential Migrate tx: FeUVqEKWx2hjuYDBQcmxm7wCDQ49J6iHWoCAAjh8PW139tfYarCXcHnGD2HBQcs4rUe3VjcNntjsUwFC9McYi6K <<<
+2025-05-19 22:28:33,635 - WARNING - ❌ Tx FeUVqEKWx2hjuYDBQcmxm7wCDQ49J6iHWoCAAjh8PW139tfYarCXcHnGD2HBQcs4rUe3VjcNntjsUwFC9McYi6K (Migrate) FAILED. TxErr: {'InstructionError': [8, 'MaxInstructionTraceLengthExceeded']}, MetaErr: None
+2025-05-19 22:28:33,636 - INFO - 
+>>> Detected potential Migrate tx: 31SjHdTCWvDy8eH9hj4RRdVevckyCr92isnpt9Fd67gQ1RVnko8QTSDVKnTygNfGW3ZFZPN112Dd226Qr5dGY3Nr <<<
+2025-05-19 22:28:34,241 - INFO - ✅ Tx 31SjHdTCWvDy8eH9hj4RRdVevckyCr92isnpt9Fd67gQ1RVnko8QTSDVKnTygNfGW3ZFZPN112Dd226Qr5dGY3Nr successful. Processing...
+2025-05-19 22:28:34,241 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump for tx 31SjHdTCWv.
+2025-05-19 22:28:34,241 - INFO - [Pool Extract] Extracted pool address: HiCnHMc6iW356xKo2cTuqpj84T49YhWyjScUNBymVYYw using fixed index 9 from 'instructions' key for tx 31SjHdTCWv.
+2025-05-19 22:28:34,241 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump | Pool: HiCnHMc6iW356xKo2cTuqpj84T49YhWyjScUNBymVYYw
+2025-05-19 22:28:34,241 - INFO - 
+--- [Check] Starting safety checks for token: GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump ---
+2025-05-19 22:28:34,241 - INFO - [Check] LP Address to exclude from concentration: HiCnHMc6iW356xKo2cTuqpj84T49YhWyjScUNBymVYYw
+2025-05-19 22:28:34,470 - INFO - [Check] Token: earth (GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump), Decimals: 6
+2025-05-19 22:28:34,470 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:28:34,470 - INFO - [Check] Fetching top 10 holders for GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump (Helius)...
+2025-05-19 22:28:37,475 - INFO - [Check] Top Holder Concentration Check for earth (checking top 1 non-LP holder)...
+2025-05-19 22:28:37,475 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:28:37,475 - INFO - [Check]   Excluded LP HiCnHM... from concentration analysis.
+2025-05-19 22:28:37,475 - INFO - [Check]   Analyzing top non-LP holder: CfW849...
+2025-05-19 22:28:37,475 - WARNING - [Check] !!! Token earth FAILED Top Holder Concentration check !!!
+2025-05-19 22:28:37,475 - WARNING - [Check]   Top non-LP Holder (CfW849...) owns 300000000 tokens (UI), which is 600.00% of the 50000000 (UI) reference supply.
+2025-05-19 22:28:37,475 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:28:37,475 - INFO - Token ID GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump FAILED safety checks. Not saving.
+2025-05-19 22:28:37,477 - INFO - 
+>>> Detected potential Migrate tx: t2MCXwTnmDAWNb44JgBkgCGyVjXHVv1te7Ac3mrfgzWd7V5gX9H72BGUWun4u5ukvHdKJaqYf7N3bsLy7iTtmhE <<<
+2025-05-19 22:28:38,003 - INFO - ✅ Tx t2MCXwTnmDAWNb44JgBkgCGyVjXHVv1te7Ac3mrfgzWd7V5gX9H72BGUWun4u5ukvHdKJaqYf7N3bsLy7iTtmhE successful. Processing...
+2025-05-19 22:28:38,003 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump for tx t2MCXwTnmD.
+2025-05-19 22:28:38,003 - INFO - [Pool Extract] Extracted pool address: HiCnHMc6iW356xKo2cTuqpj84T49YhWyjScUNBymVYYw using fixed index 9 from 'instructions' key for tx t2MCXwTnmD.
+2025-05-19 22:28:38,003 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump | Pool: HiCnHMc6iW356xKo2cTuqpj84T49YhWyjScUNBymVYYw
+2025-05-19 22:28:38,003 - INFO - 
+--- [Check] Starting safety checks for token: GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump ---
+2025-05-19 22:28:38,003 - INFO - [Check] LP Address to exclude from concentration: HiCnHMc6iW356xKo2cTuqpj84T49YhWyjScUNBymVYYw
+2025-05-19 22:28:38,294 - INFO - [Check] Token: earth (GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump), Decimals: 6
+2025-05-19 22:28:38,294 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:28:38,294 - INFO - [Check] Fetching top 10 holders for GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump (Helius)...
+2025-05-19 22:28:41,362 - INFO - [Check] Top Holder Concentration Check for earth (checking top 1 non-LP holder)...
+2025-05-19 22:28:41,362 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:28:41,362 - INFO - [Check]   Excluded LP HiCnHM... from concentration analysis.
+2025-05-19 22:28:41,362 - INFO - [Check]   Analyzing top non-LP holder: CfW849...
+2025-05-19 22:28:41,362 - WARNING - [Check] !!! Token earth FAILED Top Holder Concentration check !!!
+2025-05-19 22:28:41,362 - WARNING - [Check]   Top non-LP Holder (CfW849...) owns 300000000 tokens (UI), which is 600.00% of the 50000000 (UI) reference supply.
+2025-05-19 22:28:41,362 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:28:41,362 - INFO - Token ID GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump FAILED safety checks. Not saving.
+2025-05-19 22:28:41,362 - INFO - 
+>>> Detected potential Migrate tx: 35JJciXNY2QXC9MRDDiVDi6fHak3UkFaE3nsFDvVgqYnngYV44g8F1TUu1TtdNGcXDki2uzfcQmFDj4Br3e7H7n3 <<<
+2025-05-19 22:28:41,892 - INFO - ✅ Tx 35JJciXNY2QXC9MRDDiVDi6fHak3UkFaE3nsFDvVgqYnngYV44g8F1TUu1TtdNGcXDki2uzfcQmFDj4Br3e7H7n3 successful. Processing...
+2025-05-19 22:28:41,892 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump for tx 35JJciXNY2.
+2025-05-19 22:28:41,892 - INFO - [Pool Extract] Extracted pool address: HiCnHMc6iW356xKo2cTuqpj84T49YhWyjScUNBymVYYw using fixed index 9 from 'instructions' key for tx 35JJciXNY2.
+2025-05-19 22:28:41,892 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump | Pool: HiCnHMc6iW356xKo2cTuqpj84T49YhWyjScUNBymVYYw
+2025-05-19 22:28:41,892 - INFO - 
+--- [Check] Starting safety checks for token: GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump ---
+2025-05-19 22:28:41,892 - INFO - [Check] LP Address to exclude from concentration: HiCnHMc6iW356xKo2cTuqpj84T49YhWyjScUNBymVYYw
+2025-05-19 22:28:42,097 - INFO - [Check] Token: earth (GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump), Decimals: 6
+2025-05-19 22:28:42,097 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:28:42,097 - INFO - [Check] Fetching top 10 holders for GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump (Helius)...
+2025-05-19 22:28:45,220 - INFO - [Check] Top Holder Concentration Check for earth (checking top 1 non-LP holder)...
+2025-05-19 22:28:45,220 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:28:45,220 - INFO - [Check]   Excluded LP HiCnHM... from concentration analysis.
+2025-05-19 22:28:45,220 - INFO - [Check]   Analyzing top non-LP holder: CfW849...
+2025-05-19 22:28:45,220 - WARNING - [Check] !!! Token earth FAILED Top Holder Concentration check !!!
+2025-05-19 22:28:45,220 - WARNING - [Check]   Top non-LP Holder (CfW849...) owns 300000000 tokens (UI), which is 600.00% of the 50000000 (UI) reference supply.
+2025-05-19 22:28:45,220 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:28:45,221 - INFO - Token ID GSftVWtCs3n1YZWzF31iA3mv8ss5sYoDqdibRnDspump FAILED safety checks. Not saving.
+2025-05-19 22:29:09,433 - INFO - 
+>>> Detected potential Migrate tx: 5au61cw2y3pAUYPg6SKv1b6Lc1PG6scFDuGFR62CJySRgG2Vha3qbEDfKi4z4yK1st9gCiqE8mnFcbv8gsMSWgge <<<
+2025-05-19 22:29:10,097 - INFO - ✅ Tx 5au61cw2y3pAUYPg6SKv1b6Lc1PG6scFDuGFR62CJySRgG2Vha3qbEDfKi4z4yK1st9gCiqE8mnFcbv8gsMSWgge successful. Processing...
+2025-05-19 22:29:10,097 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: BD5XwEwL2GY2shSt36cVsY3V2cEQ9nNr7T4PQBkfpump for tx 5au61cw2y3.
+2025-05-19 22:29:10,097 - INFO - [Pool Extract] Extracted pool address: DbTCpYEfyG9GaNJwk5YDPJm6ZDp5eR1xms71gMdaYNpx using fixed index 9 from 'instructions' key for tx 5au61cw2y3.
+2025-05-19 22:29:10,097 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): BD5XwEwL2GY2shSt36cVsY3V2cEQ9nNr7T4PQBkfpump | Pool: DbTCpYEfyG9GaNJwk5YDPJm6ZDp5eR1xms71gMdaYNpx
+2025-05-19 22:29:10,097 - INFO - 
+--- [Check] Starting safety checks for token: BD5XwEwL2GY2shSt36cVsY3V2cEQ9nNr7T4PQBkfpump ---
+2025-05-19 22:29:10,097 - INFO - [Check] LP Address to exclude from concentration: DbTCpYEfyG9GaNJwk5YDPJm6ZDp5eR1xms71gMdaYNpx
+2025-05-19 22:29:10,387 - INFO - [Check] Token: LOME (BD5XwEwL2GY2shSt36cVsY3V2cEQ9nNr7T4PQBkfpump), Decimals: 6
+2025-05-19 22:29:10,387 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:29:10,387 - INFO - [Check] Fetching top 10 holders for BD5XwEwL2GY2shSt36cVsY3V2cEQ9nNr7T4PQBkfpump (Helius)...
+2025-05-19 22:29:13,465 - INFO - [Check] Top Holder Concentration Check for LOME (checking top 1 non-LP holder)...
+2025-05-19 22:29:13,465 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:29:13,465 - INFO - [Check]   Excluded LP DbTCpY... from concentration analysis.
+2025-05-19 22:29:13,465 - INFO - [Check]   Analyzing top non-LP holder: p2gkMA...
+2025-05-19 22:29:13,465 - WARNING - [Check] !!! Token LOME FAILED Top Holder Concentration check !!!
+2025-05-19 22:29:13,465 - WARNING - [Check]   Top non-LP Holder (p2gkMA...) owns 66439628.45773 tokens (UI), which is 132.88% of the 50000000 (UI) reference supply.
+2025-05-19 22:29:13,465 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:29:13,465 - INFO - Token ID BD5XwEwL2GY2shSt36cVsY3V2cEQ9nNr7T4PQBkfpump FAILED safety checks. Not saving.
+2025-05-19 22:29:47,440 - INFO - 
+>>> Detected potential Migrate tx: b5zvAVs4ijNB8PCSU4JDUrwYuynZvJYkKEX9Bso1g7wwdV5xCLcqumWP8fgpKbGs2NsRefSyckf4NbDc5oRjQVh <<<
+2025-05-19 22:29:48,069 - INFO - ✅ Tx b5zvAVs4ijNB8PCSU4JDUrwYuynZvJYkKEX9Bso1g7wwdV5xCLcqumWP8fgpKbGs2NsRefSyckf4NbDc5oRjQVh successful. Processing...
+2025-05-19 22:29:48,069 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx b5zvAVs4ij.
+2025-05-19 22:29:48,069 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:29:48,069 - INFO - [Pool Extract] Extracted pool address: JBYngQs6NBhESwjYEgAQ1Dp2HWnWjuHYDG1aQpJz5nmz using fixed index 9 from 'instructions' key for tx b5zvAVs4ij.
+2025-05-19 22:29:48,069 - WARNING - Extracted Pool JBYngQs6NBhESwjYEgAQ1Dp2HWnWjuHYDG1aQpJz5nmz for b5zvAVs4ijNB8PCSU4JDUrwYuynZvJYkKEX9Bso1g7wwdV5xCLcqumWP8fgpKbGs2NsRefSyckf4NbDc5oRjQVh, but NO token ID. Cannot save/check.
+2025-05-19 22:29:48,069 - INFO - 
+>>> Detected potential Migrate tx: 51aB59WPQGqd8GUtfNfaBaLuGqtfMHne5zKNGF7gu73yjaZauVWy1uvQKqa44FmRnWcETAFhfs3WkZU6WYZ3vYqZ <<<
+2025-05-19 22:29:48,583 - INFO - ✅ Tx 51aB59WPQGqd8GUtfNfaBaLuGqtfMHne5zKNGF7gu73yjaZauVWy1uvQKqa44FmRnWcETAFhfs3WkZU6WYZ3vYqZ successful. Processing...
+2025-05-19 22:29:48,583 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx 51aB59WPQG.
+2025-05-19 22:29:48,583 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:29:48,583 - INFO - [Pool Extract] Extracted pool address: JBYngQs6NBhESwjYEgAQ1Dp2HWnWjuHYDG1aQpJz5nmz using fixed index 9 from 'instructions' key for tx 51aB59WPQG.
+2025-05-19 22:29:48,583 - WARNING - Extracted Pool JBYngQs6NBhESwjYEgAQ1Dp2HWnWjuHYDG1aQpJz5nmz for 51aB59WPQGqd8GUtfNfaBaLuGqtfMHne5zKNGF7gu73yjaZauVWy1uvQKqa44FmRnWcETAFhfs3WkZU6WYZ3vYqZ, but NO token ID. Cannot save/check.
+2025-05-19 22:31:11,993 - INFO - 
+>>> Detected potential Migrate tx: dUDuQaSHhv1DNrLFg4KYKNt2Gkq8YJpeDPbUf9S1fJmLgmDy1qddSZ27UEXxFnLnrAfYnbwz2S8KJ1MWVmWn2ER <<<
+2025-05-19 22:31:12,598 - INFO - ✅ Tx dUDuQaSHhv1DNrLFg4KYKNt2Gkq8YJpeDPbUf9S1fJmLgmDy1qddSZ27UEXxFnLnrAfYnbwz2S8KJ1MWVmWn2ER successful. Processing...
+2025-05-19 22:31:12,598 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx dUDuQaSHhv.
+2025-05-19 22:31:12,598 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:31:12,598 - INFO - [Pool Extract] Extracted pool address: 66cxeuzRvVnzaGWVb6LfyrPMjLu4XZ55QWWpjKfmDZDb using fixed index 9 from 'instructions' key for tx dUDuQaSHhv.
+2025-05-19 22:31:12,598 - WARNING - Extracted Pool 66cxeuzRvVnzaGWVb6LfyrPMjLu4XZ55QWWpjKfmDZDb for dUDuQaSHhv1DNrLFg4KYKNt2Gkq8YJpeDPbUf9S1fJmLgmDy1qddSZ27UEXxFnLnrAfYnbwz2S8KJ1MWVmWn2ER, but NO token ID. Cannot save/check.
+2025-05-19 22:31:30,862 - INFO - 
+>>> Detected potential Migrate tx: 4gChPwWYPxLyhWa1JLZcMfiJbTWZTaTE9biQtJXQCJGQGtEjuRdWPSK7SQG1ZZbaRt9jShtx52PQhvLkhz6ad7ct <<<
+2025-05-19 22:31:31,560 - WARNING - ❌ Tx 4gChPwWYPxLyhWa1JLZcMfiJbTWZTaTE9biQtJXQCJGQGtEjuRdWPSK7SQG1ZZbaRt9jShtx52PQhvLkhz6ad7ct (Migrate) FAILED. TxErr: {'InstructionError': [6, 'MaxInstructionTraceLengthExceeded']}, MetaErr: None
+2025-05-19 22:31:34,695 - INFO - 
+>>> Detected potential Migrate tx: 3f4VdZoDEFGNCfMQtPKAaHiUbqBawDfypYKpnpxsX9zn3vr1cgjhhWWT5W5JRqjcZBR1km3tFvMGJuFqta6ZWnZ8 <<<
+2025-05-19 22:31:34,984 - INFO - ✅ Tx 3f4VdZoDEFGNCfMQtPKAaHiUbqBawDfypYKpnpxsX9zn3vr1cgjhhWWT5W5JRqjcZBR1km3tFvMGJuFqta6ZWnZ8 successful. Processing...
+2025-05-19 22:31:34,984 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: BZMuhFS9Uo8nA7H4x4LU8evAn2cD9Q5hRHQ5roixpump for tx 3f4VdZoDEF.
+2025-05-19 22:31:34,984 - INFO - [Pool Extract] Extracted pool address: Hvcat7faM5tqpNXCym4ty1XComnyNAa5yeKyJoVBVhNs using fixed index 9 from 'instructions' key for tx 3f4VdZoDEF.
+2025-05-19 22:31:34,984 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): BZMuhFS9Uo8nA7H4x4LU8evAn2cD9Q5hRHQ5roixpump | Pool: Hvcat7faM5tqpNXCym4ty1XComnyNAa5yeKyJoVBVhNs
+2025-05-19 22:31:34,984 - INFO - 
+--- [Check] Starting safety checks for token: BZMuhFS9Uo8nA7H4x4LU8evAn2cD9Q5hRHQ5roixpump ---
+2025-05-19 22:31:34,984 - INFO - [Check] LP Address to exclude from concentration: Hvcat7faM5tqpNXCym4ty1XComnyNAa5yeKyJoVBVhNs
+2025-05-19 22:31:35,166 - INFO - [Check] Token: SERHOU (BZMuhFS9Uo8nA7H4x4LU8evAn2cD9Q5hRHQ5roixpump), Decimals: 6
+2025-05-19 22:31:35,166 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:31:35,166 - INFO - [Check] Fetching top 10 holders for BZMuhFS9Uo8nA7H4x4LU8evAn2cD9Q5hRHQ5roixpump (Helius)...
+2025-05-19 22:31:38,302 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:31:38,302 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:31:38,302 - INFO - [Check]   Excluded LP Hvcat7... from concentration analysis.
+2025-05-19 22:31:38,302 - INFO - [Check]   Analyzing top non-LP holder: AZk4Wu...
+2025-05-19 22:31:38,302 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:31:38,302 - WARNING - [Check]   Top non-LP Holder (AZk4Wu...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:31:38,302 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:31:38,302 - INFO - Token ID BZMuhFS9Uo8nA7H4x4LU8evAn2cD9Q5hRHQ5roixpump FAILED safety checks. Not saving.
+2025-05-19 22:32:04,584 - INFO - 
+>>> Detected potential Migrate tx: sam8bk3TkPvX8iPBhLXs1vph9Z5BV3R9ix4YJut7cTRkRPPG8R315z7ufx8MgyASiEuoMuDMrgELnuXNxsD8aJx <<<
+2025-05-19 22:32:04,979 - INFO - ✅ Tx sam8bk3TkPvX8iPBhLXs1vph9Z5BV3R9ix4YJut7cTRkRPPG8R315z7ufx8MgyASiEuoMuDMrgELnuXNxsD8aJx successful. Processing...
+2025-05-19 22:32:04,979 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx sam8bk3TkP.
+2025-05-19 22:32:04,979 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:32:04,979 - INFO - [Pool Extract] Extracted pool address: 77XRqxjE6gTQqeD7khL1YagCXNsEpMSWYxm4EM514KNT using fixed index 9 from 'instructions' key for tx sam8bk3TkP.
+2025-05-19 22:32:04,979 - WARNING - Extracted Pool 77XRqxjE6gTQqeD7khL1YagCXNsEpMSWYxm4EM514KNT for sam8bk3TkPvX8iPBhLXs1vph9Z5BV3R9ix4YJut7cTRkRPPG8R315z7ufx8MgyASiEuoMuDMrgELnuXNxsD8aJx, but NO token ID. Cannot save/check.
+2025-05-19 22:34:44,211 - INFO - 
+>>> Detected potential Migrate tx: 3HrznELfLa8d71wQNwQ3htgHqfojjJ7uUZb73KDLCwF8zADxthipxjLvLSetC2LUDxKip6hgRcwHsoq7wgKCsc3n <<<
+2025-05-19 22:34:45,188 - INFO - ✅ Tx 3HrznELfLa8d71wQNwQ3htgHqfojjJ7uUZb73KDLCwF8zADxthipxjLvLSetC2LUDxKip6hgRcwHsoq7wgKCsc3n successful. Processing...
+2025-05-19 22:34:45,188 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump for tx 3HrznELfLa.
+2025-05-19 22:34:45,188 - INFO - [Pool Extract] Extracted pool address: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ using fixed index 9 from 'instructions' key for tx 3HrznELfLa.
+2025-05-19 22:34:45,188 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump | Pool: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:34:45,188 - INFO - 
+--- [Check] Starting safety checks for token: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump ---
+2025-05-19 22:34:45,188 - INFO - [Check] LP Address to exclude from concentration: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:34:45,401 - INFO - [Check] Token: jeffery (3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump), Decimals: 6
+2025-05-19 22:34:45,401 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:34:45,401 - INFO - [Check] Fetching top 10 holders for 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump (Helius)...
+2025-05-19 22:34:48,588 - INFO - [Check] Top Holder Concentration Check for jeffery (checking top 1 non-LP holder)...
+2025-05-19 22:34:48,588 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:34:48,588 - INFO - [Check]   Excluded LP 4vbncL... from concentration analysis.
+2025-05-19 22:34:48,588 - INFO - [Check]   Analyzing top non-LP holder: 9F3wsE...
+2025-05-19 22:34:48,588 - WARNING - [Check] !!! Token jeffery FAILED Top Holder Concentration check !!!
+2025-05-19 22:34:48,588 - WARNING - [Check]   Top non-LP Holder (9F3wsE...) owns 67887828.872967 tokens (UI), which is 135.78% of the 50000000 (UI) reference supply.
+2025-05-19 22:34:48,588 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:34:48,588 - INFO - Token ID 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump FAILED safety checks. Not saving.
+2025-05-19 22:34:48,589 - INFO - 
+>>> Detected potential Migrate tx: 4xGSPZZPhGwzgWiC1Bi7HBPFLfa9FfyrY1CBtRUAcvUv6rSkswfsYTydHK6G59giXrzbAE8yD2STVznwHmMf5AZ4 <<<
+2025-05-19 22:34:49,034 - INFO - ✅ Tx 4xGSPZZPhGwzgWiC1Bi7HBPFLfa9FfyrY1CBtRUAcvUv6rSkswfsYTydHK6G59giXrzbAE8yD2STVznwHmMf5AZ4 successful. Processing...
+2025-05-19 22:34:49,034 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump for tx 4xGSPZZPhG.
+2025-05-19 22:34:49,034 - INFO - [Pool Extract] Extracted pool address: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ using fixed index 9 from 'instructions' key for tx 4xGSPZZPhG.
+2025-05-19 22:34:49,034 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump | Pool: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:34:49,034 - INFO - 
+--- [Check] Starting safety checks for token: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump ---
+2025-05-19 22:34:49,035 - INFO - [Check] LP Address to exclude from concentration: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:34:49,277 - INFO - [Check] Token: jeffery (3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump), Decimals: 6
+2025-05-19 22:34:49,277 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:34:49,277 - INFO - [Check] Fetching top 10 holders for 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump (Helius)...
+2025-05-19 22:34:52,502 - INFO - [Check] Top Holder Concentration Check for jeffery (checking top 1 non-LP holder)...
+2025-05-19 22:34:52,503 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:34:52,503 - INFO - [Check]   Excluded LP 4vbncL... from concentration analysis.
+2025-05-19 22:34:52,503 - INFO - [Check]   Analyzing top non-LP holder: 9F3wsE...
+2025-05-19 22:34:52,503 - WARNING - [Check] !!! Token jeffery FAILED Top Holder Concentration check !!!
+2025-05-19 22:34:52,503 - WARNING - [Check]   Top non-LP Holder (9F3wsE...) owns 67887828.872967 tokens (UI), which is 135.78% of the 50000000 (UI) reference supply.
+2025-05-19 22:34:52,503 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:34:52,503 - INFO - Token ID 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump FAILED safety checks. Not saving.
+2025-05-19 22:34:52,503 - INFO - 
+>>> Detected potential Migrate tx: 5Qiygb229UViTn9yJg9GPoBuKsnVFsVXPZLuzqDe72RLYvyF7vPPxY8pffa6K1CbPGzECUomnM4CDuUvBDKDnUF6 <<<
+2025-05-19 22:34:53,149 - INFO - ✅ Tx 5Qiygb229UViTn9yJg9GPoBuKsnVFsVXPZLuzqDe72RLYvyF7vPPxY8pffa6K1CbPGzECUomnM4CDuUvBDKDnUF6 successful. Processing...
+2025-05-19 22:34:53,149 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump for tx 5Qiygb229U.
+2025-05-19 22:34:53,149 - INFO - [Pool Extract] Extracted pool address: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ using fixed index 9 from 'instructions' key for tx 5Qiygb229U.
+2025-05-19 22:34:53,149 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump | Pool: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:34:53,149 - INFO - 
+--- [Check] Starting safety checks for token: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump ---
+2025-05-19 22:34:53,149 - INFO - [Check] LP Address to exclude from concentration: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:34:53,427 - INFO - [Check] Token: jeffery (3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump), Decimals: 6
+2025-05-19 22:34:53,427 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:34:53,427 - INFO - [Check] Fetching top 10 holders for 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump (Helius)...
+2025-05-19 22:34:56,662 - INFO - [Check] Top Holder Concentration Check for jeffery (checking top 1 non-LP holder)...
+2025-05-19 22:34:56,662 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:34:56,662 - INFO - [Check]   Excluded LP 4vbncL... from concentration analysis.
+2025-05-19 22:34:56,662 - INFO - [Check]   Analyzing top non-LP holder: 9F3wsE...
+2025-05-19 22:34:56,662 - WARNING - [Check] !!! Token jeffery FAILED Top Holder Concentration check !!!
+2025-05-19 22:34:56,662 - WARNING - [Check]   Top non-LP Holder (9F3wsE...) owns 54310263.098374 tokens (UI), which is 108.62% of the 50000000 (UI) reference supply.
+2025-05-19 22:34:56,662 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:34:56,662 - INFO - Token ID 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump FAILED safety checks. Not saving.
+2025-05-19 22:34:56,664 - INFO - 
+>>> Detected potential Migrate tx: 3BqNhiSGSZDLFpNgZ6voawexrk6GhyciWquqhYmaciXULXGgWWt6fhW4DDdFJWBkUfqKQoEbCaKTJ5FySRuUBKZ6 <<<
+2025-05-19 22:34:57,193 - WARNING - ❌ Tx 3BqNhiSGSZDLFpNgZ6voawexrk6GhyciWquqhYmaciXULXGgWWt6fhW4DDdFJWBkUfqKQoEbCaKTJ5FySRuUBKZ6 (Migrate) FAILED. TxErr: {'InstructionError': [7, {'Custom': 6002}]}, MetaErr: None
+2025-05-19 22:34:57,193 - INFO - 
+>>> Detected potential Migrate tx: XFp9e6yad9dRLUE4EkAZVsfRtdiisvUcrLMqsECK1zCmfGtgofsdNSPaZtmAEHnE1E8v7x3T43M2QnomFn4wonc <<<
+2025-05-19 22:34:57,750 - INFO - ✅ Tx XFp9e6yad9dRLUE4EkAZVsfRtdiisvUcrLMqsECK1zCmfGtgofsdNSPaZtmAEHnE1E8v7x3T43M2QnomFn4wonc successful. Processing...
+2025-05-19 22:34:57,750 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump for tx XFp9e6yad9.
+2025-05-19 22:34:57,750 - INFO - [Pool Extract] Extracted pool address: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ using fixed index 9 from 'instructions' key for tx XFp9e6yad9.
+2025-05-19 22:34:57,750 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump | Pool: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:34:57,750 - INFO - 
+--- [Check] Starting safety checks for token: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump ---
+2025-05-19 22:34:57,750 - INFO - [Check] LP Address to exclude from concentration: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:34:57,940 - INFO - [Check] Token: jeffery (3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump), Decimals: 6
+2025-05-19 22:34:57,941 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:34:57,941 - INFO - [Check] Fetching top 10 holders for 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump (Helius)...
+2025-05-19 22:35:01,178 - INFO - [Check] Top Holder Concentration Check for jeffery (checking top 1 non-LP holder)...
+2025-05-19 22:35:01,178 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:35:01,178 - INFO - [Check]   Excluded LP 4vbncL... from concentration analysis.
+2025-05-19 22:35:01,178 - INFO - [Check]   Analyzing top non-LP holder: 9F3wsE...
+2025-05-19 22:35:01,178 - WARNING - [Check] !!! Token jeffery FAILED Top Holder Concentration check !!!
+2025-05-19 22:35:01,178 - WARNING - [Check]   Top non-LP Holder (9F3wsE...) owns 54310263.098374 tokens (UI), which is 108.62% of the 50000000 (UI) reference supply.
+2025-05-19 22:35:01,178 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:35:01,178 - INFO - Token ID 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump FAILED safety checks. Not saving.
+2025-05-19 22:35:01,180 - INFO - 
+>>> Detected potential Migrate tx: 2C9n7odEZCVhF4ip7CQQsFt5BqxrH5fiFBRMz2CwkpF3YNuuDvGtZBaT14YPSjwykCwzYghjE9nd5hAfhTqr4ebY <<<
+2025-05-19 22:35:01,734 - INFO - ✅ Tx 2C9n7odEZCVhF4ip7CQQsFt5BqxrH5fiFBRMz2CwkpF3YNuuDvGtZBaT14YPSjwykCwzYghjE9nd5hAfhTqr4ebY successful. Processing...
+2025-05-19 22:35:01,734 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump for tx 2C9n7odEZC.
+2025-05-19 22:35:01,734 - INFO - [Pool Extract] Extracted pool address: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ using fixed index 9 from 'instructions' key for tx 2C9n7odEZC.
+2025-05-19 22:35:01,734 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump | Pool: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:35:01,734 - INFO - 
+--- [Check] Starting safety checks for token: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump ---
+2025-05-19 22:35:01,734 - INFO - [Check] LP Address to exclude from concentration: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:35:02,152 - INFO - [Check] Token: jeffery (3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump), Decimals: 6
+2025-05-19 22:35:02,152 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:35:02,152 - INFO - [Check] Fetching top 10 holders for 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump (Helius)...
+2025-05-19 22:35:05,310 - INFO - [Check] Top Holder Concentration Check for jeffery (checking top 1 non-LP holder)...
+2025-05-19 22:35:05,310 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:35:05,310 - INFO - [Check]   Excluded LP 4vbncL... from concentration analysis.
+2025-05-19 22:35:05,310 - INFO - [Check]   Analyzing top non-LP holder: 9F3wsE...
+2025-05-19 22:35:05,310 - WARNING - [Check] !!! Token jeffery FAILED Top Holder Concentration check !!!
+2025-05-19 22:35:05,310 - WARNING - [Check]   Top non-LP Holder (9F3wsE...) owns 54310263.098374 tokens (UI), which is 108.62% of the 50000000 (UI) reference supply.
+2025-05-19 22:35:05,310 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:35:05,310 - INFO - Token ID 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump FAILED safety checks. Not saving.
+2025-05-19 22:35:05,310 - INFO - 
+>>> Detected potential Migrate tx: 2KmutMZGv3nS7Ehbw2BKKyiu9ZW6T7jkTMgMw3ssVzcXzYSZETg7S4ZkWjyPs8oZsPZkmBZWz7UBimnsFwkzMc1B <<<
+2025-05-19 22:35:05,862 - INFO - ✅ Tx 2KmutMZGv3nS7Ehbw2BKKyiu9ZW6T7jkTMgMw3ssVzcXzYSZETg7S4ZkWjyPs8oZsPZkmBZWz7UBimnsFwkzMc1B successful. Processing...
+2025-05-19 22:35:05,862 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump for tx 2KmutMZGv3.
+2025-05-19 22:35:05,862 - INFO - [Pool Extract] Extracted pool address: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ using fixed index 9 from 'instructions' key for tx 2KmutMZGv3.
+2025-05-19 22:35:05,862 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump | Pool: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:35:05,862 - INFO - 
+--- [Check] Starting safety checks for token: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump ---
+2025-05-19 22:35:05,862 - INFO - [Check] LP Address to exclude from concentration: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:35:06,047 - INFO - [Check] Token: jeffery (3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump), Decimals: 6
+2025-05-19 22:35:06,047 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:35:06,047 - INFO - [Check] Fetching top 10 holders for 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump (Helius)...
+2025-05-19 22:35:09,288 - INFO - [Check] Top Holder Concentration Check for jeffery (checking top 1 non-LP holder)...
+2025-05-19 22:35:09,289 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:35:09,289 - INFO - [Check]   Excluded LP 4vbncL... from concentration analysis.
+2025-05-19 22:35:09,289 - INFO - [Check]   Analyzing top non-LP holder: 9F3wsE...
+2025-05-19 22:35:09,289 - INFO - [Check] Token jeffery PASSED Top Holder Concentration check.
+2025-05-19 22:35:09,289 - INFO - [Check] Fresh Wallet Check for jeffery...
+2025-05-19 22:35:15,134 - INFO - [Check] Fresh Wallet: Max wallets with first swap in a 48hr window: 1
+2025-05-19 22:35:15,134 - INFO - [Check] Token jeffery PASSED Fresh Wallet check.
+2025-05-19 22:35:15,134 - INFO - [Check] Insider Check for jeffery...
+2025-05-19 22:35:15,134 - INFO - [Check] Insider: Skipping known LP address 4vbncL... for insider analysis.
+2025-05-19 22:35:15,134 - INFO - [Check] Insider: Analyzing Holder #2: 9F3wsE...
+2025-05-19 22:35:15,639 - INFO - [Check] Moralis (Buys): Wallet 9F3wsE, Querying for Token 3Kj8qr...
+2025-05-19 22:35:16,285 - INFO - [Check]   Wallet 9F3wsE: Balance UI 36387876.275911, Moralis Bought UI 166394184.407043 (Token: 3Kj8qr)
+2025-05-19 22:35:16,285 - INFO - [Check] Insider: Analyzing Holder #3: H6pCuJ...
+2025-05-19 22:35:16,790 - INFO - [Check] Moralis (Buys): Wallet H6pCuJ, Querying for Token 3Kj8qr...
+2025-05-19 22:35:18,909 - INFO - [Check]   Wallet H6pCuJ: Balance UI 31777288.793076, Moralis Bought UI 31777288.793076 (Token: 3Kj8qr)
+2025-05-19 22:35:18,910 - INFO - [Check] Insider: Analyzing Holder #4: 3ZtwP8...
+2025-05-19 22:35:19,415 - INFO - [Check] Moralis (Buys): Wallet 3ZtwP8, Querying for Token 3Kj8qr...
+2025-05-19 22:35:24,154 - ERROR - HTTPError 500 for https://solana-gateway.moralis.io/account/mainnet/3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ/swaps: 500 Server Error: Internal Server Error for url: https://solana-gateway.moralis.io/account/mainnet/3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ/swaps?limit=100&order=ASC&tokenAddress=3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump&transactionTypes=buy
+2025-05-19 22:35:24,156 - INFO - [Check]   Wallet 3ZtwP8: Balance UI 30475360.263080, Moralis Bought UI 0.000000 (Token: 3Kj8qr)
+2025-05-19 22:35:24,156 - WARNING - [Check] !!! Potential Insider Wallet !!! 3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ for jeffery
+2025-05-19 22:35:24,156 - WARNING - [Check]   Excess UI: 30475360.263080 (using Moralis buys for token 3Kj8qr)
+2025-05-19 22:35:24,156 - INFO - [Check] Insider: Analyzing Holder #5: FsMaCL...
+2025-05-19 22:35:24,659 - INFO - [Check] Moralis (Buys): Wallet FsMaCL, Querying for Token 3Kj8qr...
+2025-05-19 22:35:25,841 - INFO - [Check]   Wallet FsMaCL: Balance UI 29165249.366634, Moralis Bought UI 51849332.207349 (Token: 3Kj8qr)
+2025-05-19 22:35:25,841 - INFO - [Check] Insider: Analyzing Holder #6: Er5yuL...
+2025-05-19 22:35:26,342 - INFO - [Check] Moralis (Buys): Wallet Er5yuL, Querying for Token 3Kj8qr...
+2025-05-19 22:35:27,998 - INFO - [Check]   Wallet Er5yuL: Balance UI 26702332.458804, Moralis Bought UI 26702332.458804 (Token: 3Kj8qr)
+2025-05-19 22:35:27,998 - INFO - [Check] Insider: Analyzing Holder #7: CQok5N...
+2025-05-19 22:35:28,503 - INFO - [Check] Moralis (Buys): Wallet CQok5N, Querying for Token 3Kj8qr...
+2025-05-19 22:35:29,046 - INFO - [Check]   Wallet CQok5N: Balance UI 21775011.627957, Moralis Bought UI 40184565.864739 (Token: 3Kj8qr)
+2025-05-19 22:35:29,046 - INFO - [Check] Insider: Analyzing Holder #8: 5HFPvq...
+2025-05-19 22:35:29,551 - INFO - [Check] Moralis (Buys): Wallet 5HFPvq, Querying for Token 3Kj8qr...
+2025-05-19 22:35:30,203 - INFO - [Check]   Wallet 5HFPvq: Balance UI 21477226.771545, Moralis Bought UI 49117735.093079 (Token: 3Kj8qr)
+2025-05-19 22:35:30,204 - INFO - [Check] Insider: Analyzing Holder #9: FxSuDZ...
+2025-05-19 22:35:30,704 - INFO - [Check] Moralis (Buys): Wallet FxSuDZ, Querying for Token 3Kj8qr...
+2025-05-19 22:35:33,700 - INFO - [Check]   Wallet FxSuDZ: Balance UI 19581685.478841, Moralis Bought UI 19581685.478841 (Token: 3Kj8qr)
+2025-05-19 22:35:33,700 - INFO - [Check] Insider: Analyzing Holder #10: 2TT32e...
+2025-05-19 22:35:34,204 - INFO - [Check] Moralis (Buys): Wallet 2TT32e, Querying for Token 3Kj8qr...
+2025-05-19 22:35:34,459 - INFO - [Check]   Wallet 2TT32e: Balance UI 17635746.008955, Moralis Bought UI 17635746.008955 (Token: 3Kj8qr)
+2025-05-19 22:35:34,459 - INFO - [Check] Insider Check for jeffery: Found 1 potential insider(s) based on Moralis data for token ID '3Kj8qr'.
+2025-05-19 22:35:34,459 - INFO - [Check] Token jeffery PASSED Insider check.
+2025-05-19 22:35:34,459 - INFO - --- [Check] Token jeffery (3Kj8qr) PASSED ALL SAFETY CHECKS. ---
+2025-05-19 22:35:34,459 - INFO - Saved to file: Token=3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump, Pool=4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:35:34,459 - INFO - 
+>>> Detected potential Migrate tx: 5ucfbgxvoSPpx9jQNxoQDNfcibGnRMNqsAhikb8H6zECH2mw8jgzGuv2WX9gVwk6PbAkmpwZNDPpNDv9gUg8u8Dj <<<
+2025-05-19 22:35:34,974 - INFO - ✅ Tx 5ucfbgxvoSPpx9jQNxoQDNfcibGnRMNqsAhikb8H6zECH2mw8jgzGuv2WX9gVwk6PbAkmpwZNDPpNDv9gUg8u8Dj successful. Processing...
+2025-05-19 22:35:34,974 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump for tx 5ucfbgxvoS.
+2025-05-19 22:35:34,974 - INFO - [Pool Extract] Extracted pool address: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ using fixed index 9 from 'instructions' key for tx 5ucfbgxvoS.
+2025-05-19 22:35:34,974 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump | Pool: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:35:34,974 - INFO - 
+--- [Check] Starting safety checks for token: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump ---
+2025-05-19 22:35:34,974 - INFO - [Check] LP Address to exclude from concentration: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:35:35,194 - INFO - [Check] Token: jeffery (3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump), Decimals: 6
+2025-05-19 22:35:35,194 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:35:35,195 - INFO - [Check] Fetching top 10 holders for 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump (Helius)...
+2025-05-19 22:35:38,399 - INFO - [Check] Top Holder Concentration Check for jeffery (checking top 1 non-LP holder)...
+2025-05-19 22:35:38,399 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:35:38,399 - INFO - [Check]   Excluded LP 4vbncL... from concentration analysis.
+2025-05-19 22:35:38,399 - INFO - [Check]   Analyzing top non-LP holder: 3ZtwP8...
+2025-05-19 22:35:38,399 - INFO - [Check] Token jeffery PASSED Top Holder Concentration check.
+2025-05-19 22:35:38,399 - INFO - [Check] Fresh Wallet Check for jeffery...
+2025-05-19 22:35:44,297 - INFO - [Check] Fresh Wallet: Max wallets with first swap in a 48hr window: 2
+2025-05-19 22:35:44,298 - INFO - [Check] Token jeffery PASSED Fresh Wallet check.
+2025-05-19 22:35:44,298 - INFO - [Check] Insider Check for jeffery...
+2025-05-19 22:35:44,298 - INFO - [Check] Insider: Skipping known LP address 4vbncL... for insider analysis.
+2025-05-19 22:35:44,298 - INFO - [Check] Insider: Analyzing Holder #2: 3ZtwP8...
+2025-05-19 22:35:44,803 - INFO - [Check] Moralis (Buys): Wallet 3ZtwP8, Querying for Token 3Kj8qr...
+2025-05-19 22:35:49,543 - ERROR - HTTPError 500 for https://solana-gateway.moralis.io/account/mainnet/3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ/swaps: 500 Server Error: Internal Server Error for url: https://solana-gateway.moralis.io/account/mainnet/3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ/swaps?limit=100&order=ASC&tokenAddress=3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump&transactionTypes=buy
+2025-05-19 22:35:49,543 - INFO - [Check]   Wallet 3ZtwP8: Balance UI 40783934.098475, Moralis Bought UI 0.000000 (Token: 3Kj8qr)
+2025-05-19 22:35:49,543 - WARNING - [Check] !!! Potential Insider Wallet !!! 3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ for jeffery
+2025-05-19 22:35:49,543 - WARNING - [Check]   Excess UI: 40783934.098475 (using Moralis buys for token 3Kj8qr)
+2025-05-19 22:35:49,543 - INFO - [Check] Insider: Analyzing Holder #3: 9ogeCJ...
+2025-05-19 22:35:50,048 - INFO - [Check] Moralis (Buys): Wallet 9ogeCJ, Querying for Token 3Kj8qr...
+2025-05-19 22:35:50,422 - INFO - [Check]   Wallet 9ogeCJ: Balance UI 28307623.971948, Moralis Bought UI 42214810.980165 (Token: 3Kj8qr)
+2025-05-19 22:35:50,422 - INFO - [Check] Insider: Analyzing Holder #4: Er5yuL...
+2025-05-19 22:35:50,924 - INFO - [Check] Moralis (Buys): Wallet Er5yuL, Querying for Token 3Kj8qr...
+2025-05-19 22:35:53,791 - INFO - [Check]   Wallet Er5yuL: Balance UI 26702332.458804, Moralis Bought UI 26702332.458804 (Token: 3Kj8qr)
+2025-05-19 22:35:53,792 - INFO - [Check] Insider: Analyzing Holder #5: 7q5MVn...
+2025-05-19 22:35:54,297 - INFO - [Check] Moralis (Buys): Wallet 7q5MVn, Querying for Token 3Kj8qr...
+2025-05-19 22:35:54,620 - INFO - [Check]   Wallet 7q5MVn: Balance UI 23574746.384096, Moralis Bought UI 23574746.384096 (Token: 3Kj8qr)
+2025-05-19 22:35:54,620 - INFO - [Check] Insider: Analyzing Holder #6: FxSuDZ...
+2025-05-19 22:35:55,121 - INFO - [Check] Moralis (Buys): Wallet FxSuDZ, Querying for Token 3Kj8qr...
+2025-05-19 22:35:58,556 - INFO - [Check]   Wallet FxSuDZ: Balance UI 19581685.478841, Moralis Bought UI 19581685.478841 (Token: 3Kj8qr)
+2025-05-19 22:35:58,556 - INFO - [Check] Insider: Analyzing Holder #7: GCFjKN...
+2025-05-19 22:35:59,061 - INFO - [Check] Moralis (Buys): Wallet GCFjKN, Querying for Token 3Kj8qr...
+2025-05-19 22:35:59,737 - INFO - [Check]   Wallet GCFjKN: Balance UI 18154036.492751, Moralis Bought UI 18154036.492751 (Token: 3Kj8qr)
+2025-05-19 22:35:59,737 - INFO - [Check] Insider: Analyzing Holder #8: 2TT32e...
+2025-05-19 22:36:00,242 - INFO - [Check] Moralis (Buys): Wallet 2TT32e, Querying for Token 3Kj8qr...
+2025-05-19 22:36:00,476 - INFO - [Check]   Wallet 2TT32e: Balance UI 17635746.008955, Moralis Bought UI 17635746.008955 (Token: 3Kj8qr)
+2025-05-19 22:36:00,476 - INFO - [Check] Insider: Analyzing Holder #9: 9EyPAM...
+2025-05-19 22:36:00,977 - INFO - [Check] Moralis (Buys): Wallet 9EyPAM, Querying for Token 3Kj8qr...
+2025-05-19 22:36:01,533 - INFO - [Check]   Wallet 9EyPAM: Balance UI 17605858.930210, Moralis Bought UI 17605858.930210 (Token: 3Kj8qr)
+2025-05-19 22:36:01,533 - INFO - [Check] Insider: Analyzing Holder #10: Ag1XBp...
+2025-05-19 22:36:02,037 - INFO - [Check] Moralis (Buys): Wallet Ag1XBp, Querying for Token 3Kj8qr...
+2025-05-19 22:36:02,237 - INFO - [Check]   Wallet Ag1XBp: Balance UI 17035264.786412, Moralis Bought UI 17035264.786412 (Token: 3Kj8qr)
+2025-05-19 22:36:02,237 - INFO - [Check] Insider Check for jeffery: Found 1 potential insider(s) based on Moralis data for token ID '3Kj8qr'.
+2025-05-19 22:36:02,237 - INFO - [Check] Token jeffery PASSED Insider check.
+2025-05-19 22:36:02,237 - INFO - --- [Check] Token jeffery (3Kj8qr) PASSED ALL SAFETY CHECKS. ---
+2025-05-19 22:36:02,238 - INFO - Saved to file: Token=3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump, Pool=4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:36:02,238 - INFO - 
+>>> Detected potential Migrate tx: Mk5bm9hiKJWQGYNLERKaXJ73drTWQfmRk5yvKtYpBsqBocyXhjJvrcNWagr1TGXMntjjaUQudG7jpisNapQEerV <<<
+2025-05-19 22:36:02,771 - INFO - ✅ Tx Mk5bm9hiKJWQGYNLERKaXJ73drTWQfmRk5yvKtYpBsqBocyXhjJvrcNWagr1TGXMntjjaUQudG7jpisNapQEerV successful. Processing...
+2025-05-19 22:36:02,771 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump for tx Mk5bm9hiKJ.
+2025-05-19 22:36:02,771 - INFO - [Pool Extract] Extracted pool address: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ using fixed index 9 from 'instructions' key for tx Mk5bm9hiKJ.
+2025-05-19 22:36:02,771 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump | Pool: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:36:02,771 - INFO - 
+--- [Check] Starting safety checks for token: 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump ---
+2025-05-19 22:36:02,771 - INFO - [Check] LP Address to exclude from concentration: 4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:36:02,958 - INFO - [Check] Token: jeffery (3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump), Decimals: 6
+2025-05-19 22:36:02,958 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:36:02,958 - INFO - [Check] Fetching top 10 holders for 3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump (Helius)...
+2025-05-19 22:36:06,035 - INFO - [Check] Top Holder Concentration Check for jeffery (checking top 1 non-LP holder)...
+2025-05-19 22:36:06,035 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:36:06,035 - INFO - [Check]   Excluded LP 4vbncL... from concentration analysis.
+2025-05-19 22:36:06,035 - INFO - [Check]   Analyzing top non-LP holder: 3ZtwP8...
+2025-05-19 22:36:06,035 - INFO - [Check] Token jeffery PASSED Top Holder Concentration check.
+2025-05-19 22:36:06,035 - INFO - [Check] Fresh Wallet Check for jeffery...
+2025-05-19 22:36:11,726 - INFO - [Check] Fresh Wallet: Max wallets with first swap in a 48hr window: 2
+2025-05-19 22:36:11,726 - INFO - [Check] Token jeffery PASSED Fresh Wallet check.
+2025-05-19 22:36:11,726 - INFO - [Check] Insider Check for jeffery...
+2025-05-19 22:36:11,726 - INFO - [Check] Insider: Skipping known LP address 4vbncL... for insider analysis.
+2025-05-19 22:36:11,726 - INFO - [Check] Insider: Analyzing Holder #2: 3ZtwP8...
+2025-05-19 22:36:12,231 - INFO - [Check] Moralis (Buys): Wallet 3ZtwP8, Querying for Token 3Kj8qr...
+2025-05-19 22:36:16,891 - ERROR - HTTPError 500 for https://solana-gateway.moralis.io/account/mainnet/3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ/swaps: 500 Server Error: Internal Server Error for url: https://solana-gateway.moralis.io/account/mainnet/3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ/swaps?limit=100&order=ASC&tokenAddress=3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump&transactionTypes=buy
+2025-05-19 22:36:16,892 - INFO - [Check]   Wallet 3ZtwP8: Balance UI 48599430.172628, Moralis Bought UI 0.000000 (Token: 3Kj8qr)
+2025-05-19 22:36:16,892 - WARNING - [Check] !!! Potential Insider Wallet !!! 3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ for jeffery
+2025-05-19 22:36:16,892 - WARNING - [Check]   Excess UI: 48599430.172628 (using Moralis buys for token 3Kj8qr)
+2025-05-19 22:36:16,892 - INFO - [Check] Insider: Analyzing Holder #3: 9ogeCJ...
+2025-05-19 22:36:17,397 - INFO - [Check] Moralis (Buys): Wallet 9ogeCJ, Querying for Token 3Kj8qr...
+2025-05-19 22:36:17,990 - INFO - [Check]   Wallet 9ogeCJ: Balance UI 28307623.971948, Moralis Bought UI 42214810.980165 (Token: 3Kj8qr)
+2025-05-19 22:36:17,990 - INFO - [Check] Insider: Analyzing Holder #4: 2FWPMR...
+2025-05-19 22:36:18,495 - INFO - [Check] Moralis (Buys): Wallet 2FWPMR, Querying for Token 3Kj8qr...
+2025-05-19 22:36:18,865 - INFO - [Check]   Wallet 2FWPMR: Balance UI 27028503.891484, Moralis Bought UI 27028503.891484 (Token: 3Kj8qr)
+2025-05-19 22:36:18,865 - INFO - [Check] Insider: Analyzing Holder #5: Er5yuL...
+2025-05-19 22:36:19,370 - INFO - [Check] Moralis (Buys): Wallet Er5yuL, Querying for Token 3Kj8qr...
+2025-05-19 22:36:20,900 - INFO - [Check]   Wallet Er5yuL: Balance UI 26702332.458804, Moralis Bought UI 26702332.458804 (Token: 3Kj8qr)
+2025-05-19 22:36:20,900 - INFO - [Check] Insider: Analyzing Holder #6: GFQdy2...
+2025-05-19 22:36:21,406 - INFO - [Check] Moralis (Buys): Wallet GFQdy2, Querying for Token 3Kj8qr...
+2025-05-19 22:36:26,080 - ERROR - HTTPError 500 for https://solana-gateway.moralis.io/account/mainnet/GFQdy2PD6BHD5AtynbVum1H8XkWtmAUyKUC7GSKXZEYe/swaps: 500 Server Error: Internal Server Error for url: https://solana-gateway.moralis.io/account/mainnet/GFQdy2PD6BHD5AtynbVum1H8XkWtmAUyKUC7GSKXZEYe/swaps?limit=100&order=ASC&tokenAddress=3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump&transactionTypes=buy
+2025-05-19 22:36:26,081 - INFO - [Check]   Wallet GFQdy2: Balance UI 21902628.162561, Moralis Bought UI 0.000000 (Token: 3Kj8qr)
+2025-05-19 22:36:26,081 - WARNING - [Check] !!! Potential Insider Wallet !!! GFQdy2PD6BHD5AtynbVum1H8XkWtmAUyKUC7GSKXZEYe for jeffery
+2025-05-19 22:36:26,081 - WARNING - [Check]   Excess UI: 21902628.162561 (using Moralis buys for token 3Kj8qr)
+2025-05-19 22:36:26,081 - INFO - [Check] Insider: Analyzing Holder #7: FxSuDZ...
+2025-05-19 22:36:26,584 - INFO - [Check] Moralis (Buys): Wallet FxSuDZ, Querying for Token 3Kj8qr...
+2025-05-19 22:36:29,853 - INFO - [Check]   Wallet FxSuDZ: Balance UI 19581685.478841, Moralis Bought UI 19581685.478841 (Token: 3Kj8qr)
+2025-05-19 22:36:29,854 - INFO - [Check] Insider: Analyzing Holder #8: GCFjKN...
+2025-05-19 22:36:30,359 - INFO - [Check] Moralis (Buys): Wallet GCFjKN, Querying for Token 3Kj8qr...
+2025-05-19 22:36:31,061 - INFO - [Check]   Wallet GCFjKN: Balance UI 18154036.492751, Moralis Bought UI 18154036.492751 (Token: 3Kj8qr)
+2025-05-19 22:36:31,061 - INFO - [Check] Insider: Analyzing Holder #9: DEgux5...
+2025-05-19 22:36:31,566 - INFO - [Check] Moralis (Buys): Wallet DEgux5, Querying for Token 3Kj8qr...
+2025-05-19 22:36:33,119 - INFO - [Check]   Wallet DEgux5: Balance UI 18070717.091427, Moralis Bought UI 18070717.091427 (Token: 3Kj8qr)
+2025-05-19 22:36:33,119 - INFO - [Check] Insider: Analyzing Holder #10: Ag1XBp...
+2025-05-19 22:36:33,624 - INFO - [Check] Moralis (Buys): Wallet Ag1XBp, Querying for Token 3Kj8qr...
+2025-05-19 22:36:34,118 - INFO - [Check]   Wallet Ag1XBp: Balance UI 17035264.786412, Moralis Bought UI 17035264.786412 (Token: 3Kj8qr)
+2025-05-19 22:36:34,118 - INFO - [Check] Insider Check for jeffery: Found 2 potential insider(s) based on Moralis data for token ID '3Kj8qr'.
+2025-05-19 22:36:34,118 - INFO - [Check] Token jeffery PASSED Insider check.
+2025-05-19 22:36:34,118 - INFO - --- [Check] Token jeffery (3Kj8qr) PASSED ALL SAFETY CHECKS. ---
+2025-05-19 22:36:34,119 - INFO - Saved to file: Token=3Kj8qrJg1zHGS3muWj9SSSMMchddT8ps21ugaSBmpump, Pool=4vbncLFasYsEJNqzaxYnNR8Y5iVUoB18da9kpkBMyqBJ
+2025-05-19 22:36:34,120 - WARNING - WebSocket closed (sent 1011 (unexpected error) keepalive ping timeout; no close frame received). Reconnecting in 1s...
+2025-05-19 22:36:35,121 - INFO - Connecting to WebSocket: wss://mainnet.helius-rpc.com/?api-key=b224eb7d-83ab-443e-af1e-b08e79f12b83
+2025-05-19 22:36:35,271 - INFO - WebSocket connected.
+2025-05-19 22:36:35,312 - INFO - Sub confirmed: ID 182254
+2025-05-19 22:36:35,312 - INFO - ✅ Listening for Pump.fun migrations...
+2025-05-19 22:37:34,487 - INFO - 
+>>> Detected potential Migrate tx: 4gmU9wFVUkD7Dxdn6qq3GTedZ73JuY83aqLSX1sdfssy7QxxqTCCqaEiG8ddBJVfvckUQe4HepnEEWZct71fuX2H <<<
+2025-05-19 22:37:35,208 - INFO - ✅ Tx 4gmU9wFVUkD7Dxdn6qq3GTedZ73JuY83aqLSX1sdfssy7QxxqTCCqaEiG8ddBJVfvckUQe4HepnEEWZct71fuX2H successful. Processing...
+2025-05-19 22:37:35,208 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 2UCynPik7JavnQ6DejXtnFVGHj5EY2UJLUyvdMSmpump for tx 4gmU9wFVUk.
+2025-05-19 22:37:35,208 - INFO - [Pool Extract] Extracted pool address: 4gCFghfvk98vhQhV8PCoGRnVdywSQ25waJ4ftCfpR8F3 using fixed index 9 from 'instructions' key for tx 4gmU9wFVUk.
+2025-05-19 22:37:35,208 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 2UCynPik7JavnQ6DejXtnFVGHj5EY2UJLUyvdMSmpump | Pool: 4gCFghfvk98vhQhV8PCoGRnVdywSQ25waJ4ftCfpR8F3
+2025-05-19 22:37:35,208 - INFO - 
+--- [Check] Starting safety checks for token: 2UCynPik7JavnQ6DejXtnFVGHj5EY2UJLUyvdMSmpump ---
+2025-05-19 22:37:35,208 - INFO - [Check] LP Address to exclude from concentration: 4gCFghfvk98vhQhV8PCoGRnVdywSQ25waJ4ftCfpR8F3
+2025-05-19 22:37:35,411 - INFO - [Check] Token: modl (2UCynPik7JavnQ6DejXtnFVGHj5EY2UJLUyvdMSmpump), Decimals: 6
+2025-05-19 22:37:35,411 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:37:35,411 - INFO - [Check] Fetching top 10 holders for 2UCynPik7JavnQ6DejXtnFVGHj5EY2UJLUyvdMSmpump (Helius)...
+2025-05-19 22:37:38,518 - INFO - [Check] Top Holder Concentration Check for modl (checking top 1 non-LP holder)...
+2025-05-19 22:37:38,518 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:37:38,518 - INFO - [Check]   Excluded LP 4gCFgh... from concentration analysis.
+2025-05-19 22:37:38,518 - INFO - [Check]   Analyzing top non-LP holder: GLvHUp...
+2025-05-19 22:37:38,518 - WARNING - [Check] !!! Token modl FAILED Top Holder Concentration check !!!
+2025-05-19 22:37:38,518 - WARNING - [Check]   Top non-LP Holder (GLvHUp...) owns 100000000 tokens (UI), which is 200.00% of the 50000000 (UI) reference supply.
+2025-05-19 22:37:38,518 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:37:38,519 - INFO - Token ID 2UCynPik7JavnQ6DejXtnFVGHj5EY2UJLUyvdMSmpump FAILED safety checks. Not saving.
+2025-05-19 22:41:35,530 - INFO - 
+>>> Detected potential Migrate tx: 4rtxUqysqFioFyYRXxo5Qv4cpeNc6wUfZNBu2WH1ANv17AVkRuHGMuVvViykTgv1zifjzRg8pkoUhYVDfwRMGjqm <<<
+2025-05-19 22:41:36,301 - INFO - ✅ Tx 4rtxUqysqFioFyYRXxo5Qv4cpeNc6wUfZNBu2WH1ANv17AVkRuHGMuVvViykTgv1zifjzRg8pkoUhYVDfwRMGjqm successful. Processing...
+2025-05-19 22:41:36,301 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx 4rtxUqysqF.
+2025-05-19 22:41:36,301 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:41:36,301 - WARNING - Could NOT extract Token ID OR Pool from 4rtxUqysqFioFyYRXxo5Qv4cpeNc6wUfZNBu2WH1ANv17AVkRuHGMuVvViykTgv1zifjzRg8pkoUhYVDfwRMGjqm. Cannot save/check.
+2025-05-19 22:41:43,158 - INFO - 
+>>> Detected potential Migrate tx: 3GqEDN1Wy4iVPFCvuLQ2GwU8pFy4BVsQuyHRG2mZwDJAdTKKWHfTmVKNxvHVxZFp9cVoa3YxuRwLdoCAHV4qH8as <<<
+2025-05-19 22:41:43,653 - INFO - ✅ Tx 3GqEDN1Wy4iVPFCvuLQ2GwU8pFy4BVsQuyHRG2mZwDJAdTKKWHfTmVKNxvHVxZFp9cVoa3YxuRwLdoCAHV4qH8as successful. Processing...
+2025-05-19 22:41:43,653 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump for tx 3GqEDN1Wy4.
+2025-05-19 22:41:43,653 - INFO - [Pool Extract] Extracted pool address: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi using fixed index 9 from 'instructions' key for tx 3GqEDN1Wy4.
+2025-05-19 22:41:43,653 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump | Pool: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:43,653 - INFO - 
+--- [Check] Starting safety checks for token: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump ---
+2025-05-19 22:41:43,653 - INFO - [Check] LP Address to exclude from concentration: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:43,842 - INFO - [Check] Token: SERHOU (EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump), Decimals: 6
+2025-05-19 22:41:43,842 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:41:43,842 - INFO - [Check] Fetching top 10 holders for EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump (Helius)...
+2025-05-19 22:41:46,979 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:41:46,979 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:41:46,979 - INFO - [Check]   Excluded LP Y47zhd... from concentration analysis.
+2025-05-19 22:41:46,979 - INFO - [Check]   Analyzing top non-LP holder: 5tcxJf...
+2025-05-19 22:41:46,979 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:41:46,979 - WARNING - [Check]   Top non-LP Holder (5tcxJf...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:41:46,979 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:41:46,979 - INFO - Token ID EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump FAILED safety checks. Not saving.
+2025-05-19 22:41:46,979 - INFO - 
+>>> Detected potential Migrate tx: 2MtCZoyZPJsBwfFCZHYi5TKa6HeNrVM3Ju2sR9CqksL3HUyPnQWSP46VrMoQLJW2fbxKDfvoykoYDQaeLDkyorvG <<<
+2025-05-19 22:41:47,418 - INFO - ✅ Tx 2MtCZoyZPJsBwfFCZHYi5TKa6HeNrVM3Ju2sR9CqksL3HUyPnQWSP46VrMoQLJW2fbxKDfvoykoYDQaeLDkyorvG successful. Processing...
+2025-05-19 22:41:47,418 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump for tx 2MtCZoyZPJ.
+2025-05-19 22:41:47,418 - INFO - [Pool Extract] Extracted pool address: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi using fixed index 9 from 'instructions' key for tx 2MtCZoyZPJ.
+2025-05-19 22:41:47,418 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump | Pool: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:47,419 - INFO - 
+--- [Check] Starting safety checks for token: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump ---
+2025-05-19 22:41:47,419 - INFO - [Check] LP Address to exclude from concentration: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:47,703 - INFO - [Check] Token: SERHOU (EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump), Decimals: 6
+2025-05-19 22:41:47,703 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:41:47,703 - INFO - [Check] Fetching top 10 holders for EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump (Helius)...
+2025-05-19 22:41:50,851 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:41:50,851 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:41:50,851 - INFO - [Check]   Excluded LP Y47zhd... from concentration analysis.
+2025-05-19 22:41:50,851 - INFO - [Check]   Analyzing top non-LP holder: 5tcxJf...
+2025-05-19 22:41:50,851 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:41:50,851 - WARNING - [Check]   Top non-LP Holder (5tcxJf...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:41:50,851 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:41:50,851 - INFO - Token ID EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump FAILED safety checks. Not saving.
+2025-05-19 22:41:50,855 - INFO - 
+>>> Detected potential Migrate tx: 5MoaDRpw8ga8PN5wMag66mGWSfj8RD9nEHL25FWa5oeZTNjQnx45K2yQMUbVp3FJrNvMWbYLumsJGaxSWAeyF9ZX <<<
+2025-05-19 22:41:51,422 - INFO - ✅ Tx 5MoaDRpw8ga8PN5wMag66mGWSfj8RD9nEHL25FWa5oeZTNjQnx45K2yQMUbVp3FJrNvMWbYLumsJGaxSWAeyF9ZX successful. Processing...
+2025-05-19 22:41:51,422 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump for tx 5MoaDRpw8g.
+2025-05-19 22:41:51,422 - INFO - [Pool Extract] Extracted pool address: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi using fixed index 9 from 'instructions' key for tx 5MoaDRpw8g.
+2025-05-19 22:41:51,422 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump | Pool: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:51,422 - INFO - 
+--- [Check] Starting safety checks for token: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump ---
+2025-05-19 22:41:51,422 - INFO - [Check] LP Address to exclude from concentration: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:51,719 - INFO - [Check] Token: SERHOU (EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump), Decimals: 6
+2025-05-19 22:41:51,719 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:41:51,719 - INFO - [Check] Fetching top 10 holders for EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump (Helius)...
+2025-05-19 22:41:54,779 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:41:54,779 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:41:54,779 - INFO - [Check]   Excluded LP Y47zhd... from concentration analysis.
+2025-05-19 22:41:54,779 - INFO - [Check]   Analyzing top non-LP holder: 5tcxJf...
+2025-05-19 22:41:54,779 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:41:54,779 - WARNING - [Check]   Top non-LP Holder (5tcxJf...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:41:54,779 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:41:54,779 - INFO - Token ID EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump FAILED safety checks. Not saving.
+2025-05-19 22:41:54,779 - INFO - 
+>>> Detected potential Migrate tx: 329VE1NRSmcJtSo1RnEbG3tWJyjSNchyzVpxEijAWajEhCdCW3TJqotUuDd2Gj5f4s11r8rjfnbyzxXTSVCa4UUx <<<
+2025-05-19 22:41:55,058 - INFO - ✅ Tx 329VE1NRSmcJtSo1RnEbG3tWJyjSNchyzVpxEijAWajEhCdCW3TJqotUuDd2Gj5f4s11r8rjfnbyzxXTSVCa4UUx successful. Processing...
+2025-05-19 22:41:55,058 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump for tx 329VE1NRSm.
+2025-05-19 22:41:55,058 - INFO - [Pool Extract] Extracted pool address: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi using fixed index 9 from 'instructions' key for tx 329VE1NRSm.
+2025-05-19 22:41:55,058 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump | Pool: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:55,058 - INFO - 
+--- [Check] Starting safety checks for token: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump ---
+2025-05-19 22:41:55,058 - INFO - [Check] LP Address to exclude from concentration: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:55,267 - INFO - [Check] Token: SERHOU (EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump), Decimals: 6
+2025-05-19 22:41:55,267 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:41:55,267 - INFO - [Check] Fetching top 10 holders for EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump (Helius)...
+2025-05-19 22:41:58,458 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:41:58,458 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:41:58,458 - INFO - [Check]   Excluded LP Y47zhd... from concentration analysis.
+2025-05-19 22:41:58,458 - INFO - [Check]   Analyzing top non-LP holder: 5tcxJf...
+2025-05-19 22:41:58,458 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:41:58,458 - WARNING - [Check]   Top non-LP Holder (5tcxJf...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:41:58,458 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:41:58,458 - INFO - Token ID EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump FAILED safety checks. Not saving.
+2025-05-19 22:41:58,466 - INFO - 
+>>> Detected potential Migrate tx: 3kDyrYwTe4X1jHmRZ8zAtUkYPaMbLinaKTnBFhvpuwCLV8rwwVN4sdgBJpichQCvVTjJ7RcLd2jaHKCBHFPDSXyr <<<
+2025-05-19 22:41:58,974 - INFO - ✅ Tx 3kDyrYwTe4X1jHmRZ8zAtUkYPaMbLinaKTnBFhvpuwCLV8rwwVN4sdgBJpichQCvVTjJ7RcLd2jaHKCBHFPDSXyr successful. Processing...
+2025-05-19 22:41:58,974 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump for tx 3kDyrYwTe4.
+2025-05-19 22:41:58,974 - INFO - [Pool Extract] Extracted pool address: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi using fixed index 9 from 'instructions' key for tx 3kDyrYwTe4.
+2025-05-19 22:41:58,974 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump | Pool: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:58,974 - INFO - 
+--- [Check] Starting safety checks for token: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump ---
+2025-05-19 22:41:58,974 - INFO - [Check] LP Address to exclude from concentration: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:41:59,411 - INFO - [Check] Token: SERHOU (EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump), Decimals: 6
+2025-05-19 22:41:59,411 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:41:59,411 - INFO - [Check] Fetching top 10 holders for EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump (Helius)...
+2025-05-19 22:42:02,582 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:42:02,582 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:42:02,582 - INFO - [Check]   Excluded LP Y47zhd... from concentration analysis.
+2025-05-19 22:42:02,582 - INFO - [Check]   Analyzing top non-LP holder: 5tcxJf...
+2025-05-19 22:42:02,582 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:42:02,582 - WARNING - [Check]   Top non-LP Holder (5tcxJf...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:42:02,582 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:42:02,582 - INFO - Token ID EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump FAILED safety checks. Not saving.
+2025-05-19 22:42:02,582 - INFO - 
+>>> Detected potential Migrate tx: 2vF7jz36bNDEqUa9hBEPn8EaZNbLeRqxaWJxf8L1n2DxPvhnuG4wWXDQ3XaD4r1Df4MCo3M8VTiTCvgz7dTQttAh <<<
+2025-05-19 22:42:03,190 - INFO - ✅ Tx 2vF7jz36bNDEqUa9hBEPn8EaZNbLeRqxaWJxf8L1n2DxPvhnuG4wWXDQ3XaD4r1Df4MCo3M8VTiTCvgz7dTQttAh successful. Processing...
+2025-05-19 22:42:03,190 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump for tx 2vF7jz36bN.
+2025-05-19 22:42:03,190 - INFO - [Pool Extract] Extracted pool address: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi using fixed index 9 from 'instructions' key for tx 2vF7jz36bN.
+2025-05-19 22:42:03,190 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump | Pool: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:42:03,190 - INFO - 
+--- [Check] Starting safety checks for token: EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump ---
+2025-05-19 22:42:03,190 - INFO - [Check] LP Address to exclude from concentration: Y47zhdDApQxFP4CaUyxwGrMiZqSPdKfReHLegBaVUJi
+2025-05-19 22:42:03,428 - INFO - [Check] Token: SERHOU (EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump), Decimals: 6
+2025-05-19 22:42:03,428 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:42:03,428 - INFO - [Check] Fetching top 10 holders for EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump (Helius)...
+2025-05-19 22:42:06,498 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:42:06,498 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:42:06,498 - INFO - [Check]   Excluded LP Y47zhd... from concentration analysis.
+2025-05-19 22:42:06,498 - INFO - [Check]   Analyzing top non-LP holder: 5tcxJf...
+2025-05-19 22:42:06,498 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:42:06,498 - WARNING - [Check]   Top non-LP Holder (5tcxJf...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:42:06,498 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:42:06,498 - INFO - Token ID EcoGo9DXUuj29MxZ9y4ppC8wF7JyJF9UcMLAFAKCpump FAILED safety checks. Not saving.
+2025-05-19 22:42:06,503 - INFO - 
+>>> Detected potential Migrate tx: 3SeHs2hFNn1ftHo1SDjDf9TcaZvtscqUKCS9zJSrsd1ANjoECy3db6HCioAMH6JBxFz5eUB13vDw6R79DvVR7rc4 <<<
+2025-05-19 22:42:06,988 - WARNING - ❌ Tx 3SeHs2hFNn1ftHo1SDjDf9TcaZvtscqUKCS9zJSrsd1ANjoECy3db6HCioAMH6JBxFz5eUB13vDw6R79DvVR7rc4 (Migrate) FAILED. TxErr: {'InstructionError': [6, {'Custom': 6002}]}, MetaErr: None
+2025-05-19 22:42:06,988 - INFO - 
+>>> Detected potential Migrate tx: 3SeHs2hFNn1ftHo1SDjDf9TcaZvtscqUKCS9zJSrsd1ANjoECy3db6HCioAMH6JBxFz5eUB13vDw6R79DvVR7rc4 <<<
+2025-05-19 22:42:07,474 - WARNING - ❌ Tx 3SeHs2hFNn1ftHo1SDjDf9TcaZvtscqUKCS9zJSrsd1ANjoECy3db6HCioAMH6JBxFz5eUB13vDw6R79DvVR7rc4 (Migrate) FAILED. TxErr: {'InstructionError': [6, {'Custom': 6002}]}, MetaErr: None
+2025-05-19 22:43:37,987 - INFO - 
+>>> Detected potential Migrate tx: 63Z6rcRJHLXhc1K83G4JErphip3icdz2qKHDYG5dC36fCcRPZ42V4prWdLvHGtpKWfHMfWMCph6EX2N6vRifGbVB <<<
+2025-05-19 22:43:38,638 - INFO - ✅ Tx 63Z6rcRJHLXhc1K83G4JErphip3icdz2qKHDYG5dC36fCcRPZ42V4prWdLvHGtpKWfHMfWMCph6EX2N6vRifGbVB successful. Processing...
+2025-05-19 22:43:38,638 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump for tx 63Z6rcRJHL.
+2025-05-19 22:43:38,638 - INFO - [Pool Extract] Extracted pool address: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h using fixed index 9 from 'instructions' key for tx 63Z6rcRJHL.
+2025-05-19 22:43:38,638 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump | Pool: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:38,638 - INFO - 
+--- [Check] Starting safety checks for token: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump ---
+2025-05-19 22:43:38,638 - INFO - [Check] LP Address to exclude from concentration: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:38,934 - INFO - [Check] Token: LOME (J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump), Decimals: 6
+2025-05-19 22:43:38,934 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:43:38,934 - INFO - [Check] Fetching top 10 holders for J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump (Helius)...
+2025-05-19 22:43:42,077 - INFO - [Check] Top Holder Concentration Check for LOME (checking top 1 non-LP holder)...
+2025-05-19 22:43:42,077 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:43:42,077 - INFO - [Check]   Excluded LP 6bJxx6... from concentration analysis.
+2025-05-19 22:43:42,077 - INFO - [Check]   Analyzing top non-LP holder: G2vuJ6...
+2025-05-19 22:43:42,077 - WARNING - [Check] !!! Token LOME FAILED Top Holder Concentration check !!!
+2025-05-19 22:43:42,077 - WARNING - [Check]   Top non-LP Holder (G2vuJ6...) owns 81783536.562398 tokens (UI), which is 163.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:43:42,077 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:43:42,077 - INFO - Token ID J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump FAILED safety checks. Not saving.
+2025-05-19 22:43:42,078 - INFO - 
+>>> Detected potential Migrate tx: 2CDSytUxsKYGxVvX6n8W3UKiSyjjdZt1a4g12QARgeNfjAAErvzJyEDxc5J8rQ7GSjbcLgjETvEVgUdokzoqghNC <<<
+2025-05-19 22:43:42,340 - INFO - ✅ Tx 2CDSytUxsKYGxVvX6n8W3UKiSyjjdZt1a4g12QARgeNfjAAErvzJyEDxc5J8rQ7GSjbcLgjETvEVgUdokzoqghNC successful. Processing...
+2025-05-19 22:43:42,340 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump for tx 2CDSytUxsK.
+2025-05-19 22:43:42,340 - INFO - [Pool Extract] Extracted pool address: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h using fixed index 9 from 'instructions' key for tx 2CDSytUxsK.
+2025-05-19 22:43:42,340 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump | Pool: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:42,340 - INFO - 
+--- [Check] Starting safety checks for token: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump ---
+2025-05-19 22:43:42,340 - INFO - [Check] LP Address to exclude from concentration: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:42,628 - INFO - [Check] Token: LOME (J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump), Decimals: 6
+2025-05-19 22:43:42,628 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:43:42,628 - INFO - [Check] Fetching top 10 holders for J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump (Helius)...
+2025-05-19 22:43:45,800 - INFO - [Check] Top Holder Concentration Check for LOME (checking top 1 non-LP holder)...
+2025-05-19 22:43:45,800 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:43:45,800 - INFO - [Check]   Excluded LP 6bJxx6... from concentration analysis.
+2025-05-19 22:43:45,800 - INFO - [Check]   Analyzing top non-LP holder: G2vuJ6...
+2025-05-19 22:43:45,800 - WARNING - [Check] !!! Token LOME FAILED Top Holder Concentration check !!!
+2025-05-19 22:43:45,800 - WARNING - [Check]   Top non-LP Holder (G2vuJ6...) owns 81783536.562398 tokens (UI), which is 163.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:43:45,800 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:43:45,800 - INFO - Token ID J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump FAILED safety checks. Not saving.
+2025-05-19 22:43:45,800 - INFO - 
+>>> Detected potential Migrate tx: 2zFbjnmg419sX63t1uVRnWnCMzWWLsmxupyt2Vc3QYnHLiERMLaW376fUaPAEsGPiyMYg2siAeog9Xq3Vi7Jsdzv <<<
+2025-05-19 22:43:46,392 - INFO - ✅ Tx 2zFbjnmg419sX63t1uVRnWnCMzWWLsmxupyt2Vc3QYnHLiERMLaW376fUaPAEsGPiyMYg2siAeog9Xq3Vi7Jsdzv successful. Processing...
+2025-05-19 22:43:46,392 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump for tx 2zFbjnmg41.
+2025-05-19 22:43:46,392 - INFO - [Pool Extract] Extracted pool address: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h using fixed index 9 from 'instructions' key for tx 2zFbjnmg41.
+2025-05-19 22:43:46,392 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump | Pool: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:46,392 - INFO - 
+--- [Check] Starting safety checks for token: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump ---
+2025-05-19 22:43:46,392 - INFO - [Check] LP Address to exclude from concentration: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:46,887 - INFO - [Check] Token: LOME (J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump), Decimals: 6
+2025-05-19 22:43:46,888 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:43:46,888 - INFO - [Check] Fetching top 10 holders for J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump (Helius)...
+2025-05-19 22:43:50,034 - INFO - [Check] Top Holder Concentration Check for LOME (checking top 1 non-LP holder)...
+2025-05-19 22:43:50,034 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:43:50,034 - INFO - [Check]   Excluded LP 6bJxx6... from concentration analysis.
+2025-05-19 22:43:50,034 - INFO - [Check]   Analyzing top non-LP holder: G2vuJ6...
+2025-05-19 22:43:50,034 - WARNING - [Check] !!! Token LOME FAILED Top Holder Concentration check !!!
+2025-05-19 22:43:50,034 - WARNING - [Check]   Top non-LP Holder (G2vuJ6...) owns 81783536.562398 tokens (UI), which is 163.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:43:50,034 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:43:50,034 - INFO - Token ID J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump FAILED safety checks. Not saving.
+2025-05-19 22:43:50,034 - INFO - 
+>>> Detected potential Migrate tx: 4FCH4mxVn3JwhTLGNtTErqPc5wmBQyEQqaUqNAcz6xEmrAYB1qhDTXpEo4fNpGS5qzDdTALrmephQxogn7HmioZZ <<<
+2025-05-19 22:43:50,543 - INFO - ✅ Tx 4FCH4mxVn3JwhTLGNtTErqPc5wmBQyEQqaUqNAcz6xEmrAYB1qhDTXpEo4fNpGS5qzDdTALrmephQxogn7HmioZZ successful. Processing...
+2025-05-19 22:43:50,544 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump for tx 4FCH4mxVn3.
+2025-05-19 22:43:50,544 - INFO - [Pool Extract] Extracted pool address: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h using fixed index 9 from 'instructions' key for tx 4FCH4mxVn3.
+2025-05-19 22:43:50,544 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump | Pool: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:50,544 - INFO - 
+--- [Check] Starting safety checks for token: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump ---
+2025-05-19 22:43:50,544 - INFO - [Check] LP Address to exclude from concentration: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:50,734 - INFO - [Check] Token: LOME (J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump), Decimals: 6
+2025-05-19 22:43:50,734 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:43:50,734 - INFO - [Check] Fetching top 10 holders for J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump (Helius)...
+2025-05-19 22:43:53,820 - INFO - [Check] Top Holder Concentration Check for LOME (checking top 1 non-LP holder)...
+2025-05-19 22:43:53,820 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:43:53,820 - INFO - [Check]   Excluded LP 6bJxx6... from concentration analysis.
+2025-05-19 22:43:53,820 - INFO - [Check]   Analyzing top non-LP holder: G2vuJ6...
+2025-05-19 22:43:53,820 - WARNING - [Check] !!! Token LOME FAILED Top Holder Concentration check !!!
+2025-05-19 22:43:53,820 - WARNING - [Check]   Top non-LP Holder (G2vuJ6...) owns 81783536.562398 tokens (UI), which is 163.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:43:53,820 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:43:53,820 - INFO - Token ID J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump FAILED safety checks. Not saving.
+2025-05-19 22:43:53,824 - INFO - 
+>>> Detected potential Migrate tx: 2tvd8Ho5fxJpgQdoRq2W7vtRiuwMEsqNg66xaSCwuBMUiV9Qxj1QYPawbdv9GMNiY9z1dUpijw7GEAf7idJAFTio <<<
+2025-05-19 22:43:54,296 - WARNING - ❌ Tx 2tvd8Ho5fxJpgQdoRq2W7vtRiuwMEsqNg66xaSCwuBMUiV9Qxj1QYPawbdv9GMNiY9z1dUpijw7GEAf7idJAFTio (Migrate) FAILED. TxErr: {'InstructionError': [5, {'Custom': 6004}]}, MetaErr: None
+2025-05-19 22:43:54,300 - INFO - 
+>>> Detected potential Migrate tx: 5a3eBZwAuTUn5xLqhjuKmtYnVb45tSuNrTkDvmRa2KXuPaaAP8bNtyc1riQ7HJJCEQg8W3B4Pit4BiyRvavJRZDW <<<
+2025-05-19 22:43:54,562 - INFO - ✅ Tx 5a3eBZwAuTUn5xLqhjuKmtYnVb45tSuNrTkDvmRa2KXuPaaAP8bNtyc1riQ7HJJCEQg8W3B4Pit4BiyRvavJRZDW successful. Processing...
+2025-05-19 22:43:54,562 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump for tx 5a3eBZwAuT.
+2025-05-19 22:43:54,562 - INFO - [Pool Extract] Extracted pool address: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h using fixed index 9 from 'instructions' key for tx 5a3eBZwAuT.
+2025-05-19 22:43:54,562 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump | Pool: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:54,562 - INFO - 
+--- [Check] Starting safety checks for token: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump ---
+2025-05-19 22:43:54,562 - INFO - [Check] LP Address to exclude from concentration: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:54,839 - INFO - [Check] Token: LOME (J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump), Decimals: 6
+2025-05-19 22:43:54,839 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:43:54,839 - INFO - [Check] Fetching top 10 holders for J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump (Helius)...
+2025-05-19 22:43:57,926 - INFO - [Check] Top Holder Concentration Check for LOME (checking top 1 non-LP holder)...
+2025-05-19 22:43:57,926 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:43:57,926 - INFO - [Check]   Excluded LP 6bJxx6... from concentration analysis.
+2025-05-19 22:43:57,926 - INFO - [Check]   Analyzing top non-LP holder: G2vuJ6...
+2025-05-19 22:43:57,926 - WARNING - [Check] !!! Token LOME FAILED Top Holder Concentration check !!!
+2025-05-19 22:43:57,926 - WARNING - [Check]   Top non-LP Holder (G2vuJ6...) owns 81783536.562398 tokens (UI), which is 163.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:43:57,926 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:43:57,926 - INFO - Token ID J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump FAILED safety checks. Not saving.
+2025-05-19 22:43:57,926 - INFO - 
+>>> Detected potential Migrate tx: NqEWfFDZJQR6xfTMX7QqNJQZVNCJRG4mQgnniXJaAYTARN1c96C75F2inENMQggsRPWJDbwZY6Tz2AuNb9bkn4t <<<
+2025-05-19 22:43:58,209 - INFO - ✅ Tx NqEWfFDZJQR6xfTMX7QqNJQZVNCJRG4mQgnniXJaAYTARN1c96C75F2inENMQggsRPWJDbwZY6Tz2AuNb9bkn4t successful. Processing...
+2025-05-19 22:43:58,209 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump for tx NqEWfFDZJQ.
+2025-05-19 22:43:58,209 - INFO - [Pool Extract] Extracted pool address: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h using fixed index 9 from 'instructions' key for tx NqEWfFDZJQ.
+2025-05-19 22:43:58,209 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump | Pool: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:58,209 - INFO - 
+--- [Check] Starting safety checks for token: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump ---
+2025-05-19 22:43:58,209 - INFO - [Check] LP Address to exclude from concentration: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:43:58,640 - INFO - [Check] Token: LOME (J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump), Decimals: 6
+2025-05-19 22:43:58,640 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:43:58,640 - INFO - [Check] Fetching top 10 holders for J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump (Helius)...
+2025-05-19 22:44:01,722 - INFO - [Check] Top Holder Concentration Check for LOME (checking top 1 non-LP holder)...
+2025-05-19 22:44:01,723 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:44:01,723 - INFO - [Check]   Excluded LP 6bJxx6... from concentration analysis.
+2025-05-19 22:44:01,723 - INFO - [Check]   Analyzing top non-LP holder: G2vuJ6...
+2025-05-19 22:44:01,723 - WARNING - [Check] !!! Token LOME FAILED Top Holder Concentration check !!!
+2025-05-19 22:44:01,723 - WARNING - [Check]   Top non-LP Holder (G2vuJ6...) owns 81783536.562398 tokens (UI), which is 163.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:44:01,723 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:44:01,723 - INFO - Token ID J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump FAILED safety checks. Not saving.
+2025-05-19 22:44:01,723 - INFO - 
+>>> Detected potential Migrate tx: 624rYcg3UQJDxU2wXuRdqEeVFCJXvJDmi31sjtDTi61W21V4eK7U9jX4VSYLiCJWQP4hm51ApguTaB9ttDpCK5cc <<<
+2025-05-19 22:44:02,015 - INFO - ✅ Tx 624rYcg3UQJDxU2wXuRdqEeVFCJXvJDmi31sjtDTi61W21V4eK7U9jX4VSYLiCJWQP4hm51ApguTaB9ttDpCK5cc successful. Processing...
+2025-05-19 22:44:02,015 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump for tx 624rYcg3UQ.
+2025-05-19 22:44:02,015 - INFO - [Pool Extract] Extracted pool address: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h using fixed index 9 from 'instructions' key for tx 624rYcg3UQ.
+2025-05-19 22:44:02,015 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump | Pool: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:44:02,015 - INFO - 
+--- [Check] Starting safety checks for token: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump ---
+2025-05-19 22:44:02,015 - INFO - [Check] LP Address to exclude from concentration: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:44:02,416 - INFO - [Check] Token: LOME (J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump), Decimals: 6
+2025-05-19 22:44:02,416 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:44:02,416 - INFO - [Check] Fetching top 10 holders for J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump (Helius)...
+2025-05-19 22:44:05,561 - INFO - [Check] Top Holder Concentration Check for LOME (checking top 1 non-LP holder)...
+2025-05-19 22:44:05,561 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:44:05,561 - INFO - [Check]   Excluded LP 6bJxx6... from concentration analysis.
+2025-05-19 22:44:05,561 - INFO - [Check]   Analyzing top non-LP holder: G2vuJ6...
+2025-05-19 22:44:05,561 - WARNING - [Check] !!! Token LOME FAILED Top Holder Concentration check !!!
+2025-05-19 22:44:05,561 - WARNING - [Check]   Top non-LP Holder (G2vuJ6...) owns 81783536.562398 tokens (UI), which is 163.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:44:05,561 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:44:05,561 - INFO - Token ID J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump FAILED safety checks. Not saving.
+2025-05-19 22:44:05,563 - INFO - 
+>>> Detected potential Migrate tx: 3errtZygxoMFYBfX43fbRfKyjZLC2VSfAmJpq1PghLc57AVuSVwgMnfr3bD5RPCMz6Gmmd17gZSPyUWi1czHhzBW <<<
+2025-05-19 22:44:06,109 - WARNING - ❌ Tx 3errtZygxoMFYBfX43fbRfKyjZLC2VSfAmJpq1PghLc57AVuSVwgMnfr3bD5RPCMz6Gmmd17gZSPyUWi1czHhzBW (Migrate) FAILED. TxErr: {'InstructionError': [6, {'Custom': 1}]}, MetaErr: None
+2025-05-19 22:44:06,109 - INFO - 
+>>> Detected potential Migrate tx: 5A3tPJ5Dyx9iXoBvS4LhjebJj5TMADFpze48k7qvAEr64ckSMxpsjhWRfzsa8KHFJRAzc8A5ZNuxdPqTQTy5Kin6 <<<
+2025-05-19 22:44:06,377 - WARNING - ❌ Tx 5A3tPJ5Dyx9iXoBvS4LhjebJj5TMADFpze48k7qvAEr64ckSMxpsjhWRfzsa8KHFJRAzc8A5ZNuxdPqTQTy5Kin6 (Migrate) FAILED. TxErr: {'InstructionError': [6, {'Custom': 1}]}, MetaErr: None
+2025-05-19 22:44:06,377 - INFO - 
+>>> Detected potential Migrate tx: 3FtByHEnMxZ4HMhVkEhAiWvsVX9s4Ma5hp2WmvtKwxKpSXEurBZmQd9QPqJmVyG25trzjWqKiWZgy9QjMUomLz4S <<<
+2025-05-19 22:44:06,845 - WARNING - ❌ Tx 3FtByHEnMxZ4HMhVkEhAiWvsVX9s4Ma5hp2WmvtKwxKpSXEurBZmQd9QPqJmVyG25trzjWqKiWZgy9QjMUomLz4S (Migrate) FAILED. TxErr: {'InstructionError': [6, {'Custom': 1}]}, MetaErr: None
+2025-05-19 22:44:06,847 - INFO - 
+>>> Detected potential Migrate tx: 416wEMHXPHkbavfUXHCCfbzxbSw293FwsSVQJbryxGvDVNBhpthPvYsPpe75HUoEmEKkA9heHgLsgFiBQw5P8vjT <<<
+2025-05-19 22:44:07,153 - WARNING - ❌ Tx 416wEMHXPHkbavfUXHCCfbzxbSw293FwsSVQJbryxGvDVNBhpthPvYsPpe75HUoEmEKkA9heHgLsgFiBQw5P8vjT (Migrate) FAILED. TxErr: {'InstructionError': [5, {'Custom': 6004}]}, MetaErr: None
+2025-05-19 22:44:07,157 - INFO - 
+>>> Detected potential Migrate tx: 2hpZnPaYSP449EJJasbTu95sAZU9e6oFs9z8Z2gsfN9fyAeQw9G7CXWNRbY3Yk9ETk7u1a2VTfULesfjmhfk58P1 <<<
+2025-05-19 22:44:07,440 - INFO - ✅ Tx 2hpZnPaYSP449EJJasbTu95sAZU9e6oFs9z8Z2gsfN9fyAeQw9G7CXWNRbY3Yk9ETk7u1a2VTfULesfjmhfk58P1 successful. Processing...
+2025-05-19 22:44:07,440 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump for tx 2hpZnPaYSP.
+2025-05-19 22:44:07,440 - INFO - [Pool Extract] Extracted pool address: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h using fixed index 9 from 'instructions' key for tx 2hpZnPaYSP.
+2025-05-19 22:44:07,440 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump | Pool: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:44:07,440 - INFO - 
+--- [Check] Starting safety checks for token: J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump ---
+2025-05-19 22:44:07,440 - INFO - [Check] LP Address to exclude from concentration: 6bJxx6a1ReiRKbQvLLJ5MZdSbAsWyQA4BcQykeHQRc6h
+2025-05-19 22:44:07,646 - INFO - [Check] Token: LOME (J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump), Decimals: 6
+2025-05-19 22:44:07,646 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:44:07,646 - INFO - [Check] Fetching top 10 holders for J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump (Helius)...
+2025-05-19 22:44:10,759 - INFO - [Check] Top Holder Concentration Check for LOME (checking top 1 non-LP holder)...
+2025-05-19 22:44:10,760 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:44:10,760 - INFO - [Check]   Excluded LP 6bJxx6... from concentration analysis.
+2025-05-19 22:44:10,760 - INFO - [Check]   Analyzing top non-LP holder: G2vuJ6...
+2025-05-19 22:44:10,760 - WARNING - [Check] !!! Token LOME FAILED Top Holder Concentration check !!!
+2025-05-19 22:44:10,760 - WARNING - [Check]   Top non-LP Holder (G2vuJ6...) owns 81783536.562398 tokens (UI), which is 163.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:44:10,760 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:44:10,760 - INFO - Token ID J7Ye2ABueonWGwxmQbnYLV27jPiHv731APZMzWCcpump FAILED safety checks. Not saving.
+2025-05-19 22:44:10,761 - INFO - 
+>>> Detected potential Migrate tx: a6Qs6CFziXJ5QVKCJqiYL4GtMv3LFXYLRujY1pWXAiV2FyijMpAURUyi4jMPY7vYSCW8m4qcUQifwpkgWnWGin4 <<<
+2025-05-19 22:44:11,037 - WARNING - ❌ Tx a6Qs6CFziXJ5QVKCJqiYL4GtMv3LFXYLRujY1pWXAiV2FyijMpAURUyi4jMPY7vYSCW8m4qcUQifwpkgWnWGin4 (Migrate) FAILED. TxErr: {'InstructionError': [5, {'Custom': 6004}]}, MetaErr: None
+2025-05-19 22:45:24,381 - INFO - 
+>>> Detected potential Migrate tx: 4oZALrDdGZPpFKRosDkyXwtvF3WUqCJSRvgq6C7yKakE4GAEKkVQRhG7zFS5gcHWmshKSQ7NDubk2FrBndCNG9T4 <<<
+2025-05-19 22:45:24,931 - INFO - ✅ Tx 4oZALrDdGZPpFKRosDkyXwtvF3WUqCJSRvgq6C7yKakE4GAEKkVQRhG7zFS5gcHWmshKSQ7NDubk2FrBndCNG9T4 successful. Processing...
+2025-05-19 22:45:24,931 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx 4oZALrDdGZ.
+2025-05-19 22:45:24,931 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:45:24,931 - INFO - [Pool Extract] Extracted pool address: AjqvzN2iMt5HdAD6HYHizkgQdf3EXxyQn5oVUPiheasK using fixed index 9 from 'instructions' key for tx 4oZALrDdGZ.
+2025-05-19 22:45:24,931 - WARNING - Extracted Pool AjqvzN2iMt5HdAD6HYHizkgQdf3EXxyQn5oVUPiheasK for 4oZALrDdGZPpFKRosDkyXwtvF3WUqCJSRvgq6C7yKakE4GAEKkVQRhG7zFS5gcHWmshKSQ7NDubk2FrBndCNG9T4, but NO token ID. Cannot save/check.
+2025-05-19 22:45:24,931 - INFO - 
+>>> Detected potential Migrate tx: 4oZALrDdGZPpFKRosDkyXwtvF3WUqCJSRvgq6C7yKakE4GAEKkVQRhG7zFS5gcHWmshKSQ7NDubk2FrBndCNG9T4 <<<
+2025-05-19 22:45:25,489 - INFO - ✅ Tx 4oZALrDdGZPpFKRosDkyXwtvF3WUqCJSRvgq6C7yKakE4GAEKkVQRhG7zFS5gcHWmshKSQ7NDubk2FrBndCNG9T4 successful. Processing...
+2025-05-19 22:45:25,489 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx 4oZALrDdGZ.
+2025-05-19 22:45:25,489 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:45:25,489 - INFO - [Pool Extract] Extracted pool address: AjqvzN2iMt5HdAD6HYHizkgQdf3EXxyQn5oVUPiheasK using fixed index 9 from 'instructions' key for tx 4oZALrDdGZ.
+2025-05-19 22:45:25,489 - WARNING - Extracted Pool AjqvzN2iMt5HdAD6HYHizkgQdf3EXxyQn5oVUPiheasK for 4oZALrDdGZPpFKRosDkyXwtvF3WUqCJSRvgq6C7yKakE4GAEKkVQRhG7zFS5gcHWmshKSQ7NDubk2FrBndCNG9T4, but NO token ID. Cannot save/check.
+2025-05-19 22:45:29,307 - INFO - 
+>>> Detected potential Migrate tx: 3n92pVAWZjCKgF6NnzW2CyPnc87c6nwgAZ4TSofbsMjdUpWLmkx4pTU7qKELiENp73J4rTHU17XjmWRa3BysqgG7 <<<
+2025-05-19 22:45:29,647 - WARNING - ❌ Tx 3n92pVAWZjCKgF6NnzW2CyPnc87c6nwgAZ4TSofbsMjdUpWLmkx4pTU7qKELiENp73J4rTHU17XjmWRa3BysqgG7 (Migrate) FAILED. TxErr: {'InstructionError': [6, {'Custom': 6002}]}, MetaErr: None
+2025-05-19 22:45:31,191 - INFO - 
+>>> Detected potential Migrate tx: JLBciiybDKT6GYqH9QzE3xkCMVfLJoaT4XbZyghaKcXvxLbTCzbqk4RJcjyRaQAxDfCapjAYgzgnfT2dhgpw9KN <<<
+2025-05-19 22:45:31,541 - WARNING - ❌ Tx JLBciiybDKT6GYqH9QzE3xkCMVfLJoaT4XbZyghaKcXvxLbTCzbqk4RJcjyRaQAxDfCapjAYgzgnfT2dhgpw9KN (Migrate) FAILED. TxErr: {'InstructionError': [6, 'MaxInstructionTraceLengthExceeded']}, MetaErr: None
+2025-05-19 22:45:33,108 - INFO - 
+>>> Detected potential Migrate tx: 4G1PNHBhSkujhESP4aq8WTLBMq47mRymr8XvMiegRVLniG5H5HrFnFzi6skdrKYyuCWYSLJCNdfDqPpgr4w4ateT <<<
+2025-05-19 22:45:33,421 - WARNING - ❌ Tx 4G1PNHBhSkujhESP4aq8WTLBMq47mRymr8XvMiegRVLniG5H5HrFnFzi6skdrKYyuCWYSLJCNdfDqPpgr4w4ateT (Migrate) FAILED. TxErr: {'InstructionError': [6, {'Custom': 6002}]}, MetaErr: None
+2025-05-19 22:45:35,426 - INFO - 
+>>> Detected potential Migrate tx: UVQB1iLByKN3ayfAvgTk4AsqSb9LtR5zBVqgyUng5JPaYsF8mhr1VGbaC6ncdd2YMYB4bJNP764Y8begfPWS3rp <<<
+2025-05-19 22:45:35,775 - WARNING - ❌ Tx UVQB1iLByKN3ayfAvgTk4AsqSb9LtR5zBVqgyUng5JPaYsF8mhr1VGbaC6ncdd2YMYB4bJNP764Y8begfPWS3rp (Migrate) FAILED. TxErr: {'InstructionError': [6, {'Custom': 6002}]}, MetaErr: None
+2025-05-19 22:45:35,775 - INFO - 
+>>> Detected potential Migrate tx: 4zWDyzC28778SwUp4qYi9wJQeCJSZYACDir6trpbRUMXtoHM91zMxiSrJ7oANqD85nU5hYazNRZXcsVGmdYiqrWb <<<
+2025-05-19 22:45:36,292 - WARNING - ❌ Tx 4zWDyzC28778SwUp4qYi9wJQeCJSZYACDir6trpbRUMXtoHM91zMxiSrJ7oANqD85nU5hYazNRZXcsVGmdYiqrWb (Migrate) FAILED. TxErr: {'InstructionError': [6, {'Custom': 6002}]}, MetaErr: None
+2025-05-19 22:45:38,155 - INFO - 
+>>> Detected potential Migrate tx: 5j4YaYdEwDBcvgg2NWHpvfkSnNhrVtmALWnYVSvExxuKmN5m6vuJwgzJQVR2mbvuTpZmdupuoKmZuWn96SBkX7NA <<<
+2025-05-19 22:45:38,674 - INFO - ✅ Tx 5j4YaYdEwDBcvgg2NWHpvfkSnNhrVtmALWnYVSvExxuKmN5m6vuJwgzJQVR2mbvuTpZmdupuoKmZuWn96SBkX7NA successful. Processing...
+2025-05-19 22:45:38,674 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: FZGXVppcGXyzoLtmBW69rSFXxtbw5jaiEbVQxt6Upump for tx 5j4YaYdEwD.
+2025-05-19 22:45:38,674 - INFO - [Pool Extract] Extracted pool address: 7PsyEwiKN5X1yfrjzbJ8RrWz5S2xSAZXNrX5MCehSuEh using fixed index 9 from 'instructions' key for tx 5j4YaYdEwD.
+2025-05-19 22:45:38,674 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): FZGXVppcGXyzoLtmBW69rSFXxtbw5jaiEbVQxt6Upump | Pool: 7PsyEwiKN5X1yfrjzbJ8RrWz5S2xSAZXNrX5MCehSuEh
+2025-05-19 22:45:38,674 - INFO - 
+--- [Check] Starting safety checks for token: FZGXVppcGXyzoLtmBW69rSFXxtbw5jaiEbVQxt6Upump ---
+2025-05-19 22:45:38,674 - INFO - [Check] LP Address to exclude from concentration: 7PsyEwiKN5X1yfrjzbJ8RrWz5S2xSAZXNrX5MCehSuEh
+2025-05-19 22:45:38,875 - INFO - [Check] Token: SERHOU (FZGXVppcGXyzoLtmBW69rSFXxtbw5jaiEbVQxt6Upump), Decimals: 6
+2025-05-19 22:45:38,875 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:45:38,875 - INFO - [Check] Fetching top 10 holders for FZGXVppcGXyzoLtmBW69rSFXxtbw5jaiEbVQxt6Upump (Helius)...
+2025-05-19 22:45:42,122 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 22:45:42,126 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:45:42,126 - INFO - [Check]   Excluded LP 7PsyEw... from concentration analysis.
+2025-05-19 22:45:42,126 - INFO - [Check]   Analyzing top non-LP holder: 6Ed17C...
+2025-05-19 22:45:42,126 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 22:45:42,126 - WARNING - [Check]   Top non-LP Holder (6Ed17C...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 22:45:42,126 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:45:42,126 - INFO - Token ID FZGXVppcGXyzoLtmBW69rSFXxtbw5jaiEbVQxt6Upump FAILED safety checks. Not saving.
+2025-05-19 22:46:48,158 - INFO - 
+>>> Detected potential Migrate tx: 3bCPGc1HhS9R9EcmMAWVknrWnhFeLMdf7PKRUi7EtSr51mDSxKfzwF1zoHeRXuB1unecKNE3U78P6afVocZwh3h <<<
+2025-05-19 22:46:48,874 - INFO - ✅ Tx 3bCPGc1HhS9R9EcmMAWVknrWnhFeLMdf7PKRUi7EtSr51mDSxKfzwF1zoHeRXuB1unecKNE3U78P6afVocZwh3h successful. Processing...
+2025-05-19 22:46:48,874 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: DHCQUosPzzDX5wE5HfvbGqjSYzs9WYZaSQQTCq89pump for tx 3bCPGc1HhS.
+2025-05-19 22:46:48,874 - INFO - [Pool Extract] Extracted pool address: 4Jv5U4m3dvRSq2yyASTCib1EfNKMDFepLbk5TykjPwPt using fixed index 9 from 'instructions' key for tx 3bCPGc1HhS.
+2025-05-19 22:46:48,875 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): DHCQUosPzzDX5wE5HfvbGqjSYzs9WYZaSQQTCq89pump | Pool: 4Jv5U4m3dvRSq2yyASTCib1EfNKMDFepLbk5TykjPwPt
+2025-05-19 22:46:48,875 - INFO - 
+--- [Check] Starting safety checks for token: DHCQUosPzzDX5wE5HfvbGqjSYzs9WYZaSQQTCq89pump ---
+2025-05-19 22:46:48,875 - INFO - [Check] LP Address to exclude from concentration: 4Jv5U4m3dvRSq2yyASTCib1EfNKMDFepLbk5TykjPwPt
+2025-05-19 22:46:49,169 - INFO - [Check] Token: Plonk (DHCQUosPzzDX5wE5HfvbGqjSYzs9WYZaSQQTCq89pump), Decimals: 6
+2025-05-19 22:46:49,169 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:46:49,169 - INFO - [Check] Fetching top 10 holders for DHCQUosPzzDX5wE5HfvbGqjSYzs9WYZaSQQTCq89pump (Helius)...
+2025-05-19 22:46:52,330 - INFO - [Check] Top Holder Concentration Check for Plonk (checking top 1 non-LP holder)...
+2025-05-19 22:46:52,330 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:46:52,330 - INFO - [Check]   Excluded LP 4Jv5U4... from concentration analysis.
+2025-05-19 22:46:52,330 - INFO - [Check]   Analyzing top non-LP holder: GBhpDz...
+2025-05-19 22:46:52,330 - WARNING - [Check] !!! Token Plonk FAILED Top Holder Concentration check !!!
+2025-05-19 22:46:52,330 - WARNING - [Check]   Top non-LP Holder (GBhpDz...) owns 50613207.51952 tokens (UI), which is 101.23% of the 50000000 (UI) reference supply.
+2025-05-19 22:46:52,330 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:46:52,330 - INFO - Token ID DHCQUosPzzDX5wE5HfvbGqjSYzs9WYZaSQQTCq89pump FAILED safety checks. Not saving.
+2025-05-19 22:48:23,433 - INFO - 
+>>> Detected potential Migrate tx: 2cW8rcKtZkYwh1doBwRdTVyWRdCbFAoEqiepc7WSWeb2xXVQvx1ydF6iN6EewdhbKRScPu6fpX3m3kE4LWCWEnUP <<<
+2025-05-19 22:48:24,203 - INFO - ✅ Tx 2cW8rcKtZkYwh1doBwRdTVyWRdCbFAoEqiepc7WSWeb2xXVQvx1ydF6iN6EewdhbKRScPu6fpX3m3kE4LWCWEnUP successful. Processing...
+2025-05-19 22:48:24,203 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump for tx 2cW8rcKtZk.
+2025-05-19 22:48:24,203 - INFO - [Pool Extract] Extracted pool address: 7uktWQ7gBdhzpYynLnND9x7oDtDK8yXmXENBjL4YYk5c using fixed index 9 from 'instructions' key for tx 2cW8rcKtZk.
+2025-05-19 22:48:24,203 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump | Pool: 7uktWQ7gBdhzpYynLnND9x7oDtDK8yXmXENBjL4YYk5c
+2025-05-19 22:48:24,203 - INFO - 
+--- [Check] Starting safety checks for token: Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump ---
+2025-05-19 22:48:24,203 - INFO - [Check] LP Address to exclude from concentration: 7uktWQ7gBdhzpYynLnND9x7oDtDK8yXmXENBjL4YYk5c
+2025-05-19 22:48:24,577 - INFO - [Check] Token: THESIS (Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump), Decimals: 6
+2025-05-19 22:48:24,577 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:48:24,577 - INFO - [Check] Fetching top 10 holders for Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump (Helius)...
+2025-05-19 22:48:27,670 - INFO - [Check] Top Holder Concentration Check for THESIS (checking top 1 non-LP holder)...
+2025-05-19 22:48:27,670 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:48:27,670 - INFO - [Check]   Excluded LP 7uktWQ... from concentration analysis.
+2025-05-19 22:48:27,670 - INFO - [Check]   Analyzing top non-LP holder: 4w6PUg...
+2025-05-19 22:48:27,670 - INFO - [Check] Token THESIS PASSED Top Holder Concentration check.
+2025-05-19 22:48:27,670 - INFO - [Check] Fresh Wallet Check for THESIS...
+2025-05-19 22:48:32,984 - INFO - [Check] Fresh Wallet: Max wallets with first swap in a 48hr window: 2
+2025-05-19 22:48:32,984 - INFO - [Check] Token THESIS PASSED Fresh Wallet check.
+2025-05-19 22:48:32,985 - INFO - [Check] Insider Check for THESIS...
+2025-05-19 22:48:32,985 - INFO - [Check] Insider: Skipping known LP address 7uktWQ... for insider analysis.
+2025-05-19 22:48:32,985 - INFO - [Check] Insider: Analyzing Holder #2: 4w6PUg...
+2025-05-19 22:48:33,485 - INFO - [Check] Moralis (Buys): Wallet 4w6PUg, Querying for Token Q1ZmN5...
+2025-05-19 22:48:33,683 - INFO - [Check]   Wallet 4w6PUg: Balance UI 32279990.984616, Moralis Bought UI 0.000000 (Token: Q1ZmN5)
+2025-05-19 22:48:33,683 - WARNING - [Check] !!! Potential Insider Wallet !!! 4w6PUgpWYw5jfVFN8ACdqswaSU95xQZzEeYdL7xrrFhB for THESIS
+2025-05-19 22:48:33,683 - WARNING - [Check]   Excess UI: 32279990.984616 (using Moralis buys for token Q1ZmN5)
+2025-05-19 22:48:33,683 - INFO - [Check] Insider: Analyzing Holder #3: hwagGt...
+2025-05-19 22:48:34,184 - INFO - [Check] Moralis (Buys): Wallet hwagGt, Querying for Token Q1ZmN5...
+2025-05-19 22:48:34,630 - INFO - [Check]   Wallet hwagGt: Balance UI 28569866.226710, Moralis Bought UI 0.000000 (Token: Q1ZmN5)
+2025-05-19 22:48:34,630 - WARNING - [Check] !!! Potential Insider Wallet !!! hwagGt9yvv3mLcH12UsN33YWRbnqk3fLd2wn3dK7vdU for THESIS
+2025-05-19 22:48:34,630 - WARNING - [Check]   Excess UI: 28569866.226710 (using Moralis buys for token Q1ZmN5)
+2025-05-19 22:48:34,630 - INFO - [Check] Insider: Analyzing Holder #4: ARRUhN...
+2025-05-19 22:48:35,134 - INFO - [Check] Moralis (Buys): Wallet ARRUhN, Querying for Token Q1ZmN5...
+2025-05-19 22:48:35,650 - INFO - [Check]   Wallet ARRUhN: Balance UI 26959690.119564, Moralis Bought UI 26959690.119564 (Token: Q1ZmN5)
+2025-05-19 22:48:35,651 - INFO - [Check] Insider: Analyzing Holder #5: GJA1HE...
+2025-05-19 22:48:36,152 - INFO - [Check] Moralis (Buys): Wallet GJA1HE, Querying for Token Q1ZmN5...
+2025-05-19 22:48:37,749 - INFO - [Check]   Wallet GJA1HE: Balance UI 23778779.634320, Moralis Bought UI 23778779.634320 (Token: Q1ZmN5)
+2025-05-19 22:48:37,749 - INFO - [Check] Insider: Analyzing Holder #6: J5acvf...
+2025-05-19 22:48:38,254 - INFO - [Check] Moralis (Buys): Wallet J5acvf, Querying for Token Q1ZmN5...
+2025-05-19 22:48:38,755 - INFO - [Check]   Wallet J5acvf: Balance UI 23286163.371057, Moralis Bought UI 28748349.840811 (Token: Q1ZmN5)
+2025-05-19 22:48:38,755 - INFO - [Check] Insider: Analyzing Holder #7: HUzZ1M...
+2025-05-19 22:48:39,260 - INFO - [Check] Moralis (Buys): Wallet HUzZ1M, Querying for Token Q1ZmN5...
+2025-05-19 22:48:43,929 - INFO - [Check]   Wallet HUzZ1M: Balance UI 21449561.143216, Moralis Bought UI 0.000000 (Token: Q1ZmN5)
+2025-05-19 22:48:43,929 - WARNING - [Check] !!! Potential Insider Wallet !!! HUzZ1MrEUXrdPJoAnn5B8uTcshwyyXxFW1EqY2dvcVhe for THESIS
+2025-05-19 22:48:43,929 - WARNING - [Check]   Excess UI: 21449561.143216 (using Moralis buys for token Q1ZmN5)
+2025-05-19 22:48:43,929 - INFO - [Check] Insider: Analyzing Holder #8: BuBYxN...
+2025-05-19 22:48:44,434 - INFO - [Check] Moralis (Buys): Wallet BuBYxN, Querying for Token Q1ZmN5...
+2025-05-19 22:48:46,553 - INFO - [Check]   Wallet BuBYxN: Balance UI 21200673.249384, Moralis Bought UI 0.000000 (Token: Q1ZmN5)
+2025-05-19 22:48:46,553 - WARNING - [Check] !!! Potential Insider Wallet !!! BuBYxNqzH4vkL2GL2iS8G4fEPBj87TnoBsqzYvATqvFQ for THESIS
+2025-05-19 22:48:46,553 - WARNING - [Check]   Excess UI: 21200673.249384 (using Moralis buys for token Q1ZmN5)
+2025-05-19 22:48:46,554 - INFO - [Check] Insider: Analyzing Holder #9: Eyhj3o...
+2025-05-19 22:48:47,057 - INFO - [Check] Moralis (Buys): Wallet Eyhj3o, Querying for Token Q1ZmN5...
+2025-05-19 22:48:47,554 - INFO - [Check]   Wallet Eyhj3o: Balance UI 20593958.470721, Moralis Bought UI 20593958.470721 (Token: Q1ZmN5)
+2025-05-19 22:48:47,554 - INFO - [Check] Insider: Analyzing Holder #10: HopzBG...
+2025-05-19 22:48:48,059 - INFO - [Check] Moralis (Buys): Wallet HopzBG, Querying for Token Q1ZmN5...
+2025-05-19 22:48:48,554 - INFO - [Check]   Wallet HopzBG: Balance UI 20453878.892273, Moralis Bought UI 34930835.474110 (Token: Q1ZmN5)
+2025-05-19 22:48:48,554 - INFO - [Check] Insider Check for THESIS: Found 4 potential insider(s) based on Moralis data for token ID 'Q1ZmN5'.
+2025-05-19 22:48:48,554 - INFO - [Check] Token THESIS PASSED Insider check.
+2025-05-19 22:48:48,554 - INFO - --- [Check] Token THESIS (Q1ZmN5) PASSED ALL SAFETY CHECKS. ---
+2025-05-19 22:48:48,555 - INFO - Saved to file: Token=Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump, Pool=7uktWQ7gBdhzpYynLnND9x7oDtDK8yXmXENBjL4YYk5c
+2025-05-19 22:48:48,560 - INFO - 
+>>> Detected potential Migrate tx: 4cQ2sRENg3qeqyUJXrs6udrM2a1hvVHX9muszGGrDKj4pFrEZZHw5kTboASXHQVFq2D1p5N3YvkvmxZbPnCkcFu8 <<<
+2025-05-19 22:48:49,177 - INFO - ✅ Tx 4cQ2sRENg3qeqyUJXrs6udrM2a1hvVHX9muszGGrDKj4pFrEZZHw5kTboASXHQVFq2D1p5N3YvkvmxZbPnCkcFu8 successful. Processing...
+2025-05-19 22:48:49,177 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump for tx 4cQ2sRENg3.
+2025-05-19 22:48:49,177 - INFO - [Pool Extract] Extracted pool address: 7uktWQ7gBdhzpYynLnND9x7oDtDK8yXmXENBjL4YYk5c using fixed index 9 from 'instructions' key for tx 4cQ2sRENg3.
+2025-05-19 22:48:49,177 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump | Pool: 7uktWQ7gBdhzpYynLnND9x7oDtDK8yXmXENBjL4YYk5c
+2025-05-19 22:48:49,177 - INFO - 
+--- [Check] Starting safety checks for token: Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump ---
+2025-05-19 22:48:49,177 - INFO - [Check] LP Address to exclude from concentration: 7uktWQ7gBdhzpYynLnND9x7oDtDK8yXmXENBjL4YYk5c
+2025-05-19 22:48:49,373 - INFO - [Check] Token: THESIS (Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump), Decimals: 6
+2025-05-19 22:48:49,373 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:48:49,373 - INFO - [Check] Fetching top 10 holders for Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump (Helius)...
+2025-05-19 22:48:52,427 - INFO - [Check] Top Holder Concentration Check for THESIS (checking top 1 non-LP holder)...
+2025-05-19 22:48:52,428 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:48:52,428 - INFO - [Check]   Excluded LP 7uktWQ... from concentration analysis.
+2025-05-19 22:48:52,428 - INFO - [Check]   Analyzing top non-LP holder: 4w6PUg...
+2025-05-19 22:48:52,428 - INFO - [Check] Token THESIS PASSED Top Holder Concentration check.
+2025-05-19 22:48:52,428 - INFO - [Check] Fresh Wallet Check for THESIS...
+2025-05-19 22:48:57,824 - INFO - [Check] Fresh Wallet: Max wallets with first swap in a 48hr window: 2
+2025-05-19 22:48:57,824 - INFO - [Check] Token THESIS PASSED Fresh Wallet check.
+2025-05-19 22:48:57,824 - INFO - [Check] Insider Check for THESIS...
+2025-05-19 22:48:57,824 - INFO - [Check] Insider: Skipping known LP address 7uktWQ... for insider analysis.
+2025-05-19 22:48:57,824 - INFO - [Check] Insider: Analyzing Holder #2: 4w6PUg...
+2025-05-19 22:48:58,329 - INFO - [Check] Moralis (Buys): Wallet 4w6PUg, Querying for Token Q1ZmN5...
+2025-05-19 22:48:58,536 - INFO - [Check]   Wallet 4w6PUg: Balance UI 32279990.984616, Moralis Bought UI 0.000000 (Token: Q1ZmN5)
+2025-05-19 22:48:58,536 - WARNING - [Check] !!! Potential Insider Wallet !!! 4w6PUgpWYw5jfVFN8ACdqswaSU95xQZzEeYdL7xrrFhB for THESIS
+2025-05-19 22:48:58,536 - WARNING - [Check]   Excess UI: 32279990.984616 (using Moralis buys for token Q1ZmN5)
+2025-05-19 22:48:58,536 - INFO - [Check] Insider: Analyzing Holder #3: ARRUhN...
+2025-05-19 22:48:59,040 - INFO - [Check] Moralis (Buys): Wallet ARRUhN, Querying for Token Q1ZmN5...
+2025-05-19 22:48:59,657 - INFO - [Check]   Wallet ARRUhN: Balance UI 26959690.119564, Moralis Bought UI 26959690.119564 (Token: Q1ZmN5)
+2025-05-19 22:48:59,657 - INFO - [Check] Insider: Analyzing Holder #4: GJA1HE...
+2025-05-19 22:49:00,162 - INFO - [Check] Moralis (Buys): Wallet GJA1HE, Querying for Token Q1ZmN5...
+2025-05-19 22:49:01,728 - INFO - [Check]   Wallet GJA1HE: Balance UI 23778779.634320, Moralis Bought UI 23778779.634320 (Token: Q1ZmN5)
+2025-05-19 22:49:01,728 - INFO - [Check] Insider: Analyzing Holder #5: J5acvf...
+2025-05-19 22:49:02,231 - INFO - [Check] Moralis (Buys): Wallet J5acvf, Querying for Token Q1ZmN5...
+2025-05-19 22:49:02,709 - INFO - [Check]   Wallet J5acvf: Balance UI 23286163.371057, Moralis Bought UI 0.000000 (Token: Q1ZmN5)
+2025-05-19 22:49:02,709 - WARNING - [Check] !!! Potential Insider Wallet !!! J5acvfWjc4DNxeVicMdx9tX3NcsbXubu6nnHMr6eE3Lt for THESIS
+2025-05-19 22:49:02,709 - WARNING - [Check]   Excess UI: 23286163.371057 (using Moralis buys for token Q1ZmN5)
+2025-05-19 22:49:02,709 - INFO - [Check] Insider: Analyzing Holder #6: hwagGt...
+2025-05-19 22:49:03,210 - INFO - [Check] Moralis (Buys): Wallet hwagGt, Querying for Token Q1ZmN5...
+2025-05-19 22:49:03,622 - INFO - [Check]   Wallet hwagGt: Balance UI 23141591.643636, Moralis Bought UI 65572953.035255 (Token: Q1ZmN5)
+2025-05-19 22:49:03,622 - INFO - [Check] Insider: Analyzing Holder #7: HUzZ1M...
+2025-05-19 22:49:04,126 - INFO - [Check] Moralis (Buys): Wallet HUzZ1M, Querying for Token Q1ZmN5...
+2025-05-19 22:49:07,943 - INFO - [Check]   Wallet HUzZ1M: Balance UI 21449561.143216, Moralis Bought UI 0.000000 (Token: Q1ZmN5)
+2025-05-19 22:49:07,943 - WARNING - [Check] !!! Potential Insider Wallet !!! HUzZ1MrEUXrdPJoAnn5B8uTcshwyyXxFW1EqY2dvcVhe for THESIS
+2025-05-19 22:49:07,943 - WARNING - [Check]   Excess UI: 21449561.143216 (using Moralis buys for token Q1ZmN5)
+2025-05-19 22:49:07,943 - INFO - [Check] Insider: Analyzing Holder #8: Eyhj3o...
+2025-05-19 22:49:08,444 - INFO - [Check] Moralis (Buys): Wallet Eyhj3o, Querying for Token Q1ZmN5...
+2025-05-19 22:49:08,827 - INFO - [Check]   Wallet Eyhj3o: Balance UI 20593958.470721, Moralis Bought UI 0.000000 (Token: Q1ZmN5)
+2025-05-19 22:49:08,827 - WARNING - [Check] !!! Potential Insider Wallet !!! Eyhj3ocKq4bBZ3ePPhkdUhNtZiQ61eraMGtGWjipSET4 for THESIS
+2025-05-19 22:49:08,827 - WARNING - [Check]   Excess UI: 20593958.470721 (using Moralis buys for token Q1ZmN5)
+2025-05-19 22:49:08,827 - INFO - [Check] Insider: Analyzing Holder #9: 9ogeCJ...
+2025-05-19 22:49:09,330 - INFO - [Check] Moralis (Buys): Wallet 9ogeCJ, Querying for Token Q1ZmN5...
+2025-05-19 22:49:09,686 - INFO - [Check]   Wallet 9ogeCJ: Balance UI 20359784.478692, Moralis Bought UI 30115978.766944 (Token: Q1ZmN5)
+2025-05-19 22:49:09,686 - INFO - [Check] Insider: Analyzing Holder #10: HopzBG...
+2025-05-19 22:49:10,191 - INFO - [Check] Moralis (Buys): Wallet HopzBG, Querying for Token Q1ZmN5...
+2025-05-19 22:49:10,633 - INFO - [Check]   Wallet HopzBG: Balance UI 18044209.139469, Moralis Bought UI 34930835.474110 (Token: Q1ZmN5)
+2025-05-19 22:49:10,633 - INFO - [Check] Insider Check for THESIS: Found 4 potential insider(s) based on Moralis data for token ID 'Q1ZmN5'.
+2025-05-19 22:49:10,633 - INFO - [Check] Token THESIS PASSED Insider check.
+2025-05-19 22:49:10,633 - INFO - --- [Check] Token THESIS (Q1ZmN5) PASSED ALL SAFETY CHECKS. ---
+2025-05-19 22:49:10,633 - INFO - Saved to file: Token=Q1ZmN5jzZ5V22VLQytUJX1ZUHcWT31QC5dBiJQmpump, Pool=7uktWQ7gBdhzpYynLnND9x7oDtDK8yXmXENBjL4YYk5c
+2025-05-19 22:49:10,634 - WARNING - WebSocket closed (sent 1011 (unexpected error) keepalive ping timeout; no close frame received). Reconnecting in 1s...
+2025-05-19 22:49:11,635 - INFO - Connecting to WebSocket: wss://mainnet.helius-rpc.com/?api-key=b224eb7d-83ab-443e-af1e-b08e79f12b83
+2025-05-19 22:49:11,789 - INFO - WebSocket connected.
+2025-05-19 22:49:11,827 - INFO - Sub confirmed: ID 42883
+2025-05-19 22:49:11,827 - INFO - ✅ Listening for Pump.fun migrations...
+2025-05-19 22:49:26,401 - INFO - 
+>>> Detected potential Migrate tx: 3jpRCterZ7Xuw9whY1dJ33p8ovVuA73svE5KFc5Ygo3nTPWGWGB1jzd9z5Uc2uAfRFmjdx64jE7Zz8A45dP1JGj8 <<<
+2025-05-19 22:49:27,171 - INFO - ✅ Tx 3jpRCterZ7Xuw9whY1dJ33p8ovVuA73svE5KFc5Ygo3nTPWGWGB1jzd9z5Uc2uAfRFmjdx64jE7Zz8A45dP1JGj8 successful. Processing...
+2025-05-19 22:49:27,172 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: 2phSJC2N1g7zwJevKC5WiavJhLr9a1zAyygLH6okpump for tx 3jpRCterZ7.
+2025-05-19 22:49:27,172 - INFO - [Pool Extract] Extracted pool address: 5BEccLDxwAFCVGfzZ9ZojVwMP6fBS3F9WUjaHgcmHUu4 using fixed index 9 from 'instructions' key for tx 3jpRCterZ7.
+2025-05-19 22:49:27,172 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): 2phSJC2N1g7zwJevKC5WiavJhLr9a1zAyygLH6okpump | Pool: 5BEccLDxwAFCVGfzZ9ZojVwMP6fBS3F9WUjaHgcmHUu4
+2025-05-19 22:49:27,172 - INFO - 
+--- [Check] Starting safety checks for token: 2phSJC2N1g7zwJevKC5WiavJhLr9a1zAyygLH6okpump ---
+2025-05-19 22:49:27,172 - INFO - [Check] LP Address to exclude from concentration: 5BEccLDxwAFCVGfzZ9ZojVwMP6fBS3F9WUjaHgcmHUu4
+2025-05-19 22:49:27,458 - INFO - [Check] Token: Market Cap (2phSJC2N1g7zwJevKC5WiavJhLr9a1zAyygLH6okpump), Decimals: 6
+2025-05-19 22:49:27,458 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:49:27,458 - INFO - [Check] Fetching top 10 holders for 2phSJC2N1g7zwJevKC5WiavJhLr9a1zAyygLH6okpump (Helius)...
+2025-05-19 22:49:30,545 - INFO - [Check] Top Holder Concentration Check for Market Cap (checking top 1 non-LP holder)...
+2025-05-19 22:49:30,545 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:49:30,545 - INFO - [Check]   Excluded LP 5BEccL... from concentration analysis.
+2025-05-19 22:49:30,546 - INFO - [Check]   Analyzing top non-LP holder: 8AUZze...
+2025-05-19 22:49:30,546 - WARNING - [Check] !!! Token Market Cap FAILED Top Holder Concentration check !!!
+2025-05-19 22:49:30,546 - WARNING - [Check]   Top non-LP Holder (8AUZze...) owns 134074545.297292 tokens (UI), which is 268.15% of the 50000000 (UI) reference supply.
+2025-05-19 22:49:30,546 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:49:30,546 - INFO - Token ID 2phSJC2N1g7zwJevKC5WiavJhLr9a1zAyygLH6okpump FAILED safety checks. Not saving.
+2025-05-19 22:51:26,847 - INFO - 
+>>> Detected potential Migrate tx: 2abZP7ByxcasM1tQ3tg5vCaFv3DLzham2Ts5pjskVkdE6FTbHQzXbN27DGU3mrrXFYtKHgUYQQQVbr8RUFvAtbaW <<<
+2025-05-19 22:51:27,458 - INFO - ✅ Tx 2abZP7ByxcasM1tQ3tg5vCaFv3DLzham2Ts5pjskVkdE6FTbHQzXbN27DGU3mrrXFYtKHgUYQQQVbr8RUFvAtbaW successful. Processing...
+2025-05-19 22:51:27,458 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump for tx 2abZP7Byxc.
+2025-05-19 22:51:27,458 - INFO - [Pool Extract] Extracted pool address: 24ZHwE8tnUgYsMYmn5m33DXzNYMmUNdjw2nGA7qWXV1X using fixed index 9 from 'instructions' key for tx 2abZP7Byxc.
+2025-05-19 22:51:27,458 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump | Pool: 24ZHwE8tnUgYsMYmn5m33DXzNYMmUNdjw2nGA7qWXV1X
+2025-05-19 22:51:27,458 - INFO - 
+--- [Check] Starting safety checks for token: GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump ---
+2025-05-19 22:51:27,459 - INFO - [Check] LP Address to exclude from concentration: 24ZHwE8tnUgYsMYmn5m33DXzNYMmUNdjw2nGA7qWXV1X
+2025-05-19 22:51:27,867 - INFO - [Check] Token: winfu (GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump), Decimals: 6
+2025-05-19 22:51:27,867 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:51:27,867 - INFO - [Check] Fetching top 10 holders for GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump (Helius)...
+2025-05-19 22:51:31,005 - INFO - [Check] Top Holder Concentration Check for winfu (checking top 1 non-LP holder)...
+2025-05-19 22:51:31,005 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:51:31,005 - INFO - [Check]   Excluded LP 24ZHwE... from concentration analysis.
+2025-05-19 22:51:31,005 - INFO - [Check]   Analyzing top non-LP holder: 3asSVB...
+2025-05-19 22:51:31,005 - WARNING - [Check] !!! Token winfu FAILED Top Holder Concentration check !!!
+2025-05-19 22:51:31,005 - WARNING - [Check]   Top non-LP Holder (3asSVB...) owns 153285714.285714 tokens (UI), which is 306.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:51:31,005 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:51:31,005 - INFO - Token ID GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump FAILED safety checks. Not saving.
+2025-05-19 22:51:31,006 - INFO - 
+>>> Detected potential Migrate tx: 3xxds4TYMGtpdv8ARdYnJxe6RKUGPNVfJjX6sqdWAoZ9eqZBmuQXYLxTAgngxTNxpjTnsF54zxmbdycPoCqpGvLx <<<
+2025-05-19 22:51:31,453 - INFO - ✅ Tx 3xxds4TYMGtpdv8ARdYnJxe6RKUGPNVfJjX6sqdWAoZ9eqZBmuQXYLxTAgngxTNxpjTnsF54zxmbdycPoCqpGvLx successful. Processing...
+2025-05-19 22:51:31,453 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump for tx 3xxds4TYMG.
+2025-05-19 22:51:31,453 - INFO - [Pool Extract] Extracted pool address: 24ZHwE8tnUgYsMYmn5m33DXzNYMmUNdjw2nGA7qWXV1X using fixed index 9 from 'instructions' key for tx 3xxds4TYMG.
+2025-05-19 22:51:31,453 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump | Pool: 24ZHwE8tnUgYsMYmn5m33DXzNYMmUNdjw2nGA7qWXV1X
+2025-05-19 22:51:31,453 - INFO - 
+--- [Check] Starting safety checks for token: GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump ---
+2025-05-19 22:51:31,453 - INFO - [Check] LP Address to exclude from concentration: 24ZHwE8tnUgYsMYmn5m33DXzNYMmUNdjw2nGA7qWXV1X
+2025-05-19 22:51:31,647 - INFO - [Check] Token: winfu (GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump), Decimals: 6
+2025-05-19 22:51:31,647 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 22:51:31,647 - INFO - [Check] Fetching top 10 holders for GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump (Helius)...
+2025-05-19 22:51:34,911 - INFO - [Check] Top Holder Concentration Check for winfu (checking top 1 non-LP holder)...
+2025-05-19 22:51:34,911 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 22:51:34,911 - INFO - [Check]   Excluded LP 24ZHwE... from concentration analysis.
+2025-05-19 22:51:34,911 - INFO - [Check]   Analyzing top non-LP holder: 3asSVB...
+2025-05-19 22:51:34,911 - WARNING - [Check] !!! Token winfu FAILED Top Holder Concentration check !!!
+2025-05-19 22:51:34,911 - WARNING - [Check]   Top non-LP Holder (3asSVB...) owns 153285714.285714 tokens (UI), which is 306.57% of the 50000000 (UI) reference supply.
+2025-05-19 22:51:34,911 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 22:51:34,911 - INFO - Token ID GUmwo9XwBBmsu4M52SxnJntG7LdbucetqnZsCiyLpump FAILED safety checks. Not saving.
+2025-05-19 22:57:06,717 - INFO - 
+>>> Detected potential Migrate tx: 3ieHUVDKcQJGHjVNq9VDF2DJo9V6CpSayuVnk5GNvxH7pHBBoXPaDLMjgC3JKcqWWQAWqMbh1DSvcoSXMSv8DTHH <<<
+2025-05-19 22:57:07,622 - INFO - ✅ Tx 3ieHUVDKcQJGHjVNq9VDF2DJo9V6CpSayuVnk5GNvxH7pHBBoXPaDLMjgC3JKcqWWQAWqMbh1DSvcoSXMSv8DTHH successful. Processing...
+2025-05-19 22:57:07,622 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx 3ieHUVDKcQ.
+2025-05-19 22:57:07,622 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:57:07,622 - WARNING - Could NOT extract Token ID OR Pool from 3ieHUVDKcQJGHjVNq9VDF2DJo9V6CpSayuVnk5GNvxH7pHBBoXPaDLMjgC3JKcqWWQAWqMbh1DSvcoSXMSv8DTHH. Cannot save/check.
+2025-05-19 22:57:07,622 - INFO - 
+>>> Detected potential Migrate tx: 2tGVXPfiHHg4MwPXjm9Byb97qdtRHJ1yGcR1M6ScQP2M1x6YxdyPLnpTeJyzs6A3dBLP72pw2JuPK3syT4v5AaDj <<<
+2025-05-19 22:57:08,137 - INFO - ✅ Tx 2tGVXPfiHHg4MwPXjm9Byb97qdtRHJ1yGcR1M6ScQP2M1x6YxdyPLnpTeJyzs6A3dBLP72pw2JuPK3syT4v5AaDj successful. Processing...
+2025-05-19 22:57:08,137 - ERROR - [Mint Extract] FAILED using `endswith('pump')` heuristic (from 'instructions' key) for tx 2tGVXPfiHH.
+2025-05-19 22:57:08,137 - WARNING - [Mint Extract] If this fails, the entire safety check for this token will be based on wrong/missing data.
+2025-05-19 22:57:08,137 - WARNING - Could NOT extract Token ID OR Pool from 2tGVXPfiHHg4MwPXjm9Byb97qdtRHJ1yGcR1M6ScQP2M1x6YxdyPLnpTeJyzs6A3dBLP72pw2JuPK3syT4v5AaDj. Cannot save/check.
+2025-05-19 23:01:43,798 - INFO - 
+>>> Detected potential Migrate tx: 48LKKvthqDnzs5dofyxyHBDwtWPAL6RYHr7XLv5QuLqCNt9i73kSyhYUf487uLBuW6C6rexvjjaDXkGFuyiNjwJU <<<
+2025-05-19 23:01:44,533 - WARNING - ❌ Tx 48LKKvthqDnzs5dofyxyHBDwtWPAL6RYHr7XLv5QuLqCNt9i73kSyhYUf487uLBuW6C6rexvjjaDXkGFuyiNjwJU (Migrate) FAILED. TxErr: {'InstructionError': [6, 'MaxInstructionTraceLengthExceeded']}, MetaErr: None
+2025-05-19 23:01:50,236 - INFO - 
+>>> Detected potential Migrate tx: 3LGnd1nCeogxyBZUzzzmQpKL19ZgxNqumUMbsVanT9J2rUgrUc6YYYM9cGbc768QJ4cb6kvR6ngffUtEBHGESgsc <<<
+2025-05-19 23:01:51,005 - INFO - ✅ Tx 3LGnd1nCeogxyBZUzzzmQpKL19ZgxNqumUMbsVanT9J2rUgrUc6YYYM9cGbc768QJ4cb6kvR6ngffUtEBHGESgsc successful. Processing...
+2025-05-19 23:01:51,005 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: ANjUbYXE4WPHaSaH4oU8ao8qtiuHNvAfJUvkWJcGpump for tx 3LGnd1nCeo.
+2025-05-19 23:01:51,005 - INFO - [Pool Extract] Extracted pool address: C2LLkZ52fXuDL36iWEfdcvqRTxd49hWPmnRRSYVviaea using fixed index 9 from 'instructions' key for tx 3LGnd1nCeo.
+2025-05-19 23:01:51,005 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): ANjUbYXE4WPHaSaH4oU8ao8qtiuHNvAfJUvkWJcGpump | Pool: C2LLkZ52fXuDL36iWEfdcvqRTxd49hWPmnRRSYVviaea
+2025-05-19 23:01:51,006 - INFO - 
+--- [Check] Starting safety checks for token: ANjUbYXE4WPHaSaH4oU8ao8qtiuHNvAfJUvkWJcGpump ---
+2025-05-19 23:01:51,006 - INFO - [Check] LP Address to exclude from concentration: C2LLkZ52fXuDL36iWEfdcvqRTxd49hWPmnRRSYVviaea
+2025-05-19 23:01:51,207 - INFO - [Check] Token: SERHOU (ANjUbYXE4WPHaSaH4oU8ao8qtiuHNvAfJUvkWJcGpump), Decimals: 6
+2025-05-19 23:01:51,207 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 23:01:51,207 - INFO - [Check] Fetching top 10 holders for ANjUbYXE4WPHaSaH4oU8ao8qtiuHNvAfJUvkWJcGpump (Helius)...
+2025-05-19 23:01:54,311 - INFO - [Check] Top Holder Concentration Check for SERHOU (checking top 1 non-LP holder)...
+2025-05-19 23:01:54,311 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 23:01:54,311 - INFO - [Check]   Excluded LP C2LLkZ... from concentration analysis.
+2025-05-19 23:01:54,311 - INFO - [Check]   Analyzing top non-LP holder: AGMxsp...
+2025-05-19 23:01:54,311 - WARNING - [Check] !!! Token SERHOU FAILED Top Holder Concentration check !!!
+2025-05-19 23:01:54,311 - WARNING - [Check]   Top non-LP Holder (AGMxsp...) owns 503265486.725663 tokens (UI), which is 1006.53% of the 50000000 (UI) reference supply.
+2025-05-19 23:01:54,312 - WARNING - [Check]   This exceeds the allowed 50000000.0 tokens (UI).
+2025-05-19 23:01:54,312 - INFO - Token ID ANjUbYXE4WPHaSaH4oU8ao8qtiuHNvAfJUvkWJcGpump FAILED safety checks. Not saving.
+2025-05-19 23:03:31,031 - INFO - 
+>>> Detected potential Migrate tx: 2YPQnJdSvhrN2Fu6y9yMkBW3f4VDejw43HkU7kSNdLYHabGY6aEtqfWGzAE8hjKc1Dd8rzXGjRXS3HsY7yNfwNPi <<<
+2025-05-19 23:03:31,750 - INFO - ✅ Tx 2YPQnJdSvhrN2Fu6y9yMkBW3f4VDejw43HkU7kSNdLYHabGY6aEtqfWGzAE8hjKc1Dd8rzXGjRXS3HsY7yNfwNPi successful. Processing...
+2025-05-19 23:03:31,750 - INFO - [Mint Extract] Using `endswith('pump')` heuristic from 'instructions' key. Found: EhRZh1wiyudwooko1BLkNad9kZjkSCcJuzyBCatPpump for tx 2YPQnJdSvh.
+2025-05-19 23:03:31,751 - INFO - [Pool Extract] Extracted pool address: 7LMz5x4up2F8Q53g7HoPx4pPWPJbPF1UFmwe2hdmgpch using fixed index 9 from 'instructions' key for tx 2YPQnJdSvh.
+2025-05-19 23:03:31,751 - INFO - 🪙 Graduated Candidate (using Pump.fun ID): EhRZh1wiyudwooko1BLkNad9kZjkSCcJuzyBCatPpump | Pool: 7LMz5x4up2F8Q53g7HoPx4pPWPJbPF1UFmwe2hdmgpch
+2025-05-19 23:03:31,751 - INFO - 
+--- [Check] Starting safety checks for token: EhRZh1wiyudwooko1BLkNad9kZjkSCcJuzyBCatPpump ---
+2025-05-19 23:03:31,751 - INFO - [Check] LP Address to exclude from concentration: 7LMz5x4up2F8Q53g7HoPx4pPWPJbPF1UFmwe2hdmgpch
+2025-05-19 23:03:32,040 - INFO - [Check] Token: bertcoin (EhRZh1wiyudwooko1BLkNad9kZjkSCcJuzyBCatPpump), Decimals: 6
+2025-05-19 23:03:32,040 - INFO - [Check] Note: Moralis Swap API data used. Accuracy depends on Moralis indexing coverage (incl. Pump.fun).
+2025-05-19 23:03:32,040 - INFO - [Check] Fetching top 10 holders for EhRZh1wiyudwooko1BLkNad9kZjkSCcJuzyBCatPpump (Helius)...
+2025-05-19 23:03:35,304 - INFO - [Check] Top Holder Concentration Check for bertcoin (checking top 1 non-LP holder)...
+2025-05-19 23:03:35,304 - INFO - [Check]   Max allowed for the top non-LP holder: 50000000.0 tokens (UI) based on 100% of 50000000 (UI) reference supply.
+2025-05-19 23:03:35,304 - INFO - [Check]   Excluded LP 7LMz5x... from concentration analysis.
+2025-05-19 23:03:35,304 - INFO - [Check]   Analyzing top non-LP holder: Dv32u9...
+2025-05-19 23:03:35,304 - INFO - [Check] Token bertcoin PASSED Top Holder Concentration check.
+2025-05-19 23:03:35,304 - INFO - [Check] Fresh Wallet Check for bertcoin...
+2025-05-19 23:03:41,420 - INFO - [Check] Fresh Wallet: Max wallets with first swap in a 48hr window: 3
+2025-05-19 23:03:41,420 - INFO - [Check] Token bertcoin PASSED Fresh Wallet check.
+2025-05-19 23:03:41,420 - INFO - [Check] Insider Check for bertcoin...
+2025-05-19 23:03:41,420 - INFO - [Check] Insider: Skipping known LP address 7LMz5x... for insider analysis.
+2025-05-19 23:03:41,420 - INFO - [Check] Insider: Analyzing Holder #2: Dv32u9...
+2025-05-19 23:03:41,925 - INFO - [Check] Moralis (Buys): Wallet Dv32u9, Querying for Token EhRZh1...
+2025-05-19 23:03:42,398 - INFO - [Check]   Wallet Dv32u9: Balance UI 28107811.173648, Moralis Bought UI 28107811.173648 (Token: EhRZh1)
+2025-05-19 23:03:42,398 - INFO - [Check] Insider: Analyzing Holder #3: Cmzr56...
+2025-05-19 23:03:42,903 - INFO - [Check] Moralis (Buys): Wallet Cmzr56, Querying for Token EhRZh1...
+2025-05-19 23:03:43,334 - INFO - [Check]   Wallet Cmzr56: Balance UI 25524240.482150, Moralis Bought UI 25524240.482150 (Token: EhRZh1)
+2025-05-19 23:03:43,335 - INFO - [Check] Insider: Analyzing Holder #4: 2RcJ5K...
+2025-05-19 23:03:43,840 - INFO - [Check] Moralis (Buys): Wallet 2RcJ5K, Querying for Token EhRZh1...
+2025-05-19 23:03:46,988 - INFO - [Check]   Wallet 2RcJ5K: Balance UI 23995909.611529, Moralis Bought UI 23995909.611529 (Token: EhRZh1)
+2025-05-19 23:03:46,988 - INFO - [Check] Insider: Analyzing Holder #5: 2pAAPR...
+2025-05-19 23:03:47,493 - INFO - [Check] Moralis (Buys): Wallet 2pAAPR, Querying for Token EhRZh1...
+2025-05-19 23:03:47,704 - INFO - [Check]   Wallet 2pAAPR: Balance UI 19060600.538643, Moralis Bought UI 34450030.892106 (Token: EhRZh1)
+2025-05-19 23:03:47,704 - INFO - [Check] Insider: Analyzing Holder #6: G4jscf...
+2025-05-19 23:03:48,209 - INFO - [Check] Moralis (Buys): Wallet G4jscf, Querying for Token EhRZh1...
+2025-05-19 23:03:48,485 - INFO - [Check]   Wallet G4jscf: Balance UI 16640260.452301, Moralis Bought UI 32868463.896083 (Token: EhRZh1)
+2025-05-19 23:03:48,485 - INFO - [Check] Insider: Analyzing Holder #7: 6XyBE2...
+2025-05-19 23:03:48,990 - INFO - [Check] Moralis (Buys): Wallet 6XyBE2, Querying for Token EhRZh1...
+2025-05-19 23:03:51,570 - INFO - [Check]   Wallet 6XyBE2: Balance UI 16565086.697544, Moralis Bought UI 60937565.637645 (Token: EhRZh1)
+2025-05-19 23:03:51,570 - INFO - [Check] Insider: Analyzing Holder #8: Af8Zu4...
+2025-05-19 23:03:52,075 - INFO - [Check] Moralis (Buys): Wallet Af8Zu4, Querying for Token EhRZh1...
+2025-05-19 23:03:54,979 - INFO - [Check]   Wallet Af8Zu4: Balance UI 14128004.614795, Moralis Bought UI 92321657.042043 (Token: EhRZh1)
+2025-05-19 23:03:54,983 - INFO - [Check] Insider: Analyzing Holder #9: FSGrB9...
+2025-05-19 23:03:55,488 - INFO - [Check] Moralis (Buys): Wallet FSGrB9, Querying for Token EhRZh1...
+2025-05-19 23:03:55,700 - INFO - [Check]   Wallet FSGrB9: Balance UI 14097064.316712, Moralis Bought UI 26464114.427911 (Token: EhRZh1)
+2025-05-19 23:03:55,701 - INFO - [Check] Insider: Analyzing Holder #10: J64KBx...
+2025-05-19 23:03:56,203 - INFO - [Check] Moralis (Buys): Wallet J64KBx, Querying for Token EhRZh1...
+2025-05-19 23:03:56,537 - INFO - [Check]   Wallet J64KBx: Balance UI 13790834.379569, Moralis Bought UI 13790834.379569 (Token: EhRZh1)
+2025-05-19 23:03:56,537 - INFO - [Check] Insider Check for bertcoin: Found 0 potential insider(s) based on Moralis data for token ID 'EhRZh1'.
+2025-05-19 23:03:56,538 - INFO - [Check] Token bertcoin PASSED Insider check.
+2025-05-19 23:03:56,538 - INFO - --- [Check] Token bertcoin (EhRZh1) PASSED ALL SAFETY CHECKS. ---
+2025-05-19 23:03:56,538 - INFO - Saved to file: Token=EhRZh1wiyudwooko1BLkNad9kZjkSCcJuzyBCatPpump, Pool=7LMz5x4up2F8Q53g7HoPx4pPWPJbPF1UFmwe2hdmgpch
+2025-05-19 23:04:06,393 - WARNING - WebSocket closed (sent 1011 (unexpected error) keepalive ping timeout; no close frame received). Reconnecting in 1s...
+2025-05-19 23:04:07,394 - INFO - Connecting to WebSocket: wss://mainnet.helius-rpc.com/?api-key=b224eb7d-83ab-443e-af1e-b08e79f12b83
+2025-05-19 23:04:07,672 - INFO - WebSocket connected.
+2025-05-19 23:04:07,774 - INFO - Sub confirmed: ID 240398
+2025-05-19 23:04:07,774 - INFO - ✅ Listening for Pump.fun migrations...

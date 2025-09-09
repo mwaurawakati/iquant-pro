@@ -1,0 +1,40 @@
+[
+    {
+        "channel_name": "unknown_channel",
+        "strategy_identifier": "BestOptimized_TP95_SL30_MCF80k-390k",
+        "parameters": {
+            "take_profit_percent": 95.0,
+            "stop_loss_percent": 30.0,
+            "scale_out_levels_percent": [
+                50.0,
+                100.0
+            ],
+            "scale_out_sell_percentages": [
+                0.3,
+                0.5
+            ],
+            "ts_up_activation_percent": null,
+            "ts_up_percentage": null,
+            "ts_down_activation_percent": null,
+            "ts_down_percentage": null,
+            "trade_size_usd": 100.0,
+            "max_trade_duration_minutes": 60,
+            "min_token_age_minutes": 0,
+            "min_pre_signal_m5_swaps": 0,
+            "min_volume_5m_usd": 0,
+            "min_marketcap": 80000,
+            "max_marketcap": 390411
+        },
+        "performance_summary_in_channel": {
+            "final_portfolio_pnl_percent": 8.95,
+            "score": 8.95,
+            "number_of_trades": 12,
+            "total_pnl_percent": 89.5,
+            "average_pnl_per_trade_percent": 7.46,
+            "win_rate_percent": 33.33,
+            "average_entry_market_cap": 156850,
+            "max_consecutive_losses": 3
+        },
+        "notes_for_sniper_bot": "Configuration for the best ROUND 2 Optimized strategy: TP95_SL30. Key filter: Market Cap $80,000 - $390,411. Trailing stops are disabled. Scale-out rules: 50% TP sells 30% of position; 100% TP sells 50% of position. This strategy had 6 scale-out related event(s) during backtest. Pre-signal filters (Token Age > 0m, Pre-Signal M5 Swaps > 0, Pre-Signal M5 Volume > $0) are set to base values. Consider optimal values from post-simulation analysis for bot implementation if they show improvement."
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "channel_name": "chikencooks",
+        "strategy_identifier": "TP200_SL50",
+        "parameters": {
+            "take_profit_percent": 200.0,
+            "stop_loss_percent": 50.0
+        },
+        "performance_summary": {
+            "win_rate_percent": 17.65,
+            "number_of_trades": 85,
+            "total_pnl_percent": 3615.6,
+            "average_entry_market_cap": 207452,
+            "max_consecutive_losses": 3
+        },
+        "notes_for_sniper_bot": "Review performance. Average MC is based on backtest data."
+    },
+    {
+        "channel_name": "burgertrending",
+        "strategy_identifier": "TP200_SL50",
+        "parameters": {
+            "take_profit_percent": 200.0,
+            "stop_loss_percent": 50.0
+        },
+        "performance_summary": {
+            "win_rate_percent": 23.81,
+            "number_of_trades": 63,
+            "total_pnl_percent": 2912.36,
+            "average_entry_market_cap": 224556,
+            "max_consecutive_losses": 3
+        },
+        "notes_for_sniper_bot": "Review performance. Average MC is based on backtest data."
+    },
+    {
+        "channel_name": "gem_tools_calls",
+        "strategy_identifier": "TP200_SL50",
+        "parameters": {
+            "take_profit_percent": 200.0,
+            "stop_loss_percent": 50.0
+        },
+        "performance_summary": {
+            "win_rate_percent": 63.08,
+            "number_of_trades": 65,
+            "total_pnl_percent": 7903.78,
+            "average_entry_market_cap": 63798,
+            "max_consecutive_losses": 4
+        },
+        "notes_for_sniper_bot": "Review performance. Average MC is based on backtest data."
+    }
+]

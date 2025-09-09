@@ -1,0 +1,296 @@
+{
+  "D2P3SeXtdodzCkPH4jA82pKopSNmGuhi8WF9SCWWpump": {
+    "pair_address": "EcEBVHWoiEoAuXJk4Eo3RBmah2EgUfPhefSPLfoBuCKW",
+    "token_name": "Launch On Reddit",
+    "creation_timestamp_ms": 1747610636000,
+    "presig_202505182331": {
+      "pre_signal_m5_volume_usd": 0.0,
+      "pre_signal_m5_swaps": 0
+    },
+    "presig_volswaps_202505182331": {
+      "volume_usd": 58571.389424857,
+      "swaps": 0
+    }
+  },
+  "FKaFbF7WKVCgu15FuAP3xZX3dtRWuws1PmnqmzUapump": {
+    "pair_address": "FaKEgWHSFWazozmZpF83LTc9buydcek8V4Dk4CPrMZCy",
+    "token_name": "DOGE ",
+    "creation_timestamp_ms": 1747609778000,
+    "presig_202505182311": {
+      "pre_signal_m5_volume_usd": 326427.9026796,
+      "pre_signal_m5_swaps": 0
+    },
+    "presig_volswaps_202505182311": {
+      "volume_usd": 326427.9026796,
+      "swaps": 0
+    }
+  },
+  "J8ZhEwucyYBaRiA4thhAzFk1wPvy3C5HB5KYf8Lipump": {
+    "pair_address": "DrqTbgE84vY3StKJBYFjHboQ9cTnC7Kyebpi8e2aqGCt",
+    "token_name": "The Breadverse",
+    "creation_timestamp_ms": 1747609663000,
+    "presig_202505182309": {
+      "pre_signal_m5_volume_usd": 288360.163596223,
+      "pre_signal_m5_swaps": 0
+    },
+    "presig_volswaps_202505182309": {
+      "volume_usd": 288360.163596223,
+      "swaps": 0
+    }
+  },
+  "UAzVWpAHfZLL2QPWZsy4g8vvFwunzR9qwhQ8pkupump": {
+    "pair_address": "7C3BKjK1i4zPaaVM89GdtCnGXzdGWRjkcf9E9xLGDXnB",
+    "token_name": "bitcoin",
+    "creation_timestamp_ms": 1747608514000,
+    "presig_202505182254": {
+      "pre_signal_m5_volume_usd": 347111.285724794,
+      "pre_signal_m5_swaps": 0
+    },
+    "presig_volswaps_202505182254": {
+      "volume_usd": 347111.285724794,
+      "swaps": 0
+    }
+  },
+  "vAYwX8JyTRzQdTFqK7E6inqHLAgF2vM32dJFb3Rpump": {
+    "pair_address": "946Th95djaswVnzdmtTq8dzTRf7YijryFfHjcNd8KPon",
+    "token_name": "Pumpagram",
+    "creation_timestamp_ms": 1747608316000,
+    "presig_202505182245": {
+      "pre_signal_m5_volume_usd": 0.0,
+      "pre_signal_m5_swaps": 0
+    },
+    "presig_volswaps_202505182245": {
+      "volume_usd": 0.0,
+      "swaps": 0
+    }
+  },
+  "JAw4H3ATXKc9q3zv9oi9K7u2rG29UmZM13z67A3Xpump": {
+    "pair_address": "Dji3S4xDoXG72gJFmLkgqgqZw9Ud332tYtqvvafjyt8j",
+    "token_name": "Retards Investment Club House",
+    "creation_timestamp_ms": 1747607800000,
+    "presig_202505182237": {
+      "pre_signal_m5_volume_usd": 0.0,
+      "pre_signal_m5_swaps": 0
+    },
+    "presig_volswaps_202505182237": {
+      "volume_usd": 0.0,
+      "swaps": 0
+    }
+  },
+  "67Afwh3tMrBrPWs5LzdgT5W57Pu3gUme4RjBZjT6pump": {
+    "pair_address": null,
+    "token_name": null,
+    "error": "NoPumpSwapPair"
+  },
+  "CB9dDufT3ZuQXqqSfa1c5kY935TEreyBw9XJXxHKpump": {
+    "pair_address": "BAX9M9a5FVy5cNiewwnuwkVDzhSg9psZnb4fJ9r677tN",
+    "token_name": "unstable coin",
+    "creation_timestamp_ms": 1747607063000,
+    "presig_202505182226": {
+      "pre_signal_m5_volume_usd": 0.0,
+      "pre_signal_m5_swaps": 0
+    },
+    "presig_volswaps_202505182226": {
+      "volume_usd": 0.0,
+      "swaps": 0
+    }
+  },
+  "77mwyW5XU1Krzsi29fnneC2x2oXqs4jUxD9THXM5pump": {
+    "pair_address": null,
+    "token_name": null,
+    "error": "NoPumpSwapPair"
+  },
+  "5SqX2ozazPDjcTJznup9oJTbq4PuU9Ys4c9w7HZpump": {
+    "pair_address": "Fcx44hAd1fqpu6mmXyrc3rKp2F6B21MXpMNGmQ363oL5",
+    "token_name": "Young Thug",
+    "creation_timestamp_ms": 1747605718000,
+    "presig_202505182206": {
+      "pre_signal_m5_volume_usd": 0.0,
+      "pre_signal_m5_swaps": 0
+    },
+    "presig_volswaps_202505182206": {
+      "volume_usd": 0.0,
+      "swaps": 0
+    }
+  },
+  "9NvWKv95r3h7vXtA1DwZSTAGoddHUp12zPj2Gmmupump": {
+    "pair_address": "A9vDDuNhKceiYhBENHNaLyhBJkfCqDgLqooqW2kKw1yY",
+    "token_name": "647 Barron",
+    "creation_timestamp_ms": 1747612192000,
+    "presig_volswaps_202505182353": {
+      "volume_usd": 135028.498039359,
+      "swaps": 0
+    }
+  },
+  "n5yhwvfMXT9NAgvuvYpvVEPyCXYPGyMzJD5yGjzpump": {
+    "pair_address": "H2g7ZWCXeQg8nMpLNbT51yXaQRUgkcaT5oBYiUMvZdmA",
+    "token_name": "Wealth In Numbers",
+    "creation_timestamp_ms": 1747611875000,
+    "presig_volswaps_202505182347": {
+      "volume_usd": 0.0,
+      "swaps": 0
+    }
+  },
+  "gyAzkjLg2QpfF8vYTX1QWrqgbKUcf9kdNW5VAHhpump": {
+    "pair_address": "2YwN88X2qjRXYHTzoWubxaTZ1RTo9nYigaxFNw2xtzh2",
+    "token_name": "BUN",
+    "creation_timestamp_ms": 1747611839000,
+    "presig_volswaps_202505182346": {
+      "volume_usd": 232264.602453341,
+      "swaps": 0
+    }
+  },
+  "EAYzfe1rUTPMaRX2cyJ9igR6QyjG1bYEfTobaADnpump": {
+    "pair_address": "CVmfxGWiHAUevpBFq2LP8EfMhBq9hJipXDtLJwcy3WGk",
+    "token_name": "DOGE",
+    "creation_timestamp_ms": 1747610594000,
+    "presig_volswaps_202505182344": {
+      "volume_usd": 76879.528800881,
+      "swaps": 0
+    }
+  },
+  "3vx1Gf1Nt5Bo4UQ3FpnxLpupH57fpivj5X8p7Fmhpump": {
+    "pair_address": "CC39EK4nkMbdQ78SHE1NKkEohu9vzRCA7szKY6vQYFZM",
+    "token_name": "Market is dead, send my shed",
+    "creation_timestamp_ms": 1747611178000,
+    "presig_volswaps_202505182341": {
+      "volume_usd": 58085.987858082,
+      "swaps": 0
+    }
+  },
+  "8dE76YTNQomZtGyfjBL8zzysEwnXNDUneFntENdvpump": {
+    "pair_address": "4xhEAJD89egdvCkQez24YQskX8vg3WdnAPC25axU51QA",
+    "token_name": "HOOT COIN",
+    "creation_timestamp_ms": 1747611174000,
+    "presig_volswaps_202505182336": {
+      "volume_usd": 0.0,
+      "swaps": 0
+    }
+  },
+  "9fHHAk2o3h2FUHifDM3DNuZWsw54fCba1rr5SQY5pump": {
+    "pair_address": "SZTc34vnNV2UR8nX3hANi8yEUuRBFJEEN9QGAwnJavY",
+    "token_name": "Rip Joe Biden",
+    "creation_timestamp_ms": 1747610877000,
+    "presig_volswaps_202505182334": {
+      "volume_usd": 14758.814891793998,
+      "swaps": 0
+    }
+  },
+  "3dHd4ZgvTpW5GyHEd5fdpbbEnDoqudcqfzexnmK6pump": {
+    "pair_address": "5rAp6xs5B6wnPuU5Jzd7qLvcF1hwDsNV7K6HfkuYxpH8",
+    "token_name": "Prompt2Coin",
+    "creation_timestamp_ms": 1747605920000,
+    "presig_volswaps_202505182206": {
+      "volume_usd": 0.0,
+      "swaps": 0
+    }
+  },
+  "AjgSvYmJLhvt3FteiyTqQf8XBj1SVs6T6AmSUfkHpump": {
+    "pair_address": "9bGYzUG6Mpuy8dHuJaSkbguW87GZk7A8YgPgCSVANGpx",
+    "token_name": "Groyper",
+    "creation_timestamp_ms": 1747605557000,
+    "presig_volswaps_202505182203": {
+      "volume_usd": 373565.15272752,
+      "swaps": 0
+    }
+  },
+  "W3XirbdzUzNLRJP6SapCq9wty3dbG1UwPt3m2cipump": {
+    "pair_address": "7qgATwd7F7csPCEmLLozAF7TyBrTzgVEYgyhS3X4Qmf4",
+    "token_name": "NERVES",
+    "creation_timestamp_ms": 1747605399000,
+    "presig_volswaps_202505182157": {
+      "volume_usd": 0.0,
+      "swaps": 0
+    }
+  },
+  "CgwvK1YCY3z6p9m8rgKccZy8yqTSMB7PJsBgvtrgpump": {
+    "pair_address": "DgCmTcfB73rV7u9VB3ay6pCDkDiBp61aHV75yjcc7VwC",
+    "token_name": "ZXCPTRGLMNBQWSF",
+    "creation_timestamp_ms": 1747604490000,
+    "presig_volswaps_202505182146": {
+      "volume_usd": 489546.888821526,
+      "swaps": 0
+    }
+  },
+  "fW2xaH7cXF7bVKtkve3LpkH15Py35x7ivBPezxqpump": {
+    "pair_address": "uquP6RqL9aPsFNgZxVYiTgVEsFnGwieHqwit57HiyYr",
+    "token_name": "bitcoin",
+    "creation_timestamp_ms": 1747603903000,
+    "presig_volswaps_202505182140": {
+      "volume_usd": 281347.463317446,
+      "swaps": 0
+    }
+  },
+  "e9Pjk54qnnsW8VZktnszch5kZWs3AN9qXv3FQCYpump": {
+    "pair_address": "2HidQRcEWycCUdQupwVBJPqk3pFq2GibHFWf1NMaFP1A",
+    "token_name": "Sicko",
+    "creation_timestamp_ms": 1747604150000,
+    "presig_volswaps_202505182137": {
+      "volume_usd": 195986.240000796,
+      "swaps": 0
+    }
+  },
+  "EvuZdghA3Qak4yp65eFsMQrSRqJ9VGKpg1RH4rqApump": {
+    "pair_address": "4iUY13VrfVtvuh6osVHU3fBURVmfemXDirArdqtEKG1n",
+    "token_name": "Imu",
+    "creation_timestamp_ms": 1747603769000,
+    "presig_volswaps_202505182131": {
+      "volume_usd": 594503.607735453,
+      "swaps": 0
+    }
+  },
+  "7jzMAoevt5uriXqmU4mMzmyAhXoc76vY6z3CJakGpump": {
+    "pair_address": "5zg2VJMw9spKXwABsick8HWNDTCpmX8DoEM41dMLq3wP",
+    "token_name": "AgarSol.io",
+    "creation_timestamp_ms": 1747602300000,
+    "presig_volswaps_202505182130": {
+      "volume_usd": 33911.82925295,
+      "swaps": 0
+    }
+  },
+  "3KgfhWYwhuRq4PyaKTNbqURFNo6vksxePXtqeGfbpump": {
+    "pair_address": "B6pDCtqhX15eE1s3k6QBd8GGviP7hr9HB7Q6smns9Fqq",
+    "token_name": "LaunchDepot",
+    "creation_timestamp_ms": 1747602973000,
+    "presig_volswaps_202505182123": {
+      "volume_usd": 190424.595046859,
+      "swaps": 0
+    }
+  },
+  "avjE8UM2hqgBGMLMRS3ZuZcyLjabKsK28Fvyxbzpump": {
+    "pair_address": "4Qp3ezge5v9rsedBTHZvLzSNezqS4sEJHKcUtZoCzVGW",
+    "token_name": "XATU",
+    "creation_timestamp_ms": 1747601953000,
+    "presig_volswaps_202505182105": {
+      "volume_usd": 34665.563130405004,
+      "swaps": 0
+    }
+  },
+  "4UBcUGQ2D9FWKt7Y7YVxVcTvSTs9EK85TJxdWQHTpump": {
+    "pair_address": "JCRkJ1V3Gq5iWzrNQYvYWMVnQ4x6QM9xLWbg2P1bZaQV",
+    "token_name": "Prostate Boden",
+    "creation_timestamp_ms": 1747601819000,
+    "presig_volswaps_202505182057": {
+      "volume_usd": 172127.30121513302,
+      "swaps": 0
+    }
+  },
+  "BWrjrz29NMnRLYrrcYwgM7qXM1gcY8usVcQcVRJepump": {
+    "pair_address": "9J15KwDsaELeNyw4UNp8XqwmptDyfnj5jPTuHctGUAKw",
+    "token_name": "WeWork",
+    "creation_timestamp_ms": 1747600401000,
+    "presig_volswaps_202505182054": {
+      "volume_usd": 5763.571820831,
+      "swaps": 0
+    }
+  },
+  "EJtj4gsUNJsuhp2YuP96mq5Hfp2GYhP79nTyb9arpump": {
+    "pair_address": "6JBhcJifJFejDbLaaZQ5N6XQavEUdFFfb3hXQedgZtGG",
+    "token_name": "LoopCoin",
+    "creation_timestamp_ms": 1747599647000,
+    "presig_volswaps_202505182047": {
+      "volume_usd": 2141.38411697,
+      "swaps": 0
+    }
+  }
+}
